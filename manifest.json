@@ -1,0 +1,18 @@
+{
+  "name": "Ma Cuisine",
+  "short_name": "Ma Cuisine",
+  "description": "Apprends à cuisiner avec plaisir : recettes, marché du jour, cours et quiz.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fafaf9",
+  "theme_color": "#f59e0b",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
