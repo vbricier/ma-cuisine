@@ -1,0 +1,65 @@
+{
+  "id": "hachis-parmentier",
+  "titre": "Hachis parmentier fondant",
+  "categorie": "Bistronomie",
+  "themes": [
+    "francaise",
+    "bistronomie"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "1 h 15",
+  "portions": 6,
+  "ingredients": [
+    {
+      "nom": "viande hachée (bœuf ou mixte)",
+      "quantite": "800 g"
+    },
+    {
+      "nom": "pommes de terre (Bintje ou Rousselet)",
+      "quantite": "1,2 kg"
+    },
+    {
+      "nom": "oignon",
+      "quantite": "1"
+    },
+    {
+      "nom": "lait",
+      "quantite": "25 cl",
+      "allergene": true
+    },
+    {
+      "nom": "beurre",
+      "quantite": "80 g",
+      "allergene": true
+    },
+    {
+      "nom": "comté râpé",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "noix de muscade",
+      "quantite": "1 pincée"
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "1 c. à s."
+    }
+  ],
+  "etapes": [
+    "Cuire les pommes de terre 25 min dans l'eau salée, puis les éplucher.",
+    "Pendant ce temps : saisir l'oignon émincé puis la viande hachée 8 min à feu vif. Assaisonner.",
+    "Écraser les pommes de terre en purée au presse-purée, détendre au lait chaud, ajouter 50 g de beurre, muscade, sel.",
+    "Dans un plat à gratin : viande en fond, purée dessus. Lisser à la fourchette, tracer des stries.",
+    "Parsemer de comté et de 30 g de beurre en noisettes.",
+    "Four à 200 °C, 25 min jusqu'à ce que le dessus soit doré et gratiné."
+  ],
+  "conseil": "Le secret d'une purée digne de ce nom : un presse-purée manuel, jamais de mixeur, qui la rend collante. Le lait doit être chaud et ajouté progressivement.",
+  "anecdote": "Le nom vient d'Antoine Parmentier, pharmacien du XVIIIe siècle qui a sauvé la pomme de terre de sa mauvaise réputation. Il aurait fait garder ses champs de pommes de terre la nuit : les paysans, pensant qu'il s'agissait d'un trésor, volaient les tubercules et se mirent à les cuisiner.",
+  "equilibre": "Viande + féculent + fromage : ajoutez une salade verte croquante, elle équilibre le gratiné."
+}

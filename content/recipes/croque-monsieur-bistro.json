@@ -1,0 +1,58 @@
+{
+  "id": "croque-monsieur-bistro",
+  "titre": "Croque-monsieur de bistrot",
+  "categorie": "Bistronomie",
+  "themes": [
+    "francaise",
+    "bistronomie",
+    "streetfood"
+  ],
+  "saisons": "toutes",
+  "difficulte": 1,
+  "cout": 1,
+  "temps": "20 min",
+  "portions": 2,
+  "ingredients": [
+    {
+      "nom": "pain de mie (ou pain de campagne)",
+      "quantite": "4 tranches",
+      "allergene": true
+    },
+    {
+      "nom": "jambon blanc",
+      "quantite": "2 tranches"
+    },
+    {
+      "nom": "gruyère ou emmental râpé",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "beurre",
+      "quantite": "30 g",
+      "allergene": true
+    },
+    {
+      "nom": "lait",
+      "quantite": "10 cl",
+      "allergene": true
+    },
+    {
+      "nom": "moutarde",
+      "quantite": "1 c. à c."
+    },
+    {
+      "nom": "noix de muscade",
+      "quantite": "1 pincée"
+    }
+  ],
+  "etapes": [
+    "Beurrer les tranches de pain à l'extérieur uniquement.",
+    "Mélanger gruyère, lait, moutarde et muscade pour une sauce rapide.",
+    "Tartiner l'intérieur avec la sauce, déposer le jambon, couvrir avec la seconde tranche.",
+    "Poêle ou four à 200 °C, 8 min de chaque côté : le pain doit être doré et croustillant, le fromage fondant.",
+    "Servir avec une salade verte vinaigrée."
+  ],
+  "conseil": "La sauce au lait gratinée entre les tranches est la version bistro : elle rend le croque fondant à l'intérieur et croustillant à l'extérieur, contrairement au gruyère sec du croque scolaire.",
+  "anecdote": "Le croque-monsieur apparaît sur les menus parisiens en 1910. Personne ne sait vraiment d'où vient son nom : une légende parle d'un ouvrier qui aurait un jour posé son sandwich sur un radiateur. « Croque » parce que ça croustille, « monsieur » par élégance parisienne."
+}

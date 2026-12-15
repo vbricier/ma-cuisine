@@ -1,0 +1,63 @@
+{
+  "id": "quiche-lorraine",
+  "titre": "Quiche lorraine (la vraie)",
+  "categorie": "Bistronomie",
+  "themes": [
+    "francaise",
+    "bistronomie"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "1 h",
+  "portions": 6,
+  "ingredients": [
+    {
+      "nom": "pâte brisée",
+      "quantite": "1"
+    },
+    {
+      "nom": "lardons",
+      "quantite": "200 g"
+    },
+    {
+      "nom": "œufs",
+      "quantite": "4",
+      "allergene": true
+    },
+    {
+      "nom": "crème fraîche épaisse",
+      "quantite": "20 cl",
+      "allergene": true
+    },
+    {
+      "nom": "lait",
+      "quantite": "10 cl",
+      "allergene": true
+    },
+    {
+      "nom": "noix de muscade",
+      "quantite": "1 pincée"
+    },
+    {
+      "nom": "poivre",
+      "quantite": "1 tour de moulin"
+    }
+  ],
+  "etapes": [
+    "Précuire la pâte 15 min à 180 °C avec des billes de cuisson (ou des légumes secs) : elle doit rester blonde.",
+    "Faire revenir les lardons 5 min, les égoutter sur du papier.",
+    "Mélanger œufs, crème, lait, muscade et poivre.",
+    "Garnir la pâte : lardons puis appareil. Pas de fromage : la vraie lorraine n'en contient pas.",
+    "Cuire 30 min à 180 °C. Le centre doit juste trembler comme une crème prise."
+  ],
+  "conseil": "La précuisson de la pâte est la seule vraie étape technique : sans elle, le fond de quiche reste pâteux et jamais croustillant.",
+  "anecdote": "La quiche lorraine originale ne contient ni fromage ni oignon : c'est une variante « quiche au gruyère » qui a été popularisée par les brasseries. La version avec fromage est née à Paris, pas en Lorraine.",
+  "equilibre": "Œufs + crème + lardons : des protéines et du gras. Servez avec une salade et des tomates fraîches, ça en fait un repas complet.",
+  "variantes": [
+    {
+      "si_exclu": "lardons",
+      "remplacer_par": "200 g de champignons de Paris poêlés (version quiche aux champignons)"
+    }
+  ]
+}

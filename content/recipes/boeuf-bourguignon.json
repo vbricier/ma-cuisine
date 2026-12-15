@@ -1,0 +1,77 @@
+{
+  "id": "boeuf-bourguignon",
+  "titre": "Bœuf bourguignon",
+  "categorie": "Bistronomie",
+  "themes": [
+    "francaise",
+    "bistronomie"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "3 h (dont 2 h 30 de cuisson)",
+  "portions": 6,
+  "ingredients": [
+    {
+      "nom": "paleron ou joues de bœuf",
+      "quantite": "1,2 kg"
+    },
+    {
+      "nom": "lardons fumés",
+      "quantite": "200 g"
+    },
+    {
+      "nom": "carottes",
+      "quantite": "4"
+    },
+    {
+      "nom": "oignons",
+      "quantite": "2"
+    },
+    {
+      "nom": "vin rouge (Bourgogne ou Côtes du Rhône)",
+      "quantite": "75 cl"
+    },
+    {
+      "nom": "bouillon de bœuf",
+      "quantite": "25 cl"
+    },
+    {
+      "nom": "champignons de Paris",
+      "quantite": "250 g"
+    },
+    {
+      "nom": "farine",
+      "quantite": "2 c. à s."
+    },
+    {
+      "nom": "bouquet garni (thym, laurier)",
+      "quantite": "1"
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "2 c. à s."
+    }
+  ],
+  "etapes": [
+    "Couper la viande en morceaux de 5 cm. La sécher : c'est le secret du brunissement.",
+    "Saisir les lardons 5 min dans la cocotte, réserver. Saisir la viande par petites fournées à feu vif, réserver.",
+    "Faire suer les oignons et les carottes 5 min, saupoudrer de farine, remuer 1 min.",
+    "Déglacer au vin rouge, gratter les sucs au fond. Ajouter le bouillon, le bouquet garni, les lardons et la viande.",
+    "Couvercle, four à 150 °C pendant 2 h 15. La viande doit se défaire à la cuillère.",
+    "20 min avant la fin : ajouter les champignons poêlés à part, 10 min de cuisson.",
+    "Rectifier sel et poivre, servir avec des tagliatelles ou des pommes de terre vapeur."
+  ],
+  "conseil": "Ne salez qu'à la fin : le vin réduit et concentre le sel. Une viande salée au départ donne un plat écœurant. Et surtout, ne couvrez pas à 100 % : laissez la vapeur s'échapper un peu, la sauce doit réduire.",
+  "anecdote": "À l'origine, c'est un plat de paysans : la cuisson lente au vin permettait d'attendrir les morceaux les moins nobles. Le paleron est devenu la coupe reine du bourguignon : ses nerfs se transforment en gélatine et donnent une sauce nappante, sans additif.",
+  "equilibre": "Viande + légumes + vin : servez avec des pommes de terre vapeur et une salade verte pour la fraîcheur. Un féculent complet, pas besoin de plus.",
+  "variantes": [
+    {
+      "si_exclu": "vin rouge",
+      "remplacer_par": "75 cl de bouillon de bœuf + 2 c. à s. de vinaigre de Xeres"
+    }
+  ]
+}

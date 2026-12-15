@@ -1,0 +1,54 @@
+{
+  "id": "moules-marinières",
+  "titre": "Moules marinières au vin blanc",
+  "categorie": "Bistronomie",
+  "themes": [
+    "francaise",
+    "bistronomie"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 1,
+  "cout": 2,
+  "temps": "20 min",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "moules de bouchot",
+      "quantite": "2 kg"
+    },
+    {
+      "nom": "vin blanc sec",
+      "quantite": "20 cl"
+    },
+    {
+      "nom": "échalotes",
+      "quantite": "3"
+    },
+    {
+      "nom": "persil",
+      "quantite": "1 bouquet"
+    },
+    {
+      "nom": "beurre",
+      "quantite": "40 g",
+      "allergene": true
+    },
+    {
+      "nom": "poivre",
+      "quantite": "1 tour de moulin"
+    }
+  ],
+  "etapes": [
+    "Gratter et rincer les moules, jeter celles qui restent ouvertes après un choc.",
+    "Faire suer les échalotes ciselées dans le beurre, 3 min.",
+    "Verser le vin, porter à ébullition, ajouter les moules et la moitié du persil.",
+    "Couvrir, secouer la cocotte 5 à 6 min : les moules s'ouvrent à la vapeur, c'est tout.",
+    "Parsemer du reste de persil, poivrer généreusement, servir avec des frites ou du pain."
+  ],
+  "conseil": "Ne salez jamais : les moules rendent leur eau de mer, c'est elle qui sale le bouillon. Et on ne cuit jamais plus de 6 min, sinon elles se vident et deviennent caoutchouteuses.",
+  "anecdote": "Les moules de bouchot de la baie du Mont-Saint-Michel poussent sur des pieux de bois. C'est un nauqué irlandais du XIIIe siècle, Patrick Walton, qui aurait inventé la technique : ses filets de pêche, emportés par la marée, se couvrirent de moules.",
+  "equilibre": "Protéines maigres + bouillon léger : servez avec des frites maison (féculent) et c'est l'équilibre parfait du plat convivial."
+}

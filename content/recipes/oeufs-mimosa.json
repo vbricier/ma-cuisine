@@ -1,0 +1,52 @@
+{
+  "id": "oeufs-mimosa",
+  "titre": "Œufs mimosa",
+  "categorie": "Bistronomie",
+  "themes": [
+    "francaise",
+    "bistronomie",
+    "vegetarien"
+  ],
+  "saisons": "toutes",
+  "difficulte": 1,
+  "cout": 1,
+  "temps": "25 min",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "œufs",
+      "quantite": "8",
+      "allergene": true
+    },
+    {
+      "nom": "mayonnaise",
+      "quantite": "4 c. à s.",
+      "allergene": true
+    },
+    {
+      "nom": "câpres",
+      "quantite": "1 c. à s."
+    },
+    {
+      "nom": "ciboulette",
+      "quantite": "2 brins"
+    },
+    {
+      "nom": "estragon",
+      "quantite": "2 feuilles"
+    },
+    {
+      "nom": "poivre",
+      "quantite": "1 tour de moulin"
+    }
+  ],
+  "etapes": [
+    "Cuire les œufs 10 min dans l'eau bouillante, les refroidir dans l'eau glacée, les écaler.",
+    "Couper en deux, extraire les jaunes.",
+    "Écraser les jaunes à la fourchette avec la mayonnaise, les câpres, la ciboulette ciselée et l'estragon haché.",
+    "Dresser les blancs sur un lit de salade, garnir du mélange au jaune, poivrer."
+  ],
+  "conseil": "Les œufs doivent cuire exactement 10 min à partir de l'ébullition, puis choquer dans l'eau glacée : c'est ce qui évite le vert-gris désagréable autour du jaune.",
+  "anecdote": "L'œuf mimosa doit son nom aux mimosas : le jaune émietté sur le blanc rappelle les petites boules jaunes du mimosa. Le plat est devenu un classique des bistrots parisiens dans les années 1930.",
+  "equilibre": "Œufs + mayonnaise : protéines et gras. Entrée légère parfaite, surtout avec la salade en dessous."
+}

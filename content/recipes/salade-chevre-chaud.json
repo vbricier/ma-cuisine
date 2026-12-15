@@ -1,0 +1,62 @@
+{
+  "id": "salade-chevre-chaud",
+  "titre": "Salade de chèvre chaud, miel et noix",
+  "categorie": "Bistronomie",
+  "themes": [
+    "francaise",
+    "bistronomie",
+    "vegetarien"
+  ],
+  "saisons": [
+    "printemps",
+    "automne"
+  ],
+  "difficulte": 1,
+  "cout": 2,
+  "temps": "20 min",
+  "portions": 2,
+  "ingredients": [
+    {
+      "nom": "fromage de chèvre en tranches",
+      "quantite": "4"
+    },
+    {
+      "nom": "pain de campagne",
+      "quantite": "4 tranches",
+      "allergene": true
+    },
+    {
+      "nom": "mâche ou mesclun",
+      "quantite": "200 g"
+    },
+    {
+      "nom": "miel",
+      "quantite": "2 c. à s."
+    },
+    {
+      "nom": "noix",
+      "quantite": "50 g"
+    },
+    {
+      "nom": "vinaigre de miel ou balsamique",
+      "quantite": "1 c. à s."
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "3 c. à s."
+    },
+    {
+      "nom": "moutarde",
+      "quantite": "1 c. à c."
+    }
+  ],
+  "etapes": [
+    "Torréfier les noix 5 min à la poêle à sec, réserver.",
+    "Poser les tranches de chèvre sur le pain, passer 5 min sous le gril.",
+    "Vinaigrette : moutarde + vinaigre + huile, émulsionner.",
+    "Dresser la salade assaisonnée, poser les toasts de chèvre fondant, filet de miel, noix concassées."
+  ],
+  "conseil": "L'ordre des vinaigrette compte : moutarde et vinaigre d'abord, huile en dernier petit filet en fouettant. À l'envers, la sauce ne s'émulsionne jamais.",
+  "anecdote": "L'accord chèvre-miel est né de l'association des abeilles et des chèvres dans les garrigues du Sud de la France : les unes et les autres vivent des mêmes fleurs sauvages, d'où une parenté aromatique naturelle.",
+  "equilibre": "Légumes + fromage + fruits secs + pain : entrée-repas équilibrée. Ajoutez des lardons ou un œuf mollet pour un déjeuner complet."
+}

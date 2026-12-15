@@ -1,0 +1,62 @@
+{
+  "id": "soupe-a-loignon",
+  "titre": "Soupe à l'oignon gratinée",
+  "categorie": "Bistronomie",
+  "themes": [
+    "francaise",
+    "bistronomie",
+    "vegetarien"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 2,
+  "cout": 1,
+  "temps": "50 min",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "oignons",
+      "quantite": "1 kg"
+    },
+    {
+      "nom": "beurre",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "vin blanc sec",
+      "quantite": "10 cl"
+    },
+    {
+      "nom": "bouillon de volaille",
+      "quantite": "1 l"
+    },
+    {
+      "nom": "baguette",
+      "quantite": "1/2",
+      "allergene": true
+    },
+    {
+      "nom": "gruyère ou comté râpé",
+      "quantite": "150 g",
+      "allergene": true
+    },
+    {
+      "nom": "thym",
+      "quantite": "2 branches"
+    }
+  ],
+  "etapes": [
+    "Émincer les oignons finement (au robot si besoin, ils doivent fondre, pas rester en rondelles).",
+    "Faire fondre doucement les oignons dans le beurre, 30 min à feu très doux, avec le thym. Ils doivent caraméliser, sans brûler.",
+    "Déglacer au vin blanc, laisser évaporer 2 min, ajouter le bouillon.",
+    "Cuire 15 min à découvert pour concentrer les goûts.",
+    "Verser en bols, poser des rondelles de baguette, couvrir de fromage.",
+    "Gratiner 10 min sous le gril jusqu'à une croûte dorée."
+  ],
+  "conseil": "Les 30 min de cuisson douce des oignons ne sont pas négociables : c'est là que se forme le goût sucré profond. À feu fort, ils brûlent et donnent de l'amertume.",
+  "anecdote": "La soupe à l'oignon des Halles de Paris se dégustait à 4 h du matin après les nuits de marché : réputation d'anti-gueule de bois oblige, la tradition des restaurants de nuit parisiens est née de cette soupe.",
+  "equilibre": "Légumes + féculents + fromage : soupe-repas complète. Accompagnez d'une salade verte vinaigrée."
+}

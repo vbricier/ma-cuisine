@@ -1,0 +1,54 @@
+{
+  "id": "tartiflette",
+  "titre": "Tartiflette authentique",
+  "categorie": "Bistronomie",
+  "themes": [
+    "francaise",
+    "bistronomie"
+  ],
+  "saisons": [
+    "hiver"
+  ],
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "1 h 20",
+  "portions": 6,
+  "ingredients": [
+    {
+      "nom": "pommes de terre",
+      "quantite": "1 kg"
+    },
+    {
+      "nom": "reblochon",
+      "quantite": "1 (450 g)",
+      "allergene": true
+    },
+    {
+      "nom": "lardons",
+      "quantite": "200 g"
+    },
+    {
+      "nom": "oignon",
+      "quantite": "1"
+    },
+    {
+      "nom": "crème fraîche",
+      "quantite": "20 cl",
+      "allergene": true
+    },
+    {
+      "nom": "poivre",
+      "quantite": "1 tour de moulin"
+    }
+  ],
+  "etapes": [
+    "Cuire les pommes de terre 20 min à l'eau, les couper en rondelles.",
+    "Faire revenir lardons et oignon 8 min.",
+    "Dans un plat : alterner pommes de terre, lardons-oignon, crème et poivre.",
+    "Couper le reblochon en deux dans l'épaisseur, le poser croûte vers le haut.",
+    "Four à 200 °C, 30 min jusqu'à ce que le fromage coule et dore."
+  ],
+  "conseil": "Ne retirez jamais la croûte du reblochon : c'est elle qui donne le goût. Et une tartiflette se repose 10 min à la sortie du four, le temps que le fromage épaississe.",
+  "anecdote": "La tartiflette n'est pas un plat ancestral savoyard : elle a été créée dans les années 1980 par le syndicat du reblochon pour relancer les ventes du fromage. Un plat de marketing devenu classique de la gastronomie de montagne.",
+  "equilibre": "Féculent + fromage + lardons : c'est un plat unique riche. Une salade verte à côté, et rien d'autre."
+}

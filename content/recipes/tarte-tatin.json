@@ -1,0 +1,54 @@
+{
+  "id": "tarte-tatin",
+  "titre": "Tarte Tatin renversée",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "francaise",
+    "patisserie",
+    "bistronomie",
+    "vegetarien"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 3,
+  "cout": 1,
+  "temps": "1 h 15",
+  "portions": 6,
+  "ingredients": [
+    {
+      "nom": "pommes (Reinettes ou Golden)",
+      "quantite": "8"
+    },
+    {
+      "nom": "sucre",
+      "quantite": "150 g"
+    },
+    {
+      "nom": "beurre",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "pâte feuilletée",
+      "quantite": "1",
+      "allergene": true
+    },
+    {
+      "nom": "vanille (optionnel)",
+      "quantite": "1 gousse"
+    }
+  ],
+  "etapes": [
+    "Éplucher et couper les pommes en quartiers.",
+    "Dans un moule allant au feu : beurre + sucre, caraméliser à feu moyen 5 min jusqu'à une couleur ambrée.",
+    "Ranger les quartiers de pommes serrés sur le caramel, cuire 20 min à feu doux : ils doivent confire.",
+    "Recouvrir avec la pâte feuilletée, rentrer les bords à l'intérieur.",
+    "Four à 190 °C, 30 min jusqu'à ce que la pâte soit dorée.",
+    "Attendre 10 min, puis renverser d'un geste sûr : le caramel coule sur la pâte. Préparez le plat de service en amont."
+  ],
+  "conseil": "Le renversement est l'étape stressante : protégez vos mains, choisissez un moule avec des manches, et surtout n'attendez pas plus de 10 min : trop chaud, le caramel colle ; trop froid, il durcit.",
+  "anecdote": "Les sœurs Tatin tenaient un hôtel-restaurant en Sologne à la fin du XIXe siècle. Selon la légende, l'une d'elles, pressée, aurait oublié la pâte et posé les pommes seules au four. Pour rattraper, elle aurait recouvert de pâte et renversé le tout. Le raté est devenu un classique mondial.",
+  "equilibre": "Dessert aux fruits : moins riche qu'une pâtisserie à la crème. Servez nature ou avec une boule de crème vanille."
+}
