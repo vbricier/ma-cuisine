@@ -28,6 +28,23 @@ async function chargerRecettes() {
   }));
 }
 
+
+async function chargerCours() {
+  const liste = await fetch("https://api.github.com/repos/vbricier/ma-cuisine/contents/content/lessons").then(r => r.json());
+  const fichiers = liste.filter(f => f.name.endsWith(".json") && !f.name.startsWith("_"));
+  const cours = await Promise.all(fichiers.map(f => fetch(f.download_url).then(r => r.json())));
+  return cours.map(c => ({ ...c, image: c.emoji || "📘" }));
+}
+
+async function chargerProduits() {
+  const liste = await fetch("https://api.github.com/repos/vbricier/ma-cuisine/contents/content/produits").then(r => r.json());
+  const fichiers = liste.filter(f => f.name.endsWith(".json") && !f.name.startsWith("_"));
+  const produits = await Promise.all(fichiers.map(f => fetch(f.download_url).then(r => r.json())));
+  const parCat = { vegetal: [], fromage: [], viande: [], poisson: [], herbe: [] };
+  produits.forEach(p => { if (parCat[p.categorie]) parCat[p.categorie].push(p); });
+  return parCat;
+}
+
 // Recette de secours si le téléphone est hors ligne au premier lancement
 const RECETTES_SECOURS = [
   {
@@ -42,7 +59,7 @@ const RECETTES_SECOURS = [
   },
 ];
 
-const COURS = [
+let COURS = [
   {
     id: "cours-sauces",
     titre: "Les 5 sauces mères",
@@ -147,7 +164,7 @@ const COURS = [
 // Carte d'identité des produits (5 par jour : végétal, fromage, viande, poisson, herbe)
 // ============================================================
 
-const PRODUITS = {
+let PRODUITS = {
   vegetal: [
     {
       nom: "Le potimarron",
@@ -855,6 +872,14 @@ function App() {
       } catch (e) {
         RECETTES = RECETTES_SECOURS;
       }
+      try {
+        const coursCharges = await chargerCours();
+        if (coursCharges.length) COURS = coursCharges;
+      } catch (e) { /* cours par défaut conservés */ }
+      try {
+        const prods = await chargerProduits();
+        if (Object.values(prods).some(a => a.length)) PRODUITS = prods;
+      } catch (e) { /* produits par défaut conservés */ }
       setCharge(true);
     })();
   }, []);
