@@ -849,6 +849,102 @@ function CarteProduit({ produit, onSuivant, onPrecedent }) {
   );
 }
 
+// ---------- "J'ai dans mon frigo" ----------
+const FRIGO_LISTE = [
+  "riz", "pâtes", "œufs", "oignon", "ail", "carotte", "tomate", "pomme de terre",
+  "courgette", "champignons", "crème", "lait", "beurre", "farine", "sucre",
+  "parmesan", "poulet", "boeuf", "saumon", "crevettes", "citron", "thym",
+  "vin blanc", "bouillon", "miel", "chocolat", "fleur d'oranger", "petits pois",
+];
+const TOUJOURS_DISPONIBLES = ["sel", "poivre", "eau", "huile"];
+
+function saveFrigo(f) {
+  try { localStorage.setItem("ma-cuisine-frigo", JSON.stringify(f)); } catch (e) {}
+}
+function loadFrigo() {
+  try { return JSON.parse(localStorage.getItem("ma-cuisine-frigo") || "[]"); } catch (e) { return []; }
+}
+
+function FrigoSection({ frigo, setFrigo, onOuvrir, saison, budget }) {
+  const [ouvert, setOuvert] = React.useState(false);
+  const toggle = (a) => setFrigo(f => {
+    const nf = f.includes(a) ? f.filter(x => x !== a) : [...f, a];
+    saveFrigo(nf);
+    return nf;
+  });
+
+  const analyse = RECETTES.map(r => {
+    const manquants = r.ingredients.filter(ing => {
+      const i = ing.toLowerCase();
+      if (TOUJOURS_DISPONIBLES.some(s => i.includes(s))) return false;
+      return !frigo.some(a => i.includes(a.toLowerCase()));
+    });
+    return { r, manquants };
+  }).sort((a, b) => a.manquants.length - b.manquants.length);
+
+  const realisables = analyse.filter(a => a.manquants.length === 0);
+  const presque = analyse.filter(a => a.manquants.length > 0 && a.manquants.length <= 3);
+
+  return (
+    <section>
+      <button
+        onClick={() => setOuvert(o => !o)}
+        className="w-full bg-white rounded-2xl shadow-sm border border-stone-100 p-4 flex items-center gap-3 active:scale-[0.98] transition"
+      >
+        <span className="text-2xl">🧊</span>
+        <span className="flex-1 text-left">
+          <span className="font-semibold text-stone-800 block">J'ai dans mon frigo</span>
+          <span className="text-xs text-stone-500">
+            {frigo.length ? `${frigo.length} ingrédients cochés · ${realisables.length} recette(s) réalisable(s)` : "Coche ce que tu as, on te dit ce que tu peux cuisiner"}
+          </span>
+        </span>
+        <span className="text-stone-400">{ouvert ? "▾" : "▸"}</span>
+      </button>
+
+      {ouvert && (
+        <div className="mt-3 space-y-4">
+          <div className="bg-white rounded-2xl border border-stone-100 p-4">
+            <p className="text-xs text-stone-400 mb-2">Coche ce que tu as sous la main :</p>
+            <div className="flex flex-wrap gap-1.5">
+              {FRIGO_LISTE.map(a => (
+                <button key={a} onClick={() => toggle(a)}
+                  className={`px-3 py-1.5 rounded-full border text-sm transition ${frigo.includes(a) ? "bg-sky-500 text-white border-sky-500" : "bg-white border-stone-200"}`}>
+                  {a}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          {frigo.length > 0 && (
+            <div className="space-y-3">
+              {realisables.length > 0 && (
+                <p className="text-xs font-semibold text-emerald-700">✓ Réalisables tout de suite</p>
+              )}
+              {realisables.map(({ r }) => (
+                <div key={r.id} className="relative">
+                  <CarteRecette r={r} onOuvrir={onOuvrir} saison={saison} budget={budget} />
+                  <span className="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-emerald-500 text-white text-[10px] font-bold">✓ POSSIBLE</span>
+                </div>
+              ))}
+              {presque.map(({ r, manquants }) => (
+                <div key={r.id}>
+                  <div className="relative">
+                    <CarteRecette r={r} onOuvrir={onOuvrir} saison={saison} budget={budget} />
+                    <span className="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-amber-500 text-white text-[10px] font-bold">+{manquants.length}</span>
+                  </div>
+                  <p className="text-xs text-stone-500 px-3 mt-1">
+                    Il te manque : {manquants.join(", ")}
+                  </p>
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+      )}
+    </section>
+  );
+}
+
 // ============================================================
 // App principale
 // ============================================================
@@ -862,6 +958,7 @@ export default function App() {
   const [modeQuiz, setModeQuiz] = React.useState(null);
   const [filtreTheme, setFiltreTheme] = React.useState("tous");
   const [idxProduit, setIdxProduit] = React.useState(0);
+  const [frigo, setFrigo] = React.useState([]);
   const produitsJour = React.useMemo(() => produitsDuJour(), []);
   const [favoris, setFavoris] = React.useState([]);
   const [notes, setNotes] = React.useState({});
@@ -871,6 +968,7 @@ export default function App() {
     if (p) setProfil({ ...p, themes: p.themes || [], budget: p.budget ?? 1 });
     setFavoris(loadFavoris());
     setNotes(loadNotes());
+    setFrigo(loadFrigo());
     setCharge(true);
   }, []);
 
@@ -1045,6 +1143,9 @@ export default function App() {
                 </div>
               </div>
             </section>
+
+            {/* J'ai dans mon frigo */}
+            <FrigoSection frigo={frigo} setFrigo={setFrigo} onOuvrir={setRecetteOuverte} saison={saison} budget={profil.budget} />
 
             {/* Toutes les recettes */}
             <section>
@@ -1262,15 +1363,3 @@ export default function App() {
           { id: "accueil", icone: "🍳", label: "Cuisiner" },
           { id: "marche", icone: "🛒", label: "Marché" },
           { id: "cours", icone: "🎓", label: "Apprendre" },
-          { id: "carnet", icone: "📖", label: "Carnet" },
-          { id: "profil", icone: "👤", label: "Profil" },
-        ].map(t => (
-          <button key={t.id} onClick={() => setOnglet(t.id)} className="flex-1 flex flex-col items-center gap-0.5 py-1 min-w-0">
-            <span className={`text-xl transition-transform ${onglet === t.id ? "scale-110" : "opacity-50 grayscale"}`}>{t.icone}</span>
-            <span className={`text-[10px] truncate ${onglet === t.id ? "text-amber-600 font-semibold" : "text-stone-400"}`}>{t.label}</span>
-          </button>
-        ))}
-      </nav>
-    </div>
-  );
-}
