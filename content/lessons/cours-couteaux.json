@@ -1,0 +1,70 @@
+{
+  "id": "cours-couteaux",
+  "titre": "Les couteaux et les découpes",
+  "emoji": "🔪",
+  "duree": "4 min",
+  "contenu": [
+    "Un seul bon couteau d'office (20 cm) suffit pour 90 % du travail. Pas besoin d'un bloc de 12 couteaux.",
+    "La prise en main : le pouce et l'index pinchent la lame, pas le manche. C'est la « prise en pince » des professionnels, elle donne le contrôle.",
+    "Le mouvement de coupe : la lame doit glisser d'avant en arrière, comme si vous sciez un chapon. Couper en appui vertical pur écrase les ingrédients.",
+    "Les découpes de base : julienne (fils de 3 mm), brunoise (petits dés de 3 mm), chiffonnade (feuilles roulées émincées).",
+    "L'entretien : un fusil d'affilage avant chaque usage (quelques passages), un affûtage professionnel une fois par an. Un couteau qui glisse est plus dangereux qu'un couteau affûté."
+  ],
+  "quiz": [
+    {
+      "question": "Combien de couteaux suffisent pour la plupart des recettes ?",
+      "choix": [
+        "Un seul bon couteau d'office",
+        "Trois minimum",
+        "Six minimum",
+        "Douze"
+      ],
+      "reponse": 0,
+      "explication": "Un couteau d'office bien affûté couvre 90 % du travail : c'est la qualité, pas la quantité."
+    },
+    {
+      "question": "Comment tient-on un couteau comme un pro ?",
+      "choix": [
+        "Par le manche seul",
+        "En pince : pouce et index sur la lame",
+        "Avec un gant",
+        "Deux mains sur le manche"
+      ],
+      "reponse": 1,
+      "explication": "La prise en pince donne le contrôle : le pouce et l'index pincent la lame, le manche repose dans la paume."
+    },
+    {
+      "question": "Comment la lame doit-elle couper ?",
+      "choix": [
+        "En appui vertical pur",
+        "En glissant d'avant en arrière",
+        "En tournant",
+        "En frappant"
+      ],
+      "reponse": 1,
+      "explication": "La lame doit glisser comme une scie : l'appui vertical écrase les aliments au lieu de trancher."
+    },
+    {
+      "question": "Qu'est-ce qu'une brunoise ?",
+      "choix": [
+        "Des fils de 3 mm",
+        "Des petits dés de 3 mm",
+        "Des feuilles roulées",
+        "Des tranches de 1 cm"
+      ],
+      "reponse": 1,
+      "explication": "La brunoise est la découpe en petits dés réguliers de 3 mm, base de la cuisine classique."
+    },
+    {
+      "question": "Un couteau qui coupe mal est...",
+      "choix": [
+        "Plus sûr",
+        "Plus dangereux",
+        "Équivalent",
+        "Mieux pour les débutants"
+      ],
+      "reponse": 1,
+      "explication": "Un couteau émoussé glisse sur l'aliment : la main finit dans la trajectoire. C'est la cause n°1 des coupures."
+    }
+  ]
+}

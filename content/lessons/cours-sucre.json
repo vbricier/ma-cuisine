@@ -1,0 +1,71 @@
+{
+  "id": "cours-sucre",
+  "titre": "Le sucre en pâtisserie",
+  "emoji": "🍯",
+  "duree": "4 min",
+  "contenu": [
+    "Le sucre ne sucre pas seulement : il donne la texture, la couleur, la conservation. Comprendre ses rôles, c'est réussir la pâtisserie.",
+    "Le sucre et les œufs : fouettés ensemble, ils blanchissent et crément : c'est l'air incorporé qui fait lever les génoises et les biscuits.",
+    "Les températures clés du sucre cuit : 118 °C (sirop pour meringue italienne), 121 °C (sirop « boulé » pour caramel mou), 160 °C et plus (caramel sec).",
+    "Le sucre attire l'eau : c'est pour ça qu'une tarte aux fruits sucrée à l'avance rend du jus. Toujours sucer à la dernière minute pour les fruits frais.",
+    "Les édulcorants naturels (miel, sirop d'agave) apportent des arômes mais aussi plus d'humidité : une recette conçue pour le sucre ne supporte pas la substitution 1 pour 1.",
+    "La touche finale : le sucre glace sur un dessert chaud fond et disparaît, sur un dessert froid ou sec il reste blanc. Choisis-le selon ce que tu veux obtenir."
+  ],
+  "quiz": [
+    {
+      "question": "Que fait le sucre fouetté avec les œufs ?",
+      "choix": [
+        "Il les cuit",
+        "Il incorpore de l'air et fait lever la pâte",
+        "Il les durcit",
+        "Il les colore"
+      ],
+      "reponse": 1,
+      "explication": "Le sucre stabilise les bulles d'air : c'est lui qui fait lever les génoises et donne la légèreté aux biscuits."
+    },
+    {
+      "question": "À quelle température cuit-on le sirop pour une meringue italienne ?",
+      "choix": [
+        "100 °C",
+        "110 °C",
+        "118 °C",
+        "160 °C"
+      ],
+      "reponse": 2,
+      "explication": "Le sirop à 118 °C verse sur les blancs montés donne une meringue stable, cuite et brillante."
+    },
+    {
+      "question": "Pourquoi une tarte aux fruits ne se sucre-t-elle pas à l'avance ?",
+      "choix": [
+        "Pour le goût",
+        "Parce que le sucre attire l'eau des fruits",
+        "Pour la couleur",
+        "Pour la cuisson"
+      ],
+      "reponse": 1,
+      "explication": "Le sucre est hygroscopique : il attire l'eau des fruits, qui rendent du jus et détrempent la pâte."
+    },
+    {
+      "question": "Le miel peut-il remplacer le sucre 1 pour 1 ?",
+      "choix": [
+        "Oui, toujours",
+        "Non, il apporte plus d'humidité",
+        "Oui, si cuit",
+        "Non, jamais"
+      ],
+      "reponse": 1,
+      "explication": "Le miel est liquide : il apporte de l'humidité en plus du goût, ce qui change la texture de la recette."
+    },
+    {
+      "question": "Que fait le sucre glace sur un dessert chaud ?",
+      "choix": [
+        "Il reste blanc",
+        "Il fond et disparaît",
+        "Il durcit",
+        "Il caramélise"
+      ],
+      "reponse": 1,
+      "explication": "Sur un dessert chaud, le sucre glace fond : il devient invisible et légèrement sirupeux."
+    }
+  ]
+}

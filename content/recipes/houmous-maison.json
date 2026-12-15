@@ -1,0 +1,56 @@
+{
+  "id": "houmous-maison",
+  "titre": "Houmous maison extra-crémeux",
+  "categorie": "Street food",
+  "themes": [
+    "streetfood",
+    "vegetarien",
+    "asiatique"
+  ],
+  "saisons": "toutes",
+  "difficulte": 1,
+  "cout": 1,
+  "temps": "15 min",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "pois chiches égouttés",
+      "quantite": "400 g"
+    },
+    {
+      "nom": "tahini (pâte de sésame)",
+      "quantite": "4 c. à s.",
+      "allergene": true
+    },
+    {
+      "nom": "citron",
+      "quantite": "1"
+    },
+    {
+      "nom": "ail",
+      "quantite": "1 gousse",
+      "allergene": true
+    },
+    {
+      "nom": "cumin",
+      "quantite": "1 c. à c."
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "4 c. à s."
+    },
+    {
+      "nom": "paprika + persil",
+      "quantite": "déco"
+    }
+  ],
+  "etapes": [
+    "Mixer le tahini seul 1 minute avec le jus de citron : il blanchit et mousse, c'est le secret de la texture.",
+    "Ajouter ail, cumin, puis les pois chiches. Mixer longuement.",
+    "Détendre avec l'eau de cuisson des pois chiches (ou de l'eau froide) petit à petit : le houmous doit être souple.",
+    "Servir avec un puits d'huile d'olive, paprika, persil, avec des crudités et du pain pita."
+  ],
+  "conseil": "L'étape toujours ignorée : mixer le tahini et le citron AVANT d'ajouter les pois chiches. Le tahini émulsionné donne un houmous mousseux et léger ; tout ensemble d'un coup, il reste dense et pâteux.",
+  "anecdote": "Le houmous est l'objet d'une querelle de paternité entre le Liban, Israël, la Syrie et la Palestine, chacun revendiquant l'original. Le record du monde du plus grand plat de houmous a été battu plusieurs fois par ces pays, en tonnes.",
+  "equilibre": "Légumineuses + sésame : protéines végétales et bons lipides. Un apéritif-dîner complet avec des crudités et du pain."
+}

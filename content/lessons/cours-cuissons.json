@@ -1,0 +1,71 @@
+{
+  "id": "cours-cuissons",
+  "titre": "Les méthodes de cuisson",
+  "emoji": "🔥",
+  "duree": "5 min",
+  "contenu": [
+    "Chaque méthode de cuisson donne un résultat différent : choisir la bonne méthode, c'est comprendre ce qu'on veut obtenir.",
+    "Saisir : feu très vif, peu de pièces à la fois, pour caraméliser (réaction de Maillard). C'est la saveur « grillée » des viandes rouges, des poêlés asiatiques.",
+    "Mijoter : feu très doux, long, dans un liquide. Les collagènes se transforment en gélatine : c'est la tendreté des bourguignons et blanquettes.",
+    "Rôtir : le four fait converger la chaleur de tous les côtés. La viande doit reposer à la sortie pour que les jus se redistribuent.",
+    "Pocher : immergé à frémissement (85 °C), jamais bouillonnement. C'est la cuisson des œufs mollets, des poissons, des volailles (le « poulet au gros sel »).",
+    "Cuire à température précise : les chefs modernes cuisent à la température cible (55 °C pour un boeuf rosé). Le thermomètre a remplacé l'intuition au restaurant."
+  ],
+  "quiz": [
+    {
+      "question": "Que produit la réaction de Maillard ?",
+      "choix": [
+        "Une coloration caramélisée et des saveurs grillées",
+        "Une sauce plus épaisse",
+        "Un attendrissement",
+        "Une stérilisation"
+      ],
+      "reponse": 0,
+      "explication": "La réaction de Maillard est la caramélisation des protéines et sucres : c'est elle qui donne le goût de grillé à la viande saisie."
+    },
+    {
+      "question": "Pourquoi mijote-t-on un bourguignon ?",
+      "choix": [
+        "Pour éviter la sauce",
+        "Pour transformer le collagène en gélatine",
+        "Pour cuire plus vite",
+        "Pour saler uniformément"
+      ],
+      "reponse": 1,
+      "explication": "Les collagènes des morceaux durs deviennent de la gélatine à cuisson douce et longue : c'est ça qui rend la viande fondante."
+    },
+    {
+      "question": "À quelle température poche-t-on ?",
+      "choix": [
+        "À ébullition",
+        "À gros bouillons",
+        "À frémissement, environ 85 °C",
+        "À froid"
+      ],
+      "reponse": 2,
+      "explication": "Le pochage se fait à frémissement, jamais à ébullition : l'eau frémissante respecte la texture."
+    },
+    {
+      "question": "Pourquoi laisser reposer une viande rôtie ?",
+      "choix": [
+        "Pour qu'elle refroidisse",
+        "Pour que les jus se redistribuent",
+        "Pour qu'elle durcisse",
+        "Pour la désosser"
+      ],
+      "reponse": 1,
+      "explication": "À la sortie du four, les jus se concentrent au centre. Le repos les redistribue, sinon ils s'écoulent à la découpe."
+    },
+    {
+      "question": "Quel outil a remplacé l'intuition des cuisiniers modernes ?",
+      "choix": [
+        "Le minuteur",
+        "Le thermomètre",
+        "La balance",
+        "Le four à vapeur"
+      ],
+      "reponse": 1,
+      "explication": "La cuisson à température cible (thermomètre) permet une précision reproductible : 55 °C pour un boeuf rosé, à chaque fois."
+    }
+  ]
+}

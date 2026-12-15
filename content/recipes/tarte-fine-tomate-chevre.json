@@ -1,0 +1,55 @@
+{
+  "id": "tarte-fine-tomate-chevre",
+  "titre": "Tarte fine tomates, chèvre et miel",
+  "categorie": "Cuisine novatrice",
+  "themes": [
+    "novatrice",
+    "vegetarien",
+    "francaise"
+  ],
+  "saisons": [
+    "ete",
+    "automne"
+  ],
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "45 min",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "pâte feuilletée",
+      "quantite": "1",
+      "allergene": true
+    },
+    {
+      "nom": "tomates",
+      "quantite": "6"
+    },
+    {
+      "nom": "fromage de chèvre frais",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "miel",
+      "quantite": "2 c. à s."
+    },
+    {
+      "nom": "thym frais",
+      "quantite": "4 branches"
+    },
+    {
+      "nom": "olives noires",
+      "quantite": "50 g"
+    }
+  ],
+  "etapes": [
+    "Étaler la pâte très finement (3 mm), piquer généreusement, précuire 12 min à 190 °C.",
+    "Étaler le chèvre frais en couche fine, comme une crème.",
+    "Ranger les tomates en fines tranches, saler, poivrer, huile d'olive.",
+    "Cuire 20 min : la pâte doit rester croustillante. Terminer par le miel en filet et le thym à la sortie du four."
+  ],
+  "conseil": "La pâte feuilletée doit être précuite et bien piquée : c'est la seule protection contre le fond détrempé. Le miel va toujours à la FIN, hors du four : chauffé, il perd ses arômes et devient juste du sucre.",
+  "anecdote": "L'accord chèvre-tomate-miel est l'exemple parfait de la théorie des contrastes en cuisine : l'acidité de la tomane, le piquant du chèvre et la rondeur du miel se répondent en triangle. La bistronomie moderne a fait de ce trio un classique des cartes d'été.",
+  "equilibre": "Légumes + fromage + féculent en quantité légère : entrée ou plat léger avec une salade."
+}

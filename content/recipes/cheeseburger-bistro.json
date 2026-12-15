@@ -1,0 +1,57 @@
+{
+  "id": "cheeseburger-bistro",
+  "titre": "Cheeseburger de bistrot",
+  "categorie": "Street food",
+  "themes": [
+    "streetfood",
+    "bistronomie"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "40 min",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "bœuf haché (20 % de gras)",
+      "quantite": "600 g"
+    },
+    {
+      "nom": "buns",
+      "quantite": "4",
+      "allergene": true
+    },
+    {
+      "nom": "cheddar tranche",
+      "quantite": "4",
+      "allergene": true
+    },
+    {
+      "nom": "oignon rouge",
+      "quantite": "1"
+    },
+    {
+      "nom": "cornichons",
+      "quantite": "4"
+    },
+    {
+      "nom": "sauce burger (mayo + ketchup + pickles)",
+      "quantite": "à volonté",
+      "allergene": true
+    },
+    {
+      "nom": "beurre",
+      "quantite": "20 g",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Façonner 4 boules de viande sans trop travailler, saler juste avant cuisson.",
+    "Poêle ou plancha très chaude : aplatir chaque boule au moment de la poser, cuire 2 min.",
+    "Retourner, cheddar immédiatement, 1 min 30. Les steaks doivent rester juteux.",
+    "Toaster les buns au beurre, assembler : sauce, cornichons, steak au cheddar fondu, oignon."
+  ],
+  "conseil": "Le secret du burger juteux : ne pas compacter la viande et surtout pas saler à l'avance. Le sel extrait l'eau et donne un steak sec. Le gras (20 %) est votre sauce naturelle.",
+  "anecdote": "Le cheeseburger date des années 1920 aux États-Unis ; la version bistrot française, servie « au comptoir », ajoute généralement le cheddar fondu à la plancha et une sauce maison. La street food a conquis la bistronomie parisienne dans les années 2010.",
+  "equilibre": "Viande + pain + fromage : riche. Servez avec une salade verte plutôt que des frites, ou des frites maison au four."
+}

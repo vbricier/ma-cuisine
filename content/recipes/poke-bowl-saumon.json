@@ -1,0 +1,57 @@
+{
+  "id": "poke-bowl-saumon",
+  "titre": "Poke bowl saumon-avocat",
+  "categorie": "Cuisine novatrice",
+  "themes": [
+    "novatrice",
+    "asiatique",
+    "vegetarien"
+  ],
+  "saisons": [
+    "ete",
+    "printemps"
+  ],
+  "difficulte": 1,
+  "cout": 3,
+  "temps": "25 min",
+  "portions": 2,
+  "ingredients": [
+    {
+      "nom": "saumon très frais en cubes",
+      "quantite": "300 g"
+    },
+    {
+      "nom": "riz sushi",
+      "quantite": "200 g"
+    },
+    {
+      "nom": "avocat",
+      "quantite": "1"
+    },
+    {
+      "nom": "concombre",
+      "quantite": "1/2"
+    },
+    {
+      "nom": "edamame",
+      "quantite": "100 g"
+    },
+    {
+      "nom": "sauce soja + sésame + citron vert",
+      "quantite": "3 c. à s. + 1 c. à s. + 1"
+    },
+    {
+      "nom": "graines de sésame",
+      "quantite": "1 c. à s."
+    }
+  ],
+  "etapes": [
+    "Cuire le riz, l'assaisonner tiède de vinaigre de riz (2 c. à s.) et laisser refroidir.",
+    "Mariner les cubes de saumon 10 min dans soja, sésame, citron vert.",
+    "Émincer avocat et concombre.",
+    "Dresser en bol : riz, légumes, saumon, sésame, un filet de sauce restante."
+  ],
+  "conseil": "La qualité du saumon est tout : demandez du « saumon sashimi » ou « qualité crue » à votre poissonnier. Le saumon classique de supermarché ne se consomme pas cru, sauf indication sur l'étiquette.",
+  "anecdote": "Le poke (prononcer « poké ») est un plat hawaïen de cubes de poisson marinés, né des pêcheurs locaux qui découpaient leur prise et l'assaisonnaient sur le bateau. La mode mondiale des bowls est une version urbanisée.",
+  "equilibre": "Poisson + riz + légumes + bonnes graisses : bowl complet et léger, un des repas les plus équilibrés de la banque."
+}

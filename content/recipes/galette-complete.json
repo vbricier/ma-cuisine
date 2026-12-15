@@ -1,0 +1,54 @@
+{
+  "id": "galette-complete",
+  "titre": "Galette complète sarrasin",
+  "categorie": "Street food",
+  "themes": [
+    "francaise",
+    "streetfood",
+    "bistronomie"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 1,
+  "temps": "40 min",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "farine de sarrasin",
+      "quantite": "250 g",
+      "allergene": true
+    },
+    {
+      "nom": "œufs",
+      "quantite": "6",
+      "allergene": true
+    },
+    {
+      "nom": "jambon blanc",
+      "quantite": "4 tranches"
+    },
+    {
+      "nom": "gruyère râpé",
+      "quantite": "150 g",
+      "allergene": true
+    },
+    {
+      "nom": "beurre",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "sel",
+      "quantite": "1 pincée"
+    }
+  ],
+  "etapes": [
+    "Pâte : farine, 50 cl d'eau, sel. Mélanger, repos 2 h minimum (elle perd son amertume).",
+    "Cuire une galette fine sur une poêle bien chaude beurrée, retourner.",
+    "Casser un œuf au centre, étaler le blanc, ajouter jambon et fromage, replier les bords.",
+    "Laisser l'œuf baveux 2 min : la galette complète se mange coulante."
+  ],
+  "conseil": "Le repos de la pâte de sarrasin est la règle d'or bretonne : au moins 2 h, idéalement une nuit. La farine de sarrasin a besoin d'hydratation pour perdre sa note métallique et devenir souple.",
+  "anecdote": "La galette de sarrasin est née en Bretagne au XIIIe siècle avec l'arrivée du sarrasin d'Asie. Appelée « galette de blé noir », elle était la base de l'alimentation paysanne. La « complète » avec son œuf est devenue l'emblème des crêperies au XXe siècle.",
+  "equilibre": "Œuf + jambon + fromage + galette : repas complet en un seul plat. Une salade verte à côté et c'est parfait."
+}
