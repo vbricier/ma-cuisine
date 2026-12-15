@@ -3,6 +3,9 @@
 // ============================================================
 
 let RECETTES = [];
+let COURS = [];
+let PRODUITS = { vegetal: [], fromage: [], viande: [], poisson: [], herbe: [] };
+
 const EMOJIS = {
   "risotto-cremeux": "🍄", "poulet-roti": "🍗", "madeleines": "🐚", "ramen-maison": "🍜",
   "oeuf-parfait": "🥚", "boeuf-bourguignon": "🍲", "hachis-parmentier": "🥔",
@@ -14,7 +17,14 @@ const EMOJIS = {
   "pizza-margherita": "🍕", "lasagnes-bolognaise": "🥘", "cacio-e-pepe": "🧀",
   "pates-pesto": "🌿", "tiramisu": "🍰", "pad-thai": "🍤", "curry-coco-poulet": "🍛",
   "boeuf-gingembre": "🥩", "gyoza-poulet": "🥟", "riz-cantonais": "🍚",
-  "nouilles-sautees-vegetables": "🥡",
+  "nouilles-sautees-vegetables": "🥡", "curry-lentilles-corail": "🍲",
+  "burger-vegetarien": "🍔", "lasagnes-legumes": "🍝", "tarte-salee-tomate-moutarde": "🥧",
+  "chili-vegetarien": "🌶️", "veloute-potimarron": "🎃", "falafels-maison": "🧆",
+  "pates-ricotta-courgette": "🍋", "blanquette-veau": "🍲", "cassoulet": "🥘",
+  "souffle-fromage": "🧁", "steak-poivre": "🥩", "gratin-dauphinois": "🥔",
+  "saumon-unilaterale": "🐟", "poulet-basquaise": "🍗", "clafoutis-cerises": "🍒",
+  "cheeseburger-bistro": "🍔", "poke-bowl-saumon": "🥗", "houmous-maison": "🧆",
+  "galette-complete": "🥞", "tarte-fine-tomate-chevre": "🍕"
 };
 
 async function chargerRecettes() {
@@ -27,7 +37,6 @@ async function chargerRecettes() {
     ingredients: (r.ingredients || []).map(i => (typeof i === "string" ? i : i.quantite + " de " + i.nom)),
   }));
 }
-
 
 async function chargerCours() {
   const liste = await fetch("https://api.github.com/repos/vbricier/ma-cuisine/contents/content/lessons").then(r => r.json());
@@ -59,7 +68,7 @@ const RECETTES_SECOURS = [
   },
 ];
 
-let COURS = [
+COURS = [
   {
     id: "cours-sauces",
     titre: "Les 5 sauces mères",
@@ -164,7 +173,7 @@ let COURS = [
 // Carte d'identité des produits (5 par jour : végétal, fromage, viande, poisson, herbe)
 // ============================================================
 
-let PRODUITS = {
+PRODUITS = {
   vegetal: [
     {
       nom: "Le potimarron",
@@ -1223,6 +1232,81 @@ function App() {
                 {profil.exclusions.length ? (
                   <div className="flex flex-wrap gap-1.5">
                     {profil.exclusions.map(a => (
+                      <button key={a} onClick={() => setProfilAndSave(p => ({ ...p, exclusions: p.exclusions.filter(x => x !== a) }))}
+                        className="px-2 py-1 rounded-full bg-rose-100 text-rose-700 text-xs font-medium">
+                        {a} ✕
+                      </button>
+                    ))}
+                  </div>
+                ) : <p className="text-stone-400 text-sm">Aucun, tu es omnivore !</p>}
+              </div>
+
+              <div>
+                <div className="text-xs uppercase tracking-wide text-stone-400 font-medium mb-2">Rythme</div>
+                <div className="flex gap-2">
+                  {RYTHMES.map((r, i) => (
+                    <button key={r} onClick={() => setProfilAndSave(p => ({ ...p, rythme: i }))}
+                      className={`flex-1 px-2 py-2 rounded-xl border text-sm ${profil.rythme === i ? "bg-amber-500 text-white border-amber-500" : "bg-white border-stone-200"}`}>
+                      {r}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              <div>
+                <div className="text-xs uppercase tracking-wide text-stone-400 font-medium mb-2">Plat de rêve</div>
+                <input
+                  className="w-full rounded-xl border border-stone-200 px-3 py-2 text-sm focus:outline-none focus:border-amber-400"
+                  value={profil.platReve || ""}
+                  onChange={e => setProfilAndSave(p => ({ ...p, platReve: e.target.value }))}
+                  placeholder="Ex : un soufflé au chocolat..."
+                />
+              </div>
+            </div>
+
+            <div className="bg-white rounded-2xl shadow-sm border border-stone-100 p-5">
+              <div className="text-xs uppercase tracking-wide text-stone-400 font-medium mb-2">🎓 Mes quiz gastronomiques</div>
+              <div className="space-y-2">
+                {COURS.map(c => {
+                  const s = loadQuizScore(c.id);
+                  return (
+                    <div key={c.id} className="flex items-center gap-3 text-sm">
+                      <span className="text-lg">{c.image}</span>
+                      <span className="flex-1 text-stone-700">{c.titre}</span>
+                      {s === null ? (
+                        <span className="text-stone-400 text-xs">Pas encore tenté</span>
+                      ) : (
+                        <span className={`px-2 py-0.5 rounded-full text-xs font-semibold ${s === c.quiz.length ? "bg-emerald-100 text-emerald-700" : s >= c.quiz.length / 2 ? "bg-amber-100 text-amber-700" : "bg-rose-100 text-rose-700"}`}>
+                          {s}/{c.quiz.length}
+                        </span>
+                      )}
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          </section>
+        )}
+      </div>
+
+      {/* Barre de navigation */}
+      <nav className="fixed bottom-0 left-0 right-0 bg-white border-t border-stone-100 flex py-2 pb-[env(safe-area-inset-bottom)] max-w-md mx-auto">
+        {[
+          { id: "accueil", icone: "🍳", label: "Cuisiner" },
+          { id: "marche", icone: "🛒", label: "Marché" },
+          { id: "cours", icone: "🎓", label: "Apprendre" },
+          { id: "carnet", icone: "📖", label: "Carnet" },
+          { id: "profil", icone: "👤", label: "Profil" },
+        ].map(t => (
+          <button key={t.id} onClick={() => setOnglet(t.id)} className="flex-1 flex flex-col items-center gap-0.5 py-1 min-w-0">
+            <span className={`text-xl transition-transform ${onglet === t.id ? "scale-110" : "opacity-50 grayscale"}`}>{t.icone}</span>
+            <span className={`text-[10px] truncate ${onglet === t.id ? "text-amber-600 font-semibold" : "text-stone-400"}`}>{t.label}</span>
+          </button>
+        ))}
+      </nav>
+    </div>
+  );
+}
 
 
 ReactDOM.createRoot(document.getElementById("root")).render(<App />);
