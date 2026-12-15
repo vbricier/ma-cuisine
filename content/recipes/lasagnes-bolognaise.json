@@ -1,0 +1,64 @@
+{
+  "id": "lasagnes-bolognaise",
+  "titre": "Lasagnes à la bolognaise",
+  "categorie": "Cuisine italienne",
+  "themes": [
+    "italienne"
+  ],
+  "saisons": "toutes",
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "2 h",
+  "portions": 6,
+  "ingredients": [
+    {
+      "nom": "feuilles de lasagne",
+      "quantite": "12",
+      "allergene": true
+    },
+    {
+      "nom": "viande hachée de bœuf",
+      "quantite": "600 g"
+    },
+    {
+      "nom": "tomates concassées",
+      "quantite": "800 g"
+    },
+    {
+      "nom": "carotte",
+      "quantite": "1"
+    },
+    {
+      "nom": "oignon",
+      "quantite": "1"
+    },
+    {
+      "nom": "céleri branche",
+      "quantite": "1 branche"
+    },
+    {
+      "nom": "vin rouge",
+      "quantite": "10 cl"
+    },
+    {
+      "nom": "béchamel",
+      "quantite": "60 cl",
+      "allergene": true
+    },
+    {
+      "nom": "parmesan râpé",
+      "quantite": "150 g",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Ragù : faire suer carotte, oignon et céleri hachés 8 min, ajouter la viande, saisir 10 min.",
+    "Déglacer au vin, ajouter les tomates, saler, cuire à feu doux 1 h 30 en remuant de temps en temps.",
+    "Béchamel : beurre + farine + lait, sel, noix de muscade.",
+    "Montage : un fond de béchamel, feuilles de lasagne, ragù, béchamel, parmesan, et rebelote 4 fois.",
+    "Four à 180 °C, 40 min : gratiné mais encore moelleux au centre. Repos 10 min avant de couper."
+  ],
+  "conseil": "Le ragù doit mijoter longuement : les saveurs se fondent, l'acidité des tomates s'adoucit. Un ragù cuit 30 min reste « tomate + viande » ; à 1 h 30, il devient un plat.",
+  "anecdote": "La recette traditionnelle de Bologne s'appelle « lasagne alla bolognese » et n'utilise historiquement pas de mozzarella : les puristes de Bologne y voient une hérésie napolitaine. Le plat est inscrit au patrimoine de la ville depuis 2003.",
+  "equilibre": "Viande + légumes + féculents + fromage : repas complet dans un seul plat. Une salade verte pour la fraîcheur."
+}

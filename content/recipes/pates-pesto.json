@@ -1,0 +1,56 @@
+{
+  "id": "pates-pesto",
+  "titre": "Pâtes au pesto alla genovese",
+  "categorie": "Cuisine italienne",
+  "themes": [
+    "italienne",
+    "vegetarien"
+  ],
+  "saisons": [
+    "ete",
+    "printemps"
+  ],
+  "difficulte": 1,
+  "cout": 2,
+  "temps": "20 min",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "trofie ou fusilli",
+      "quantite": "400 g",
+      "allergene": true
+    },
+    {
+      "nom": "basilic frais",
+      "quantite": "1 gros bouquet"
+    },
+    {
+      "nom": "parmesan",
+      "quantite": "60 g",
+      "allergene": true
+    },
+    {
+      "nom": "pignons de pin",
+      "quantite": "40 g"
+    },
+    {
+      "nom": "ail",
+      "quantite": "1 gousse",
+      "allergene": true
+    },
+    {
+      "nom": "huile d'olive fruitée",
+      "quantite": "12 cl"
+    }
+  ],
+  "etapes": [
+    "Piler l'ail et les pignons au mortier (ou mixer brièvement, par à-coups).",
+    "Ajouter le basilic, piler sans insister pour éviter de le noircir.",
+    "Verser l'huile d'olive doucement en remuant, puis le parmesan. Pas de cuisson : le pesto est un cru assaisonné.",
+    "Cuire les pâtes, égoutter en gardant une louche d'eau de cuisson.",
+    "Mélanger les pâtes, le pesto et un filet d'eau de cuisson : la sauce doit napper sans être grasse."
+  ],
+  "conseil": "Le pesto ne se cuit pas : la chaleur détruit le parfum du basilic et fait trancher l'émulsion d'huile. Toujours mélanger hors du feu, dans la poêle encore chaude mais éteinte.",
+  "anecdote": "La recette du pesto à Gênes est encadrée par un « brotherhood » locale (la Confraternità del Pesto), qui interdit formellement le mixeur électrique trop puissant : l'oxydation rapide du basilic donne un pesto noir et amer. Le mortier de marbre reste l'outil officiel.",
+  "equilibre": "Basilic + huile + fromage : végétarien et équilibré, ajoutez des tomates cerises et des courgettes rôties pour un repas complet."
+}

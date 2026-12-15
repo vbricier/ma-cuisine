@@ -1,0 +1,61 @@
+{
+  "id": "gyoza-poulet",
+  "titre": "Gyoza au poulet",
+  "categorie": "Cuisine asiatique",
+  "themes": [
+    "asiatique",
+    "japonaise",
+    "streetfood"
+  ],
+  "saisons": "toutes",
+  "difficulte": 3,
+  "cout": 1,
+  "temps": "1 h",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "feuilles de gyoza",
+      "quantite": "40",
+      "allergene": true
+    },
+    {
+      "nom": "poulet haché",
+      "quantite": "500 g"
+    },
+    {
+      "nom": "chou chinois haché fin",
+      "quantite": "200 g"
+    },
+    {
+      "nom": "gingembre",
+      "quantite": "20 g"
+    },
+    {
+      "nom": "ail",
+      "quantite": "1 gousse",
+      "allergene": true
+    },
+    {
+      "nom": "sauce soja",
+      "quantite": "2 c. à s."
+    },
+    {
+      "nom": "huile de sésame",
+      "quantite": "1 c. à c."
+    },
+    {
+      "nom": "huile neutre",
+      "quantite": "2 c. à s."
+    }
+  ],
+  "etapes": [
+    "Mélanger poulet, chou, gingembre, ail, sauce soja, huile de sésome.",
+    "Garnir chaque feuille d'une noix de farce, mouiller le bord à l'eau, plier en demi-lune en pinçant : l'air doit sortir.",
+    "Chauffer 1 c. à s. d'huile dans une poêle, poser les gyoza 2 min : le dessous dore.",
+    "Verser 1 cm d'eau, couvrir, laisser cuire à la vapeur 6 min.",
+    "Découvrir, laisser l'eau s'évaporer et le dessau recroustiller 1 min. Servir avec une sauce soja-vinaigre de riz."
+  ],
+  "conseil": "Le triple cuisson (doré + vapeur + recroustillé) est la signature du gyoza japonais, différent du ravioli chinois simplement bouilli. Ne retournez jamais les gyoza : c'est le dessous seul qui doit être doré.",
+  "anecdote": "Les gyoza sont arrivés au Japon après la Seconde Guerre mondiale, rapportés de Mandchourie par les soldats. Ils sont plus fins et plus aillés que leurs cousins chinois, adaptés au goût japonais pour les textures croustillantes et les sauces à tremper.",
+  "equilibre": "Viande + légume + féculent en quantité faible : servez avec une soupe miso et du riz pour un repas japonais complet."
+}

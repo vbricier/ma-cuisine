@@ -1,0 +1,55 @@
+{
+  "id": "riz-cantonais",
+  "titre": "Riz cantonais",
+  "categorie": "Cuisine asiatique",
+  "themes": [
+    "asiatique",
+    "streetfood"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 1,
+  "temps": "30 min",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "riz jasmin cuit la veille",
+      "quantite": "400 g"
+    },
+    {
+      "nom": "œufs",
+      "quantite": "3",
+      "allergene": true
+    },
+    {
+      "nom": "petits pois",
+      "quantite": "150 g"
+    },
+    {
+      "nom": "lardons ou jambon en dés",
+      "quantite": "150 g"
+    },
+    {
+      "nom": "sauce soja",
+      "quantite": "2 c. à s."
+    },
+    {
+      "nom": "huile de sésame",
+      "quantite": "1 c. à c."
+    },
+    {
+      "nom": "oignon nouveau",
+      "quantite": "2"
+    }
+  ],
+  "etapes": [
+    "Cuire le riz la veille et le réfrigérer : c'est LA condition du riz sauté qui ne colle pas.",
+    "Brouiller les œufs dans 1 c. à s. d'huile chaude, ils doivent rester moelleux, réserver.",
+    "Sauter lardons et petits pois 3 min à feu vif.",
+    "Ajouter le riz froid en écrasant les grumeaux, sauter 5 min en remuant sans arrêt.",
+    "Rendre les œufs, arroser de sauce soja et d'huile de sésame hors du feu, parsemer d'oignon nouveau."
+  ],
+  "conseil": "Le riz de la veille a perdu son humidité de surface : chaque grain se sépare et absorbe la sauce au lieu de coller. Le riz du jour donne un riz sauté pâteux, c'est physique, pas une question de talent.",
+  "anecdote": "Le riz cantonais tel qu'on le connaît en France n'existe presque pas à Canton : c'est une adaptation des restaurants chinois d'outre-mer, adaptée aux ingrédients locaux. À Canton, on trouve plutôt le « riz sauté au wok » avec des ingrédients du jour.",
+  "equilibre": "Œufs + jambon + légumes + riz : plat unique équilibré et anti-gaspi, idéal pour finir les restes."
+}

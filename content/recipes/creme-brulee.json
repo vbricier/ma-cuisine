@@ -1,0 +1,48 @@
+{
+  "id": "creme-brulee",
+  "titre": "Crème brûlée à la vanille",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "patisserie",
+    "vegetarien"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 1,
+  "temps": "1 h + 4 h de froid",
+  "portions": 6,
+  "ingredients": [
+    {
+      "nom": "crème liquide entière",
+      "quantite": "50 cl",
+      "allergene": true
+    },
+    {
+      "nom": "jaunes d'œufs",
+      "quantite": "6",
+      "allergene": true
+    },
+    {
+      "nom": "sucre",
+      "quantite": "60 g"
+    },
+    {
+      "nom": "gousse de vanille",
+      "quantite": "1"
+    },
+    {
+      "nom": "cassonade (pour la croûte)",
+      "quantite": "3 c. à s."
+    }
+  ],
+  "etapes": [
+    "Faire infuser la vanille dans la crème chaude 15 min, couverte.",
+    "Mélanger (sans fouetter) jaunes et sucre, verser la crème filtrée.",
+    "Verser en ramequins, cuire au bain-marie au four à 150 °C, 35 à 40 min : la crème doit frémir à peine au centre.",
+    "Réfrigérer 4 h minimum.",
+    "Saupoudrer de cassonade, caraméliser au chalumeau (ou sous le gril très chaud) juste avant de servir."
+  ],
+  "conseil": "Ne jamais faire bouillir la crème ni fouetter les jaunes : les bulles d'air deviennent des trous dans la crème cuite. Et la crème se cuit à 84 °C : au-delà, elle tranche.",
+  "anecdote": "La première recette imprimée de crème brûlée date de 1691, dans le « Cuisinier royal et bourgeois » de Massialot. Le cassage de la croûte du bout de la cuillère fait partie du cérémonial : les restaurants réservent souvent des cuillères légères pour l'occasion.",
+  "equilibre": "Crème et sucre, pur plaisir : une petite portion après un repas léger de légumes."
+}

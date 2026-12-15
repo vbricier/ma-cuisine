@@ -1,0 +1,54 @@
+{
+  "id": "carbonara",
+  "titre": "Pâtes carbonara (la vraie, sans crème)",
+  "categorie": "Cuisine italienne",
+  "themes": [
+    "italienne"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "20 min",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "spaghetti",
+      "quantite": "400 g",
+      "allergene": true
+    },
+    {
+      "nom": "guanciale ou lardons",
+      "quantite": "200 g"
+    },
+    {
+      "nom": "jaunes d'œufs",
+      "quantite": "4",
+      "allergene": true
+    },
+    {
+      "nom": "pecorino ou parmesan râpé",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "poivre noir",
+      "quantite": "1 c. à s. concassé"
+    }
+  ],
+  "etapes": [
+    "Faire rissoler le guanciale à feu doux 8 min : le gras doit fondre et devenir croustillant. Couper le feu.",
+    "Cuire les spaghetti al dente dans une eau peu salée (le pecorino sale déjà).",
+    "Mélanger jaunes, fromage et poivre en une crème épaisse.",
+    "Égoutter les pâtes en gardant une louche d'eau de cuisson, verser dans la poêle tiède hors du feu.",
+    "Ajouter la crème d'œufs et remuer énergiquement en ajoutant un peu d'eau de cuisson : la sauce doit devenir crémeuse, jamais cuite (l'œuf coagulerait)."
+  ],
+  "conseil": "Tout se joue hors du feu : la carbonara crème dans la chaleur résiduelle des pâtes. Si l'œuf chauffe trop, vous obtenez une omelette. L'eau de cuisson chargée d'amidon lie la sauce, pas la crème.",
+  "anecdote": "La vraie carbonara romaine ne contient ni crème ni oignon ni ail. La recette apparaît à Rome dans les années 1950, après la guerre : la poudre d'œufs des rations américaines a inspiré la liaison crémeuse. La crème est une invention de la cuisine industrielle française pour stabiliser les plats à réchauffer.",
+  "equilibre": "Œufs + fromage + lard : plat riche. Une salade de roquette à côté suffit pour équilibrer.",
+  "variantes": [
+    {
+      "si_exclu": "lardons",
+      "remplacer_par": "200 g de champignons de Paris rissolés (version végétarienne)"
+    }
+  ]
+}

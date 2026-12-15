@@ -1,0 +1,44 @@
+{
+  "id": "mousse-chocolat",
+  "titre": "Mousse au chocolat aérienne",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "patisserie",
+    "vegetarien"
+  ],
+  "saisons": "toutes",
+  "difficulte": 1,
+  "cout": 1,
+  "temps": "20 min + 3 h de froid",
+  "portions": 6,
+  "ingredients": [
+    {
+      "nom": "chocolat noir",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "œufs",
+      "quantite": "6",
+      "allergene": true
+    },
+    {
+      "nom": "sucre",
+      "quantite": "20 g"
+    },
+    {
+      "nom": "pincée de sel",
+      "quantite": "1"
+    }
+  ],
+  "etapes": [
+    "Faire fondre le chocolat au bain-marie, laisser tiédir 5 min.",
+    "Incorporer les jaunes un par un au chocolat tiède.",
+    "Monter les blancs en neige avec le sucre et le sel, jusqu'à une texture ferme et brillante.",
+    "Incorporer 1/3 des blancs vivement pour détendre, puis le reste délicatement, en soulevant la masse.",
+    "Réfrigérer 3 h minimum dans des ramequins individuels."
+  ],
+  "conseil": "Le chocolat doit tiédir avant les jaunes, sinon les jaunes cuisent et grainent. Et le premier tiers de blancs s'incorpore brutalement pour détendre la pâte : le reste, en douceur, pour garder les bulles d'air qui font la mousse.",
+  "anecdote": "La mousse au chocolat sans crème, seulement des œufs, est la recette familiale française par excellence : le TGV de la pâtisserie, rapide, inratable si l'on respecte le tiédissement du chocolat. Les cuisiniers ajoutent parfois un filet de Grand Marnier.",
+  "equilibre": "Œufs + chocolat : protéines et plaisir. Une mousse légère qui convient après un repas consistant."
+}

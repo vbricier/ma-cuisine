@@ -1,0 +1,55 @@
+{
+  "id": "tarte-pommes",
+  "titre": "Tarte aux pommes classique",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "patisserie",
+    "vegetarien"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 2,
+  "cout": 1,
+  "temps": "1 h",
+  "portions": 8,
+  "ingredients": [
+    {
+      "nom": "pommes (Reinettes ou Boskoop)",
+      "quantite": "8"
+    },
+    {
+      "nom": "pâte brisée",
+      "quantite": "1",
+      "allergene": true
+    },
+    {
+      "nom": "sucre",
+      "quantite": "80 g"
+    },
+    {
+      "nom": "beurre",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "compote de pommes non sucrée",
+      "quantite": "300 g"
+    },
+    {
+      "nom": "cannelle (optionnel)",
+      "quantite": "1 pincée"
+    }
+  ],
+  "etapes": [
+    "Étaler la pâte dans un moule, piquer à la fourchette, précuire 12 min à 180 °C.",
+    "Tapisser le fond d'une couche de compote fine.",
+    "Couper les pommes en fines lamelles, les ranger en rosace serrée.",
+    "Parsemer de sucre, de beurre en noisettes, de cannelle.",
+    "Cuire 35 min à 180 °C : les bords caramélisés, les pommes fondantes mais tenant encore."
+  ],
+  "conseil": "Le duo compote + pommes fraîches donne une tarte moelleuse au fond et structurée au dessus : la version seulement aux lamelles reste sèche en bouche.",
+  "anecdote": "La Reinette du Vigan, la Boskoop, la Gala : chaque variété a son usage. Les pommes à cuire se distinguent des pommes à croquer : elles tiennent à la cuisson sans se déliter. Une pomme à couteau en tarte devient purée.",
+  "equilibre": "Dessert aux fruits, naturellement léger : compote non sucrée + pommes, le beurre reste raisonnable."
+}

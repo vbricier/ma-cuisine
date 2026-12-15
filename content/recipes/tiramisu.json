@@ -1,0 +1,53 @@
+{
+  "id": "tiramisu",
+  "titre": "Tiramisu classique",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "patisserie",
+    "italienne"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "25 min + 6 h de froid",
+  "portions": 8,
+  "ingredients": [
+    {
+      "nom": "mascarpone",
+      "quantite": "500 g",
+      "allergene": true
+    },
+    {
+      "nom": "œufs",
+      "quantite": "4",
+      "allergene": true
+    },
+    {
+      "nom": "sucre",
+      "quantite": "100 g"
+    },
+    {
+      "nom": "biscuits à la cuillère (ou savoiardi)",
+      "quantite": "250 g",
+      "allergene": true
+    },
+    {
+      "nom": "café fort refroidi",
+      "quantite": "30 cl"
+    },
+    {
+      "nom": "cacao amer",
+      "quantite": "2 c. à s."
+    }
+  ],
+  "etapes": [
+    "Fouetter jaunes et sucre jusqu'à blanchiment, incorporer le mascarpone à température ambiante.",
+    "Monter les blancs en neige souple, les incorporer délicatement.",
+    "Tremper rapidement les biscuits dans le café (2 secondes par face, pas plus : ils doivent rester structurés).",
+    "Alterner en verrines ou dans un plat : couche de biscuits, couche de crème, deux fois.",
+    "Réfrigérer 6 h minimum, saupoudrer de cacao juste avant de servir."
+  ],
+  "conseil": "Le trempage des biscuits est le point critique : trop imbibés, le tiramisu devient liquide ; pas assez, il reste sec. Deux secondes par face, la texture au cœur du biscuit doit rester ferme.",
+  "anecdote": "Le tiramisu signifie « remonte-moi » en italien, pour son café sucré et sa charge énergétique. Il aurait été créé dans les années 1960 au restaurant « Le Beccherie » à Trévise. Le cacao sur le dessus doit être amer : il équilibre le sucre de la crème.",
+  "equilibre": "Œufs + mascarpone + café : riche. Petites portions, et il adore suivre un repas léger."
+}

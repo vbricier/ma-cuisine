@@ -1,0 +1,67 @@
+{
+  "id": "nouilles-sautees-vegetables",
+  "titre": "Nouilles sautées végétariennes au wok",
+  "categorie": "Cuisine asiatique",
+  "themes": [
+    "asiatique",
+    "vegetarien"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 1,
+  "temps": "25 min",
+  "portions": 3,
+  "ingredients": [
+    {
+      "nom": "nouilles chinoises (blé ou riz)",
+      "quantite": "250 g"
+    },
+    {
+      "nom": "carotte",
+      "quantite": "2"
+    },
+    {
+      "nom": "poivron",
+      "quantite": "1"
+    },
+    {
+      "nom": "brocoli",
+      "quantite": "200 g"
+    },
+    {
+      "nom": "champignons shiitaké",
+      "quantite": "150 g"
+    },
+    {
+      "nom": "sauce soja",
+      "quantite": "3 c. à s."
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": true
+    },
+    {
+      "nom": "gingembre",
+      "quantite": "15 g"
+    },
+    {
+      "nom": "huile de sésame",
+      "quantite": "1 c. à c."
+    },
+    {
+      "nom": "graines de sésame",
+      "quantite": "1 c. à s."
+    }
+  ],
+  "etapes": [
+    "Cuire les nouilles 1 min de moins que le temps indiqué, rincer à l'eau froide, huiler légèrement.",
+    "Sauter chaque légume séparément 2 min à feu très vif : carottes d'abord, puis poivron, brocoli, shiitakés. Réserver.",
+    "Faire sauter ail et gingembre 30 secondes, ajouter les nouilles, 2 min de sauté.",
+    "Rendre les légumes, arroser de sauce soja, caraméliser 1 min.",
+    "Hors du feu, huile de sésame et sésame grillé."
+  ],
+  "conseil": "Sauter les légumes séparément n'est pas du perfectionnisme : chacun a son temps de cuisson optimal, et tout ensemble à la fois vous donne des carottes dures et des poivrons mous. 10 minutes de vigilance au wok valent une fondation de saveurs.",
+  "anecdote": "Les nouilles sautées existent dans toute l'Asie sous des dizaines de noms : chow mein en Chine, yakisoba au Japon, mee goreng en Indonésie. La constante : le wok chaud et l'ordre des ajouts, héritage des cuisines de rue où chaque client attend son plat en 3 minutes.",
+  "equilibre": "Légumes variés + féculents + sésame : végétarien complet. Ajoutez un œuf ou du tofu pour les protéines."
+}

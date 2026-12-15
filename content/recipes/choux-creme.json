@@ -1,0 +1,57 @@
+{
+  "id": "choux-creme",
+  "titre": "Choux à la crème (pâte à choux)",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "patisserie"
+  ],
+  "saisons": "toutes",
+  "difficulte": 3,
+  "cout": 1,
+  "temps": "1 h",
+  "portions": 12,
+  "ingredients": [
+    {
+      "nom": "eau",
+      "quantite": "25 cl"
+    },
+    {
+      "nom": "beurre",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "farine",
+      "quantite": "150 g",
+      "allergene": true
+    },
+    {
+      "nom": "œufs",
+      "quantite": "4",
+      "allergene": true
+    },
+    {
+      "nom": "sucre",
+      "quantite": "1 pincée"
+    },
+    {
+      "nom": "sel",
+      "quantite": "1 pincée"
+    },
+    {
+      "nom": "crème pâtissière ou chantilly",
+      "quantite": "50 cl",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Porter eau, beurre, sucre et sel à ébullition. Hors du feu, verser toute la farine d'un coup, remuer énergiquement.",
+    "Sécher la pâte 2 min à feu doux en remuant : elle forme une boule qui se décolle.",
+    " Incorporer les œufs un par un hors du feu, la pâte doit former un ruban souple.",
+    "Pocher des choux de 4 cm sur plaque, four à 190 °C pendant 25 min sans jamais ouvrir le four.",
+    "Fendre les choux refroidis et garnir de crème au choix."
+  ],
+  "conseil": "Ne jamais ouvrir le four pendant la cuisson : la vapeur qui fait gonfler les choux s'échapperait et ils retomberaient définitivement. Un choux réussi est creux et léger comme un ballon.",
+  "anecdote": "La pâte à choux a été inventée en 1540 par Popelini, cuisinier de Catherine de Médicis, qui appelait ses petits gâteaux « popelins ». Le nom « choux » vient de leur forme de chou cabus une fois cuits.",
+  "equilibre": "Pâtisserie à la crème : à réserver aux occasions, et déguster le jour de la fabrication."
+}

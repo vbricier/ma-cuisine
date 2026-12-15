@@ -1,0 +1,74 @@
+{
+  "id": "pad-thai",
+  "titre": "Pad Thaï aux crevettes",
+  "categorie": "Cuisine asiatique",
+  "themes": [
+    "asiatique"
+  ],
+  "saisons": "toutes",
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "30 min",
+  "portions": 2,
+  "ingredients": [
+    {
+      "nom": "nouilles de riz",
+      "quantite": "200 g"
+    },
+    {
+      "nom": "crevettes",
+      "quantite": "200 g"
+    },
+    {
+      "nom": "œufs",
+      "quantite": "2",
+      "allergene": true
+    },
+    {
+      "nom": "sauce poisson (nam pla)",
+      "quantite": "3 c. à s."
+    },
+    {
+      "nom": "tamarin (ou sauce pad thaï)",
+      "quantite": "2 c. à s."
+    },
+    {
+      "nom": "sucre de palme (ou sucre)",
+      "quantite": "1 c. à s."
+    },
+    {
+      "nom": "tofu ferme",
+      "quantite": "100 g"
+    },
+    {
+      "nom": "arachides grillées",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "soja germé",
+      "quantite": "100 g"
+    },
+    {
+      "nom": "citron vert",
+      "quantite": "1"
+    }
+  ],
+  "etapes": [
+    "Réhydrater les nouilles 20 min dans l'eau tiède : elles doivent rester fermes, elles finiront en cuisson.",
+    "Mélanger sauce poisson, tamarin, sucre : la sauce doit être équilibrée sucré-salé-acide.",
+    "Sauter tofu et crevettes 2 min à feu très vif dans un wok chaud.",
+    "Repousser sur les bords, casser les œufs au centre, brouiller 30 secondes.",
+    "Ajouter les nouilles et la sauce, sauter 3 min. Hors du feu, ajouter soja germé et arachides concassées.",
+    "Servir avec un quartier de citron vert, à presser sur l'assiette."
+  ],
+  "conseil": "Le wok doit être si chaud qu'il fume avant l'ajout : c'est ce qui donne aux plats sautés asiatiques ce goût de « wok hei », la brûlure parfumée des cuissons de rue. À feu moyen, le plat mijote et devient une soupe de nouilles.",
+  "anecdote": "Le pad thaï est en partie un plat politique : dans les années 1930, le gouvernement thaïlandais l'a promu pour renforcer l'identité nationale et réduire la consommation de riz. La recette standardisée a été distribuée dans tout le pays, avec des ingrédients bon marché.",
+  "equilibre": "Protéines + légumes + féculents + fruits à coque : plat presque complet. Le citron vert apporte la fraîcheur.",
+  "variantes": [
+    {
+      "si_exclu": "crevettes",
+      "remplacer_par": "poulet émincé ou tofu seul"
+    }
+  ]
+}

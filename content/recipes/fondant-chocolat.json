@@ -1,0 +1,50 @@
+{
+  "id": "fondant-chocolat",
+  "titre": "Fondant au chocolat",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "patisserie",
+    "vegetarien"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "30 min",
+  "portions": 6,
+  "ingredients": [
+    {
+      "nom": "chocolat noir 70 %",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "beurre",
+      "quantite": "150 g",
+      "allergene": true
+    },
+    {
+      "nom": "œufs",
+      "quantite": "4",
+      "allergene": true
+    },
+    {
+      "nom": "sucre",
+      "quantite": "100 g"
+    },
+    {
+      "nom": "farine",
+      "quantite": "60 g",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Faire fondre chocolat et beurre au bain-marie, lisser.",
+    "Fouetter œufs et sucre jusqu'à ce que le mélange blanchisse légèrement.",
+    "Incorporer le chocolat fondu, puis la farine tamisée.",
+    "Beurrer et fariner 6 ramequins, remplir aux 3/4.",
+    "Four à 200 °C, 10 à 12 min : les bords pris, le centre tremblant. Démouler de suite."
+  ],
+  "conseil": "C'est un jeu de 2 minutes : à 10 min le cœur coule, à 14 il a disparu. Faites un test avec un ramequin et notez le temps exact de votre four, car chaque four a son caractère.",
+  "anecdote": "Le fondant serait né d'un accident de Michel Bras en 1981 : un gâteau au chocolat retiré du four trop tôt, dont le cœur coulant séduit les clients. La technique du cœur figé au congélateur entouré d'appareil chaud a été inventée par hasard, par erreur de manipulation.",
+  "equilibre": "Gourmandise riche : portion petite, plaisir grand. Servez avec une crème anglaise légère pour l'équilibre."
+}

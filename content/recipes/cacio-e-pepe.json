@@ -1,0 +1,40 @@
+{
+  "id": "cacio-e-pepe",
+  "titre": "Cacio e pepe",
+  "categorie": "Cuisine italienne",
+  "themes": [
+    "italienne",
+    "vegetarien"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 1,
+  "temps": "15 min",
+  "portions": 2,
+  "ingredients": [
+    {
+      "nom": "spaghetti",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "pecorino romano râpé fin",
+      "quantite": "120 g",
+      "allergene": true
+    },
+    {
+      "nom": "poivre noir concassé",
+      "quantite": "2 c. à s."
+    }
+  ],
+  "etapes": [
+    "Torréfier le poivre à sec 1 min dans une poêle chaude : il libère ses arômes.",
+    "Cuire les spaghetti dans très peu d'eau (elles doivent finir à moitié couvertes), l'eau devient très amylacée.",
+    "Mélanger le pecorino avec un peu d'eau de cuisson refroidie pour obtenir une pâte épaisse et souple.",
+    "Égoutter les pâtes, les verser dans la poêle au poivre, hors du feu.",
+    "Ajouter la crème de pecorino et remuer en ajoutant de l'eau de cuisson petit à petit : la sauce doit napper, jamais granuler."
+  ],
+  "conseil": "L'eau de cuisson doit être presque une « colle » d'amidon : c'est elle qui émulsionne avec le fromage. Si l'eau est trop chaude au moment du mélange, le fromage fond en filaments élastiques au lieu de créer une sauce.",
+  "anecdote": "Cacio e pepe est le plat des bergers romains : pecorino et poivre se conservaient des semaines dans les montagnes, contrairement aux sauces. Trois ingrédients, aucun_place_à_l'erreur : les Romains disent qu'elle trahit les cuisiniers pressés.",
+  "equilibre": "Fromage + féculents : plat simple et riche, parfait avec une salade ou des légumes grillés en accompagnement."
+}

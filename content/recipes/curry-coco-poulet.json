@@ -1,0 +1,68 @@
+{
+  "id": "curry-coco-poulet",
+  "titre": "Poulet au curry coco",
+  "categorie": "Cuisine asiatique",
+  "themes": [
+    "asiatique"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "40 min",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "filets de poulet",
+      "quantite": "600 g"
+    },
+    {
+      "nom": "lait de coco",
+      "quantite": "40 cl"
+    },
+    {
+      "nom": "pâte de curry rouge",
+      "quantite": "2 c. à s."
+    },
+    {
+      "nom": "oignon",
+      "quantite": "1"
+    },
+    {
+      "nom": "poivron rouge",
+      "quantite": "1"
+    },
+    {
+      "nom": "citron vert",
+      "quantite": "1"
+    },
+    {
+      "nom": "nuoc-mâm ou sauce poisson",
+      "quantite": "1 c. à s."
+    },
+    {
+      "nom": " basilic thaï ou coriandre",
+      "quantite": "1 bouquet"
+    },
+    {
+      "nom": "huile",
+      "quantite": "1 c. à s."
+    }
+  ],
+  "etapes": [
+    "Émincer le poulet en lamelles, saler.",
+    "Faire revenir l'oignon 3 min, ajouter la pâte de curry et torréfier 1 min : les épices se révèlent au gras chaud.",
+    "Ajouter le poulet, saisir 3 min en remuant pour l'enrober.",
+    "Verser le lait de coco, ajouter le poivron en lanières, laisser frémir 15 min : la sauce épaissit légèrement.",
+    "Hors du feu, ajuster avec le nuoc-mâm et un jus de citron vert, parsemer d'herbes fraîches.",
+    "Servir avec du riz jasmin."
+  ],
+  "conseil": "La pâte de curry doit torréfier dans l'huile AVANT le lait de coco, sinon les saveurs restent crues et poudrées. Et le lait de coco ne doit jamais bouillir fort : il sépare et grainule à gros bouillons.",
+  "anecdote": "Le curry thaï n'est pas une poudre mais une pâte : piments, citronnelle, galanga, combava pilés ensemble. Le mot « curry » vient du tamoul « kari », qui signifie simplement « sauce ». Chaque région thaïlandaise a sa pâte, plus ou moins brûlante.",
+  "equilibre": "Protéines + lait de coco (gras) + légumes + riz : équilibré. Le citron vert en fin de cuisson réveille tout.",
+  "variantes": [
+    {
+      "si_exclu": "poivron",
+      "remplacer_par": "haricots plats ou courgette en fines tranches"
+    }
+  ]
+}

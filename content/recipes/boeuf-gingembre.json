@@ -1,0 +1,62 @@
+{
+  "id": "boeuf-gingembre",
+  "titre": "Bœuf sauté au gingembre",
+  "categorie": "Cuisine asiatique",
+  "themes": [
+    "asiatique"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "25 min",
+  "portions": 3,
+  "ingredients": [
+    {
+      "nom": "contre-filet ou rumsteck en fines lamelles",
+      "quantite": "500 g"
+    },
+    {
+      "nom": "gingembre frais râpé",
+      "quantite": "30 g"
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": true
+    },
+    {
+      "nom": "sauce soja",
+      "quantite": "3 c. à s."
+    },
+    {
+      "nom": "miel",
+      "quantite": "1 c. à s."
+    },
+    {
+      "nom": "brocoli",
+      "quantite": "300 g"
+    },
+    {
+      "nom": "huile de sésame",
+      "quantite": "1 c. à c."
+    },
+    {
+      "nom": "oignon nouveau",
+      "quantite": "2"
+    },
+    {
+      "nom": "riz",
+      "quantite": "250 g"
+    }
+  ],
+  "etapes": [
+    "Mariner le bœuf 15 min dans la sauce soja et le miel.",
+    "Cuire le brocoli 3 min à la vapeur ou bouillant, réserver croquant.",
+    "Sauter le bœuf en une seule couche à feu très vif, 1 min par face, réserver. Saisir par petites fournées : cuire en deux fois.",
+    "Faire sauter gingembre et ail 30 secondes dans le même wok, ajouter le brocoli, puis le bœuf.",
+    "Arroser d'un filet d'huile de sésame hors du feu, parsemer d'oignon nouveau ciselé. Servir sur le riz."
+  ],
+  "conseil": "Un wok ne se remplit jamais : trop de viande à la fois fait tomber la température, le bœuf bouille dans son eau au lieu de saisir et devient gris et caoutchouteux. Deux fournées de 1 minute valent mieux qu'une fournée de 5 minutes.",
+  "anecdote": "La découpe en lamelles fines « contre le grain » de la viande vient de la cuisine chinoise : le muscle est composé de fibres, les couper transversalement les raccourcit et rend la viande tendre même cuite vite à feu vif.",
+  "equilibre": "Viande + légumes + riz : trio parfait. Le brocoli apporte le croquant et les vitamines."
+}

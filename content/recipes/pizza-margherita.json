@@ -1,0 +1,61 @@
+{
+  "id": "pizza-margherita",
+  "titre": "Pizza margherita maison",
+  "categorie": "Cuisine italienne",
+  "themes": [
+    "italienne",
+    "vegetarien"
+  ],
+  "saisons": "toutes",
+  "difficulte": 3,
+  "cout": 1,
+  "temps": "3 h (dont 2 h de pousse)",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "farine T00 ou T45",
+      "quantite": "500 g",
+      "allergene": true
+    },
+    {
+      "nom": "eau tiède",
+      "quantite": "300 cl"
+    },
+    {
+      "nom": "levure de boulanger fraîche",
+      "quantite": "10 g"
+    },
+    {
+      "nom": "sel",
+      "quantite": "10 g"
+    },
+    {
+      "nom": "tomates concassées",
+      "quantite": "400 g"
+    },
+    {
+      "nom": "mozzarella fior di latte",
+      "quantite": "250 g",
+      "allergene": true
+    },
+    {
+      "nom": "basilic frais",
+      "quantite": "1 bouquet"
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "2 c. à s."
+    }
+  ],
+  "etapes": [
+    "Pétrir farine, eau, levure et sel 10 min : la pâte doit être souple et légèrement collante.",
+    "Laisser lever 2 h à l'abri des courants d'air.",
+    "Détendre la pâte, la diviser en 4, étirer à la main du centre vers l'extérieur, en laissant les bords épais.",
+    "Garnir : tomates concassées assaisonnées, mozzarella en morceaux, filet d'huile.",
+    "Four à chaleur maximale (250-300 °C) avec la pierre à pizza ou la plaque retournée préchauffée 20 min : cuire 7 à 9 min.",
+    "Ajouter le basilic frais à la sortie du four, jamais avant."
+  ],
+  "conseil": "Le four le plus chaud possible est le secret des pizzerias : le domicile cul vers 250 °C. Préchauffez la plaque à l'envers 20 min pour imiter la sole du four à bois, la pâte saisi en dessous et la levure cuit avant de sécher.",
+  "anecdote": "La margherita a été créée en 1889 en l'honneur de la reine Margherite de Savoie : rouge (tomate), blanc (mozzarella), vert (basilic), les trois couleurs du drapeau italien. C'est la seule pizza dont le nom est protégé par une tradition napolitaine inscrite au patrimoine de l'UNESCO.",
+  "equilibre": "Féculent + fromage + tomates : ajoutez une salade verte pour les légumes et le repas est complet."
+}
