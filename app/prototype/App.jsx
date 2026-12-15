@@ -1,0 +1,1276 @@
+---
+name: "ma-cuisine-prototype"
+title: "Ma Cuisine — Prototype PWA"
+type: "react"
+---
+
+import React from "react";
+import { motion } from "framer-motion";
+
+// ============================================================
+// Données de démonstration (à terme : content/recipes/ en JSON)
+// ============================================================
+
+const RECETTES = [
+  {
+    id: "risotto-cremeux",
+    titre: "Risotto crémeux aux champignons",
+    categorie: "Cuisine française",
+    themes: ["francaise", "vegetarien"],
+    saisons: ["automne", "hiver"],
+    difficulte: 3,
+    temps: "40 min",
+    image: "🍄",
+    ingredients: [
+      "300 g de riz arborio",
+      "250 g de champignons de Paris",
+      "1 oignon",
+      "1 l de bouillon de volaille",
+      "80 g de parmesan",
+      "10 cl de vin blanc sec",
+      "2 c. à s. d'huile d'olive",
+    ],
+    etapes: [
+      "Émincer l'oignon et les champignons.",
+      "Faire suer l'oignon dans l'huile d'olive, 3 min, sans coloration.",
+      "Ajouter le riz, remuer 2 min : il doit devenir translucide (nacre).",
+      "Verser le vin blanc et laisser évaporer complètement.",
+      "Ajouter le bouillon chaud louche par louche, en remuant souvent. Compter 18 min.",
+      "À mi-cuisson, faire revenir les champignons à part et les ajouter.",
+      "Hors du feu, incorporer le parmesan. Couvrir 2 min, puis servir aussitôt.",
+    ],
+    conseil:
+      "Le secret du risotto, c'est le mantecatura : hors du feu, ajoutez un morceau de beurre froid et le parmesan, puis secouez la casserole. L'émulsion obtenue rend le risotto brillant et crémeux, sans crème !",
+    anecdote:
+      "Le riz arborio libère son amidon pendant la cuisson : c'est lui qui crée cette texture veloutée, pas la crème. Un vrai risotto italien n'en contient jamais.",
+    equilibre: "Céréales + légumes + protéines du parmesan : ajoutez une salade verte vinaigrée pour la fraîcheur.",
+    cout: 2,
+  },
+  {
+    id: "poulet-roti",
+    titre: "Poulet rôti au citron et thym",
+    categorie: "Cuisine française",
+    themes: ["francaise", "bistronomie"],
+    saisons: "toutes",
+    difficulte: 2,
+    temps: "1 h 15",
+    image: "🍗",
+    ingredients: [
+      "1 poulet fermier de 1,5 kg",
+      "2 citrons",
+      "4 branches de thym",
+      "3 c. à s. d'huile d'olive",
+      "Sel, poivre",
+    ],
+    etapes: [
+      "Préchauffer le four à 200 °C.",
+      "Masser le poulet avec l'huile, le sel et le poivre, dedans comme dehors.",
+      "Glisser un citron coupé en deux et le thym à l'intérieur.",
+      "Enfourner 1 h, en arrosant toutes les 20 min avec le jus de cuisson.",
+      "Le poulet est cuit si le jus qui s'écoule de la cuisse est clair.",
+      "Laisser reposer 10 min avant de découper.",
+    ],
+    conseil:
+      "Le repos de la viande est capital : à la sortie du four, les jus se sont concentrés au centre. 10 minutes de repos les redistribuent, sinon ils s'échappent à la découpe et la chair paraît sèche.",
+    anecdote:
+      "Le citron à l'intérieur du poulet ne parfume presque pas la chair : il libère de la vapeur qui cuit le poulet de l'intérieur. L'astuce vient des cuissons méridionales, en cocotte.",
+    equilibre: "Protéines maigres + agrumes : servez avec des pommes de terre rôties au jus et des haricots verts.",
+    cout: 2,
+  },
+  {
+    id: "madeleines",
+    titre: "Madeleines parfumées à la fleur d'oranger",
+    categorie: "Pâtisserie",
+    themes: ["patisserie"],
+    saisons: "toutes",
+    difficulte: 2,
+    temps: "35 min + repos",
+    image: "🐚",
+    ingredients: [
+      "3 œufs",
+      "150 g de farine",
+      "130 g de sucre",
+      "130 g de beurre fondu",
+      "1 c. à c. de levure chimique",
+      "1 c. à c. d'eau de fleur d'oranger",
+      "1 pincée de sel",
+    ],
+    etapes: [
+      "Fouetter les œufs et le sucre jusqu'à ce que le mélange blanchisse et double de volume.",
+      "Ajouter la fleur d'oranger et le sel.",
+      "Incorporer la farine et la levure tamisées, puis le beurre fondu tiède.",
+      "Filmer et réfrigérer la pâte 2 h minimum : c'est indispensable.",
+      "Remplir les moules aux trois quarts et enfourner à 210 °C pendant 8 à 10 min.",
+    ],
+    conseil:
+      "La bosse des madeleines vient du choc thermique : une pâte bien froide dans un four très chaud. Ne sautez jamais l'étape du repos au frigo, c'est elle qui fait la magie.",
+    anecdote:
+      "La fameuse bosse a longtemps été un mystère : la pâte figée en surface gonfle avant de cuire. Les scientifiques l'appellent l'effet Proust, la madeleine étant liée à un des souvenirs les plus célèbres de la littérature.",
+    equilibre: "Gourmandise pure : dégustez-la avec un thé, c'est l'accord classique qui équilibre le sucre.",
+    cout: 1,
+  },
+  {
+    id: "ramen-maison",
+    titre: "Ramen rapide au poulet et œuf mariné",
+    categorie: "Cuisine asiatique",
+    themes: ["asiatique", "japonaise"],
+    saisons: ["automne", "hiver"],
+    difficulte: 3,
+    temps: "50 min",
+    image: "🍜",
+    cout: 2,
+    ingredients: [
+      "2 portions de nouilles ramen fraîches",
+      "500 ml de bouillon de poule",
+      "1 c. à s. de miso",
+      "1 c. à s. de sauce soja",
+      "2 œufs",
+      "1 filet de poulet",
+      "1 oignon nouveau",
+      "1 gousse d'ail",
+      "Huile de sésame",
+    ],
+    etapes: [
+      "Mariner les œufs durs écalés 30 min dans la sauce soja mélangée à un peu de mirin (ou vinaigre + sucre).",
+      "Trancher finement le poulet, le saisir à feu vif avec l'ail, 3 min.",
+      "Chauffer le bouillon, y délayer le miso hors ébullition (le miso ne doit jamais bouillir, il perdrait ses arômes).",
+      "Cuire les nouilles à part, exactement selon le temps indiqué, puis bien les égoutter.",
+      "Dresser : nouilles, bouillon, poulet, œuf coupé en deux, oignon nouveau ciselé, filet d'huile de sésame.",
+    ],
+    conseil:
+      "Cuisez toujours les nouilles séparément du bouillon : leur amidon trouble le bouillon et le rend gluants en surface. Un ramen net, c'est un bouillon limpide.",
+    anecdote:
+      "Au Japon, slurper ses nouilles n'est pas impoli : cela refroidit les nouilles, capte les arômes et compliment le cuisinier. Le silence à table serait presque suspect !",
+    equilibre: "Bouillon + protéines (œuf, poulet) + féculents : ajoutez quelques pousses d'épinards pour la fraîcheur.",
+  },
+  {
+    id: "oeuf-parfait",
+    titre: "Œuf parfait 63 °C, crème de petits pois",
+    categorie: "Cuisine novatrice",
+    themes: ["novatrice", "vegetarien"],
+    saisons: ["printemps", "ete"],
+    difficulte: 3,
+    temps: "45 min",
+    image: "🥚",
+    cout: 1,
+    ingredients: [
+      "2 œufs très frais",
+      "300 g de petits pois (surgelés acceptés)",
+      "2 c. à s. de crème",
+      "Quelques feuilles de menthe",
+      "Fleur de sel, huile d'olive",
+    ],
+    etapes: [
+      "Cuire les œufs 45 min dans une casserole d'eau maintenue à 63-65 °C (thermomètre indispensable, ou four à 65 °C en bain-marie).",
+      "Passer les petits pois au blender avec la crème, la menthe, un filet d'huile d'olive et du sel.",
+      "Réchauffer la crème de petits pois à feu doux sans la faire bouillir.",
+      "Écaler délicatement les œufs : le blanc est à peine pris, le jaune coulant et soyeux.",
+      "Dresser la crème dans une assiette creuse, creuser un puits, y déposer l'œuf. Fleur de sel et tour de moulin.",
+    ],
+    conseil:
+      "Le blanc coagule vers 65 °C et le jaune vers 70 °C : en cuisant entre les deux, on obtient ce blanc délicat et ce jaune onctueux. C'est toute la cuisine à température précise : le thermomètre devient ton meilleur outil.",
+    anecdote:
+      "La cuisson basse température, popularisée par la cuisine molecular, repose sur une ancienne découverte : le chef Benjamin Thompson, en 1810, avait déjà remarqué qu'un œuf durcissait dans un four... réglé trop bas. La science culinaire ne date pas d'hier.",
+    equilibre: "Entrée légère et protéinée : parfait en mise en bouche, ou en plat avec une tartine de pain grillé.",
+  },
+];
+
+const COURS = [
+  {
+    id: "cours-sauces",
+    titre: "Les 5 sauces mères",
+    image: "🥣",
+    duree: "4 min",
+    contenu: [
+      "La cuisine française classique repose sur 5 sauces mères, inventées et codifiées par Carême au XIXe siècle, puis complétées par Escoffier.",
+      "1. La béchamel : lait, roux blanc. Elle donne la sauce Mornay (avec fromage).",
+      "2. La sauce veloutée : fond blanc + roux. Elle donne la sauce suprême (avec crème).",
+      "3. L'espagnole : fond brun + roux brun. Base du jus de viande et de la sauce bordelaise.",
+      "4. La sauce tomate : tomate, carotte, oignon, bouquet garni.",
+      "5. La hollandaise (ajoutée par Escoffier) : beurre et jaunes d'œufs émulsionnés, citron.",
+      "Toutes les petites sauces de la cuisine française dérivent de ces 5 là. Maitriser une sauce mère, c'est avoir accès à des dizaines de déclinaisons.",
+    ],
+    quiz: [
+      {
+        question: "Qui a ajouté la sauce hollandaise à la liste des sauces mères ?",
+        choix: ["Carême", "Escoffier", "Bocuse", "Vatel"],
+        reponse: 1,
+        explication: "Carême en avait codifié 4 ; Escoffier a ajouté la hollandaise et la tomate pour arriver à la liste moderne.",
+      },
+      {
+        question: "Que contient un roux ?",
+        choix: ["Farine et eau", "Farine et beurre", "Farine et lait", "Œufs et farine"],
+        reponse: 1,
+        explication: "Le roux est un mélange de farine et de beurre cuit ensemble : c'est lui qui épaissit béchamel et veloutés.",
+      },
+      {
+        question: "La sauce Mornay est une béchamel enrichie de...",
+        choix: ["Champignons", "Vin blanc", "Fromage", "Moutarde"],
+        reponse: 2,
+        explication: "La sauce Mornay ajoute gruyère ou parmesan à la béchamel : c'est la sauce des croque-monsieur et des gratins.",
+      },
+      {
+        question: "La hollandaise est une émulsion de...",
+        choix: ["Huile et moutarde", "Beurre et jaunes d'œufs", "Crème et citron", "Lait et farine"],
+        reponse: 1,
+        explication: "Le beurre clarifié est émulsionné dans les jaunes à basse température, puis acidulé au citron.",
+      },
+      {
+        question: "Quelle sauce mère sert de base à la sauce bordelaise ?",
+        choix: ["La béchamel", "La tomate", "L'espagnole", "La veloutée"],
+        reponse: 2,
+        explication: "La bordelaise est une espagnole réduite au vin rouge et moelle d'os, parfumée à l'échalote.",
+      },
+    ],
+  },
+  {
+    id: "cours-saisons",
+    titre: "Manger de saison",
+    image: "🥕",
+    duree: "3 min",
+    contenu: [
+      "Un légume de saison a plus de goût, plus de nutriments et coûte moins cher : logique, il pousse près de chez vous au bon moment.",
+      "Printemps : asperges, radis, petits pois, fraises.",
+      "Été : tomates, courgettes, aubergines, poivrons, melons.",
+      "Automne : champignons, potimarron, choux, figues, raisin.",
+      "Hiver : poireaux, endives, citrons, châtaignes.",
+      "La cuisine française classique est construite sur ce rythme : le potage de poireaux d'hiver, la ratatouille d'été. Cuisiner de saison, c'est suivre l'intuition de générations de cuisiniers.",
+    ],
+    quiz: [
+      {
+        question: "Quel légume est typique de l'hiver ?",
+        choix: ["La courgette", "Le poireau", "Les petits pois", "La tomate"],
+        reponse: 1,
+        explication: "Le poireau est roi de novembre à mars : c'est la base du potage par excellence, le potage Parmentier.",
+      },
+      {
+        question: "Pourquoi un produit de saison a-t-il plus de goût ?",
+        choix: [
+          "Il est cueilli à maturité au bon moment",
+          "Il contient plus de sucre ajouté",
+          "Il est toujours importé",
+          "Il est plus gros",
+        ],
+        reponse: 0,
+        explication: "Cueilli à maturité naturelle, il a pu développer ses arômes, contrairement aux fruits cueillis verts pour supporter le transport.",
+      },
+      {
+        question: "La ratatouille se cuisine plutôt...",
+        choix: ["En hiver", "En été", "Toute l'année", "Au printemps"],
+        reponse: 1,
+        explication: "Tomates, courgettes, aubergines, poivrons : tous les légumes de la ratatouille mûrissent en été en Provence.",
+      },
+      {
+        question: "Quel fruit est de saison au printemps ?",
+        choix: ["La figue", "La fraise", "Le raisin", "La clémentine"],
+        reponse: 1,
+        explication: "Les fraises (de vrai printemps) arrivent d'avril à juin, avec les asperges et les radis.",
+      },
+      {
+        question: "Le potimarron se récolte...",
+        choix: ["Au printemps", "En été", "En automne", "Toute l'année"],
+        reponse: 2,
+        explication: "Les courges d'hiver comme le potimarron se récoltent en automne et se conservent des mois.",
+      },
+    ],
+  },
+];
+
+// ============================================================
+// Carte d'identité des produits (5 par jour : végétal, fromage, viande, poisson, herbe)
+// ============================================================
+
+const PRODUITS = {
+  vegetal: [
+    {
+      nom: "Le potimarron",
+      emoji: "🎃",
+      provenance: "Originaire du Japon, adopté par les potagers français ; star des marchés d'automne",
+      saison: "Automne & hiver",
+      cuisson: "Au four en 2 h à 180 °C coupé en deux, ou en soupe après 20 min de cocotte",
+      accords: "Sa texture sucrée fond avec le châtaigne, la sauge, la crème et le parmesan",
+      info: "Son nom vient de « potiron » + « bonbon » : c'est le seul potiron dont la peau se mange, pas besoin de l'éplucher !",
+    },
+    {
+      nom: "La tomate ancienne",
+      emoji: "🍅",
+      provenance: "Originaire des Andes, arrivée en Europe au XVIe siècle via l'Espagne",
+      saison: "Été",
+      cuisson: "Crue pour garder tout son goût, ou confite 2 h au four à 120 °C",
+      accords: "Le basilic, le mozzarella di bufala, l'huile d'olive et une pincée de fleur de sel",
+      info: "Une tomate cueillie verte ne mûrit jamais vraiment : elle ne produit plus d'arômes après la récolte. D'où le goût des tomates d'hiver... d'oiseau.",
+    },
+    {
+      nom: "L'asperge verte",
+      emoji: "🌱",
+      provenance: "Vallée du Rhône et Landes, récolte exclusivement d'avril à juin",
+      saison: "Printemps",
+      cuisson: "3 à 5 min dans l'eau bouillante, ou rôtie 8 min au four avec huile d'olive",
+      accords: "L'œuf (mollet ou mayonnaise), le jambon blanc, la sauce hollandaise",
+      info: "L'asperge verte pousse à l'air libre (pas sous terre comme la blanche), c'est la photosynthèse qui la colore et lui donne son goût plus marqué.",
+    },
+  ],
+  fromage: [
+    {
+      nom: "Le comté 24 mois",
+      emoji: "🧀",
+      provenance: "Jura, fruits de 4000 fermes, meules de 40 kg affinées dans des « fruitières »",
+      saison: "Toute l'année, meilleur en hiver quand il accompagne les plats montagnards",
+      cuisson: "Râpé sur une tartiflette, ou simplement à température ambiante 1 h avant dégustation",
+      accords: "Le vin jaune du Jura, les noix, le pain de campagne, le miel d'acacia",
+      info: "Une meule de comté nécessite environ 500 litres de lait. Chaque meule a un goût unique : c'est le « terroir » de chaque fruitière qui s'exprime.",
+    },
+    {
+      nom: "Le chèvre frais",
+      emoji: "🐐",
+      provenance: "Vallée de la Loire, berceau historique de l'élevage caprin en France",
+      saison: "Printemps & été, quand les chèvres pâturent",
+      cuisson: "Rôti 10 min au four sur une tartine, ou en cheesecake salé",
+      accords: "Le miel, la betterave, le poivre noir concassé, une baguette tiède",
+      info: "Le chèvre frais se digère plus facilement que le fromage de vache : ses graisses sont plus fines. C'est aussi le fromage le moins calorique.",
+    },
+  ],
+  viande: [
+    {
+      nom: "Le filet de boeuf",
+      emoji: "🥩",
+      provenance: "Race charolaise ou limousine, élevages du Massif Central",
+      saison: "Toute l'année, pièce de fêtes par excellence",
+      cuisson: "Saisir 2 min par face à feu très vif puis 8 min à 180 °C : rosé parfait à 55 °C à coeur",
+      accords: "La sauce bordelaise, les pommes purée, les cèpes, le poivre vert",
+      info: "Le filet est le muscle qui ne travaille presque jamais : c'est pour ça qu'il est si tendre... et si cher. Un boeuf de 700 kg n'en offre que 2 kg.",
+    },
+    {
+      nom: "Le magret de canard",
+      emoji: "🦆",
+      provenance: "Sud-Ouest, gavage du canard de Barbarie pour le foie gras",
+      saison: "Automne & hiver, pleine saison du canard",
+      cuisson: "Côté gras 8 min à feu doux (jeter le gras au fur et à mesure), côté chair 3 min, puis 10 min de repos",
+      accords: "Le miel, les figues, l'orange, le vinaigre de framboise",
+      info: "« Magret » signifie « maigre » en gascon : c'est le muscle de poitrine du canard gavé. Bonne nouvelle, une seule cuisson réussie et tu as 3 cl de graisse de canard pour la suite.",
+    },
+  ],
+  poisson: [
+    {
+      nom: "La dorade royale",
+      emoji: "🐟",
+      provenance: "Méditerranée et Atlantique, pêche ligne ou élevage en mer",
+      saison: "Toute l'année, idéale de mai à septembre",
+      cuisson: "Entière au four 25 min à 200 °C avec fenouil et rondelles de citron",
+      accords: "Le fenouil, le citron confit, l'huile d'olive, la tapenade",
+      info: "La dorade royale doit son nom à la bande dorée qui orne son front. Elle change de sexe au cours de sa vie : mâle les premières années, femelle ensuite.",
+    },
+    {
+      nom: "Le saumon",
+      emoji: "🍣",
+      provenance: "Écosse, Norvège ou Alaska ; sauvage de mars à novembre",
+      saison: "Toute l'année, préférence pour le sauvage de mai à juillet",
+      cuisson: "Pavé de 2 cm : 4 min côté peau à feu vif, 2 min de l'autre, peau croustillante",
+      accords: "L'aneth, le citron vert, la sauce soja, la crème acidulée",
+      info: "Le saumon est un athlète : il naît en rivière, part en mer et revient frayer dans SA rivière natale, parfois à des milliers de kilomètres, sans jamais se tromper d'adresse.",
+    },
+  ],
+  herbe: [
+    {
+      nom: "La sauge",
+      emoji: "🌿",
+      provenance: "Méditerranée, cultivée dans les potagers depuis le Moyen Âge",
+      saison: "Toute l'année, plus parfumée avant la floraison",
+      cuisson: "Quelques feuilles ciselées en fin de cuisson, ou des feuilles entières frites 10 secondes en garniture",
+      accords: "Le porc, le veau, le potiron, le beurre noisette",
+      info: "Son nom latin « salvia » vient de « salvare », sauver : au Moyen Âge on la considérait comme une panacée. La cuisson longue la rend amère, toujours en fin de recette.",
+    },
+    {
+      nom: "L'estragon",
+      emoji: "🍃",
+      provenance: "Sibérie et Asie centrale, naturalisé en France depuis le XVIe siècle",
+      saison: "Printemps & été",
+      cuisson: "Toujours cru ou en fin de cuisson : la chaleur détruit son parfum anisé",
+      accords: "Le poulet, l'œuf mayonnaise, la sauce béarnaise, la moutarde",
+      info: "L'estragon est l'âme de la sauce béarnaise... et l'un des rares aromates qui ne se sèche pas bien : il perd son parfum en séchant. Frais ou congelé, point.",
+    },
+  ],
+};
+
+const CATEGORIES_PRODUIT = [
+  { id: "vegetal", label: "Végétal", emoji: "🥕" },
+  { id: "fromage", label: "Fromage", emoji: "🧀" },
+  { id: "viande", label: "Viande", emoji: "🥩" },
+  { id: "poisson", label: "Poisson", emoji: "🐟" },
+  { id: "herbe", label: "Herbe", emoji: "🌿" },
+];
+
+// Sélection du jour : 1 produit par catégorie, tournante selon la date
+function produitsDuJour() {
+  const jour = new Date().getDate();
+  return CATEGORIES_PRODUIT.map(({ id }) => PRODUITS[id][jour % PRODUITS[id].length]).map((p, i) => ({
+    ...p,
+    cat: CATEGORIES_PRODUIT[i],
+  }));
+}
+
+// ============================================================
+// Utilitaires
+// ============================================================
+
+function saveProfil(p) {
+  try { localStorage.setItem("ma-cuisine-profil", JSON.stringify(p)); } catch (e) {}
+}
+function loadProfil() {
+  try { return JSON.parse(localStorage.getItem("ma-cuisine-profil") || "null"); } catch (e) { return null; }
+}
+function saveQuizScore(id, score) {
+  try {
+    const s = JSON.parse(localStorage.getItem("ma-cuisine-quiz") || "{}");
+    s[id] = score; localStorage.setItem("ma-cuisine-quiz", JSON.stringify(s));
+  } catch (e) {}
+}
+function loadQuizScore(id) {
+  try { return JSON.parse(localStorage.getItem("ma-cuisine-quiz") || "{}")[id] ?? null; } catch (e) { return null; }
+}
+
+const THEMES = [
+  { id: "francaise", label: "🇫🇷 Gastronomie française" },
+  { id: "bistronomie", label: "🍽️ Bistronomie" },
+  { id: "patisserie", label: "🧁 Pâtisserie & desserts" },
+  { id: "asiatique", label: "🍜 Asie : woks & bouillons" },
+  { id: "japonaise", label: "🍣 Cuisine japonaise" },
+  { id: "italienne", label: "🍝 Cuisine italienne" },
+  { id: "novatrice", label: "✨ Idées novatrices" },
+  { id: "vegetarien", label: "🌱 Végétarien" },
+  { id: "confitures", label: "🍯 Conserves & confitures" },
+  { id: "streetfood", label: "🥙 Street food" },
+];
+const BUDGETS = ["Petit budget (€)", "Budget moyen (€€)", "Confort (€€€)"];
+const SAISONS = { printemps: "🌸", ete: "☀️", automne: "🍂", hiver: "❄️" };
+function saisonActuelle() {
+  const m = new Date().getMonth();
+  if (m >= 2 && m <= 4) return "printemps";
+  if (m >= 5 && m <= 7) return "ete";
+  if (m >= 8 && m <= 10) return "automne";
+  return "hiver";
+}
+function deSaison(r, s) {
+  return r.saisons === "toutes" || (Array.isArray(r.saisons) && r.saisons.includes(s));
+}
+
+// Carnet personnel : recettes sauvegardées + notes de l'utilisateur
+function saveFavoris(f) {
+  try { localStorage.setItem("ma-cuisine-favoris", JSON.stringify(f)); } catch (e) {}
+}
+function loadFavoris() {
+  try { return JSON.parse(localStorage.getItem("ma-cuisine-favoris") || "[]"); } catch (e) { return []; }
+}
+function saveNotes(n) {
+  try { localStorage.setItem("ma-cuisine-notes", JSON.stringify(n)); } catch (e) {}
+}
+function loadNotes() {
+  try { return JSON.parse(localStorage.getItem("ma-cuisine-notes") || "{}"); } catch (e) { return {}; }
+}
+const NIVEAUX = ["Grand débutant", "Quelques plats", "Intermédiaire", "Confirmé"];
+const ALIMENTS = ["Coriandre", "Poivron", "Aneth", "Aubergine", "Fruits de mer", "Lentilles", "Épinards", "Foie", "Chèvre", "Bleu", "Champignons", "Oignon cru", "Céleri", "Chou-fleur", "Betterave", "Sardines", "Maquereau", "Moutarde", "Curry", "Gingembre", "Café", "Chocolat noir", "Banane", "Poire", "Laurier", "Saucisse", "Agneau", "Veau", "Crevettes", "Tofu", "Noix de coco", "Miel", "Vinaigre", "Œufs à la coque"];
+const RYTHMES = ["Une recette par jour", "Un menu par semaine"];
+
+// ============================================================
+// Sous-composants
+// ============================================================
+
+function Etiquette({ enfants }) {
+  return <span className="px-2 py-1 rounded-full bg-amber-100 text-amber-800 text-xs font-medium">{enfants}</span>;
+}
+
+function Etoiles({ n }) {
+  return <span className="text-amber-500 tracking-wide">{"★".repeat(n)}<span className="text-stone-300">{"★".repeat(5 - n)}</span></span>;
+}
+
+function Prix({ n }) {
+  return <span className="text-emerald-600 font-semibold">{"€".repeat(n)}<span className="text-stone-300">{"€".repeat(3 - n)}</span></span>;
+}
+
+function CarteRecette({ r, onOuvrir, exclu, saison, budget }) {
+  const bloque = exclu && r.ingredients.some(i => exclu.some(a => i.toLowerCase().includes(a.toLowerCase())));
+  const cher = budget !== undefined && r.cout > budget + 1;
+  return (
+    <button
+      onClick={() => onOuvrir(r)}
+      className="w-full text-left bg-white rounded-2xl shadow-sm border border-stone-100 p-4 hover:shadow-md transition active:scale-[0.98] flex items-center gap-4"
+    >
+      <div className="text-4xl w-14 h-14 rounded-xl bg-amber-50 flex items-center justify-center shrink-0">{r.image}</div>
+      <div className="flex-1 min-w-0">
+        <div className="font-semibold text-stone-800 truncate">{r.titre}</div>
+        <div className="text-xs text-stone-500 mt-0.5">{r.categorie} · {r.temps}</div>
+        <div className="mt-1 flex items-center gap-2 flex-wrap">
+          <Etoiles n={r.difficulte} />
+          <Prix n={r.cout} />
+          {deSaison(r, saison) && <span className="px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700 text-xs font-medium">{SAISONS[saison]} de saison</span>}
+          {bloque && <Etiquette>⚠ exclu</Etiquette>}
+          {cher && <Etiquette>💸 au-dessus de ton budget</Etiquette>}
+        </div>
+      </div>
+    </button>
+  );
+}
+
+// ---------- Onboarding ----------
+function Onboarding({ onTermine }) {
+  const [etape, setEtape] = React.useState(0);
+  const [profil, setProfil] = React.useState({ nom: "", niveau: 1, themes: [], budget: 1, exclusions: [], rythme: 0, platReve: "" });
+
+  const maj = (champ, valeur) => setProfil(p => ({ ...p, [champ]: valeur }));
+  const toggle = (champ, v) => setProfil(p => ({
+    ...p,
+    [champ]: p[champ].includes(v) ? p[champ].filter(x => x !== v) : [...p[champ], v],
+  }));
+
+  const ETAPES = [
+    {
+      titre: "Bienvenue dans Ma Cuisine ! 🍳",
+      sous: "Ton parcours commence. Comment t'appelles-tu ?",
+      contenu: (
+        <input
+          className="w-full rounded-xl border border-stone-200 px-4 py-3 text-lg focus:outline-none focus:border-amber-400"
+          placeholder="Ton prénom"
+          value={profil.nom}
+          onChange={e => maj("nom", e.target.value)}
+          autoFocus
+        />
+      ),
+    },
+    {
+      titre: `Ravi de te rencontrer, ${profil.nom || "chef"} !`,
+      sous: "Quel est ton niveau en cuisine ?",
+      contenu: (
+        <div className="space-y-2">
+          {NIVEAUX.map((n, i) => (
+            <button key={n} onClick={() => maj("niveau", i)}
+              className={`w-full rounded-xl px-4 py-3 text-left border transition ${profil.niveau === i ? "bg-amber-500 text-white border-amber-500" : "bg-white border-stone-200"}`}>
+              {n}
+            </button>
+          ))}
+        </div>
+      ),
+    },
+    {
+      titre: "Tes envies, tes passions",
+      sous: "Quels univers de cuisine te font saliver ? (plusieurs choix possibles)",
+      contenu: (
+        <div className="flex flex-wrap gap-2">
+          {THEMES.map(t => (
+            <button key={t.id} onClick={() => toggle("themes", t.id)}
+              className={`px-3 py-2 rounded-full border text-sm font-medium transition ${profil.themes.includes(t.id) ? "bg-amber-500 text-white border-amber-500" : "bg-white border-stone-200"}`}>
+              {t.label}
+            </button>
+          ))}
+        </div>
+      ),
+    },
+    {
+      titre: "Ton budget courses",
+      sous: "Combien veux-tu dépenser par plat, en moyenne ?",
+      contenu: (
+        <div className="space-y-2">
+          {BUDGETS.map((b, i) => (
+            <button key={b} onClick={() => maj("budget", i)}
+              className={`w-full rounded-xl px-4 py-3 text-left border transition ${profil.budget === i ? "bg-amber-500 text-white border-amber-500" : "bg-white border-stone-200"}`}>
+              {b}
+            </button>
+          ))}
+        </div>
+      ),
+    },
+    {
+      titre: "On évite le gaspillage de déception",
+      sous: "Des aliments que tu n'aimes pas ? (tu pourras modifier plus tard)",
+      contenu: (
+        <div>
+          <div className="flex gap-2">
+            <input
+              className="flex-1 rounded-xl border border-stone-200 px-4 py-2.5 text-sm focus:outline-none focus:border-amber-400"
+              placeholder="Ajouter un aliment moi-même..."
+              value={profil.saisieManuelle || ""}
+              onChange={e => maj("saisieManuelle", e.target.value)}
+              onKeyDown={e => {
+                if (e.key === "Enter" && profil.saisieManuelle?.trim()) {
+                  toggle("exclusions", profil.saisieManuelle.trim());
+                  maj("saisieManuelle", "");
+                }
+              }}
+            />
+            <button
+              onClick={() => {
+                if (profil.saisieManuelle?.trim()) {
+                  toggle("exclusions", profil.saisieManuelle.trim());
+                  maj("saisieManuelle", "");
+                }
+              }}
+              className="px-4 rounded-xl bg-amber-500 text-white font-medium text-sm"
+            >
+              + Ajouter
+            </button>
+          </div>
+          <div className="flex flex-wrap gap-2 mt-4">
+            {profil.exclusions
+              .filter(a => !ALIMENTS.includes(a))
+              .map(a => (
+                <button key={a} onClick={() => toggle("exclusions", a)}
+                  className="px-3 py-1.5 rounded-full border text-sm bg-rose-500 text-white border-rose-500">
+                  {a} ✕
+                </button>
+              ))}
+          </div>
+          <p className="text-xs text-stone-400 mt-3 mb-2">Ou sélectionne dans la liste courante :</p>
+          <div className="flex flex-wrap gap-2">
+            {ALIMENTS.map(a => (
+              <button key={a} onClick={() => toggle("exclusions", a)}
+                className={`px-3 py-1.5 rounded-full border text-sm transition ${profil.exclusions.includes(a) ? "bg-rose-500 text-white border-rose-500" : "bg-white border-stone-200"}`}>
+                {a}
+              </button>
+            ))}
+          </div>
+        </div>
+      ),
+    },
+    {
+      titre: "Ton rythme",
+      sous: "Comment veux-tu apprendre ?",
+      contenu: (
+        <div className="space-y-2">
+          {RYTHMES.map((r, i) => (
+            <button key={r} onClick={() => maj("rythme", i)}
+              className={`w-full rounded-xl px-4 py-3 text-left border transition ${profil.rythme === i ? "bg-amber-500 text-white border-amber-500" : "bg-white border-stone-200"}`}>
+              {r}
+            </button>
+          ))}
+        </div>
+      ),
+    },
+    {
+      titre: "Dernière question !",
+      sous: "Un plat que tu rêves de réussir ?",
+      contenu: (
+        <input
+          className="w-full rounded-xl border border-stone-200 px-4 py-3 focus:outline-none focus:border-amber-400"
+          placeholder="Ex : un soufflé au chocolat, un boeuf bourguignon..."
+          value={profil.platReve}
+          onChange={e => maj("platReve", e.target.value)}
+          autoFocus
+        />
+      ),
+    },
+  ];
+
+  const derniere = etape === ETAPES.length - 1;
+  return (
+    <div className="min-h-screen bg-stone-50 flex flex-col p-6">
+      <div className="flex gap-1.5 mb-8 mt-4">
+        {ETAPES.map((_, i) => (
+          <div key={i} className={`h-1.5 flex-1 rounded-full transition-colors ${i <= etape ? "bg-amber-500" : "bg-stone-200"}`} />
+        ))}
+      </div>
+      <div className="flex-1 flex flex-col justify-center max-w-md w-full mx-auto">
+        <h2 className="text-2xl font-bold text-stone-800">{ETAPES[etape].titre}</h2>
+        <p className="text-stone-500 mt-1 mb-6">{ETAPES[etape].sous}</p>
+        {ETAPES[etape].contenu}
+      </div>
+      <div className="max-w-md w-full mx-auto pb-6 flex gap-3">
+        {etape > 0 && (
+          <button onClick={() => setEtape(e => e - 1)} className="px-5 py-3 rounded-xl border border-stone-200 bg-white font-medium">
+            Retour
+          </button>
+        )}
+        <button
+          onClick={() => (derniere ? onTermine(profil) : setEtape(e => e + 1))}
+          disabled={etape === 0 && !profil.nom.trim()}
+          className="flex-1 py-3 rounded-xl bg-amber-500 text-white font-semibold disabled:opacity-40 active:scale-[0.98] transition"
+        >
+          {derniere ? "C'est parti ! 🎉" : "Continuer"}
+        </button>
+      </div>
+    </div>
+  );
+}
+
+// ---------- Quiz ----------
+function Quiz({ cours, onRetour }) {
+  const [idx, setIdx] = React.useState(0);
+  const [choisi, setChoisi] = React.useState(null);
+  const [valide, setValide] = React.useState(false);
+  const [reponses, setReponses] = React.useState([]);
+  const [fini, setFini] = React.useState(false);
+  const q = cours.quiz[idx];
+  const score = reponses.filter(Boolean).length;
+
+  React.useEffect(() => {
+    if (fini) saveQuizScore(cours.id, score);
+  }, [fini, score, cours.id]);
+
+  const valider = () => {
+    if (choisi === null) return;
+    if (!valide) setReponses(r => [...r, choisi === q.reponse]);
+    setValide(true);
+  };
+  const suivant = () => {
+    if (idx === cours.quiz.length - 1) {
+      setFini(true);
+    } else { setIdx(i => i + 1); setChoisi(null); setValide(false); }
+  };
+
+  if (fini) {
+    return (
+      <div className="p-6 max-w-md mx-auto text-center pt-16">
+        <div className="text-6xl mb-4">{score === cours.quiz.length ? "🏆" : score >= cours.quiz.length / 2 ? "👏" : "💪"}</div>
+        <h2 className="text-2xl font-bold text-stone-800">{score} / {cours.quiz.length}</h2>
+        <p className="text-stone-500 mt-2">
+          {score === cours.quiz.length ? "Sans faute, bravo !" : score >= cours.quiz.length / 2 ? "Bien joué, continue !" : "Chaque erreur est une leçon apprise."}
+        </p>
+        <button onClick={onRetour} className="mt-8 w-full py-3 rounded-xl bg-amber-500 text-white font-semibold active:scale-[0.98]">
+          Retour aux cours
+        </button>
+      </div>
+    );
+  }
+
+  return (
+    <div className="p-5 max-w-md mx-auto pb-24">
+      <div className="flex items-center justify-between mb-4">
+        <button onClick={onRetour} className="text-stone-400 text-sm">← Quitter</button>
+        <span className="text-sm text-stone-400">Question {idx + 1} / {cours.quiz.length}</span>
+      </div>
+      <div className="flex gap-1.5 mb-6">
+        {cours.quiz.map((_, i) => (
+          <div key={i} className={`h-1.5 flex-1 rounded-full ${i <= idx ? "bg-amber-500" : "bg-stone-200"}`} />
+        ))}
+      </div>
+      <h2 className="text-lg font-semibold text-stone-800 leading-snug">{q.question}</h2>
+      <div className="mt-5 space-y-2">
+        {q.choix.map((c, i) => {
+          let cls = "bg-white border-stone-200";
+          if (valide) {
+            if (i === q.reponse) cls = "bg-emerald-50 border-emerald-400 text-emerald-800";
+            else if (i === choisi) cls = "bg-rose-50 border-rose-300 text-rose-700";
+          } else if (i === choisi) {
+            cls = "bg-amber-50 border-amber-300 text-amber-900";
+          }
+          return (
+            <button key={c} onClick={() => !valide && setChoisi(i)}
+              className={`w-full text-left px-4 py-3 rounded-xl border transition ${cls}`}>
+              {c}
+            </button>
+          );
+        })}
+      </div>
+      {valide && (
+        <div className="mt-4 p-4 rounded-xl bg-amber-50 border border-amber-100 text-sm text-stone-700">
+          💡 {q.explication}
+        </div>
+      )}
+      <button
+        onClick={valide ? suivant : valider}
+        disabled={!valide && choisi === null}
+        className="mt-6 w-full py-3 rounded-xl bg-amber-500 text-white font-semibold active:scale-[0.98] transition disabled:opacity-40"
+      >
+        {valide ? (idx === cours.quiz.length - 1 ? "Voir mon score" : "Question suivante") : "Valider"}
+      </button>
+    </div>
+  );
+}
+
+// ---------- Marché : carte produit swipable ----------
+function CarteProduit({ produit, onSuivant, onPrecedent }) {
+  const [swipe, setSwipe] = React.useState(0);
+  const carte = (
+    <div className="bg-white rounded-3xl shadow-lg border border-stone-100 overflow-hidden select-none">
+      <div className="bg-gradient-to-br from-amber-100 to-amber-50 p-8 text-center">
+        <div className="text-7xl">{produit.emoji}</div>
+        <div className="inline-flex items-center gap-1.5 mt-3 px-3 py-1 rounded-full bg-white/70 text-xs font-semibold text-amber-700">
+          {produit.cat.emoji} {produit.cat.label}
+        </div>
+      </div>
+      <div className="p-5 space-y-4">
+        <h2 className="text-xl font-bold text-stone-800">{produit.nom}</h2>
+        {[
+          { icone: "🌍", label: "Provenance", texte: produit.provenance },
+          { icone: "🍂", label: "Saison", texte: produit.saison },
+          { icone: "🔥", label: "Cuisson", texte: produit.cuisson },
+          { icone: "🤝", label: "Il s'accorde avec", texte: produit.accords },
+          { icone: "💡", label: "Le savais-tu ?", texte: produit.info },
+        ].map(x => (
+          <div key={x.label} className="flex gap-3 text-sm">
+            <span className="text-lg shrink-0">{x.icone}</span>
+            <div>
+              <div className="text-[10px] uppercase tracking-wide text-stone-400 font-semibold">{x.label}</div>
+              <p className="text-stone-600 leading-snug">{x.texte}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+  return (
+    <div>
+      <div className="relative">
+        <motion.div
+          key={produit.nom}
+          drag="x"
+          dragConstraints={{ left: 0, right: 0 }}
+          dragElastic={0.9}
+          style={{ x: swipe }}
+          onDragEnd={(e, info) => {
+            if (Math.abs(info.offset.x) > 100) {
+              setSwipe(info.offset.x > 0 ? 500 : -500);
+              setTimeout(() => { setSwipe(0); onSuivant(); }, 150);
+            } else {
+              setSwipe(0);
+            }
+          }}
+          animate={swipe !== 0 ? { x: swipe, opacity: 0, rotate: swipe > 0 ? 12 : -12 } : { x: 0, opacity: 1, rotate: 0 }}
+          exit={{ opacity: 0 }}
+          className="cursor-grab active:cursor-grabbing"
+        >
+          {carte}
+        </motion.div>
+      </div>
+      <div className="flex justify-center gap-3 mt-5">
+        <button
+          onClick={onPrecedent}
+          className="px-5 py-2.5 rounded-full bg-white shadow-sm border border-stone-200 text-stone-600 font-medium active:scale-95 transition"
+        >
+          ‹ Précédent
+        </button>
+        <button
+          onClick={() => { setSwipe(500); setTimeout(() => { setSwipe(0); onSuivant(); }, 150); }}
+          className="px-5 py-2.5 rounded-full bg-white shadow-sm border border-stone-200 text-stone-600 font-medium active:scale-95 transition"
+        >
+          Suivant ›
+        </button>
+      </div>
+      <p className="text-center text-xs text-stone-400 mt-3">Glisse la carte à droite ou à gauche pour naviguer</p>
+    </div>
+  );
+}
+
+// ============================================================
+// App principale
+// ============================================================
+
+export default function App() {
+  const [profil, setProfil] = React.useState(null);
+  const [charge, setCharge] = React.useState(false);
+  const [onglet, setOnglet] = React.useState("accueil");
+  const [recetteOuverte, setRecetteOuverte] = React.useState(null);
+  const [coursOuvert, setCoursOuvert] = React.useState(null);
+  const [modeQuiz, setModeQuiz] = React.useState(null);
+  const [filtreTheme, setFiltreTheme] = React.useState("tous");
+  const [idxProduit, setIdxProduit] = React.useState(0);
+  const produitsJour = React.useMemo(() => produitsDuJour(), []);
+  const [favoris, setFavoris] = React.useState([]);
+  const [notes, setNotes] = React.useState({});
+
+  React.useEffect(() => {
+    const p = loadProfil();
+    if (p) setProfil({ ...p, themes: p.themes || [], budget: p.budget ?? 1 });
+    setFavoris(loadFavoris());
+    setNotes(loadNotes());
+    setCharge(true);
+  }, []);
+
+  const basculerFavori = (id) => {
+    setFavoris(f => {
+      const nf = f.includes(id) ? f.filter(x => x !== id) : [...f, id];
+      saveFavoris(nf);
+      return nf;
+    });
+  };
+  const majNote = (id, texte) => {
+    setNotes(n => {
+      const nn = { ...n, [id]: texte };
+      saveNotes(nn);
+      return nn;
+    });
+  };
+  const setProfilAndSave = (maj) => {
+    setProfil(p => {
+      const np = typeof maj === "function" ? maj(p) : maj;
+      const { saisieExclusion, saisieManuelle, ...propre } = np;
+      saveProfil(propre);
+      return np;
+    });
+  };
+
+  if (!charge) return <div className="min-h-screen bg-stone-50" />;
+  if (!profil) {
+    return <Onboarding onTermine={p => { const { saisieManuelle, ...propre } = p; saveProfil(propre); setProfil(propre); }} />;
+  }
+
+  const saison = saisonActuelle();
+  // Recette du jour : de saison + score selon le profil (univers, budget, exclusions)
+  const scoreRecette = (r) => {
+    let s = 0;
+    s += (r.themes || []).filter(t => (profil.themes || []).includes(t)).length * 3;
+    if (r.cout <= (profil.budget ?? 1) + 1) s += 2;
+    if (!(profil.exclusions || []).some(a => r.ingredients.some(i => i.toLowerCase().includes(a.toLowerCase())))) s += 1;
+    if (r.difficulte <= (profil.niveau ?? 1) + 2) s += 1;
+    return s;
+  };
+  const saisonnieres = RECETTES
+    .filter(r => deSaison(r, saison))
+    .sort((a, b) => scoreRecette(b) - scoreRecette(a));
+  const poolJour = saisonnieres.slice(0, Math.min(3, saisonnieres.length));
+  const recetteJour = poolJour[new Date().getDate() % poolJour.length];
+  const scoreCours = COURS.map(c => ({ c, s: loadQuizScore(c.id) }));
+  const nbQuizFaits = scoreCours.filter(x => x.s !== null).length;
+
+  // ---------- Écran recette ----------
+  if (recetteOuverte) {
+    const r = recetteOuverte;
+    return (
+      <div className="min-h-screen bg-stone-50 pb-28">
+        <div className="bg-amber-500 text-white p-6 pb-8 rounded-b-3xl">
+          <button onClick={() => setRecetteOuverte(null)} className="text-white/80 text-sm mb-3">← Retour</button>
+          <div className="text-5xl mb-2">{r.image}</div>
+          <h1 className="text-2xl font-bold">{r.titre}</h1>
+          <div className="flex items-center gap-3 mt-2 text-sm text-white/90">
+            <span>{r.temps}</span><span>·</span><span className="text-white">{r.categorie}</span>
+          </div>
+          <div className="mt-1 flex items-center gap-3">
+            <Etoiles n={r.difficulte} />
+            <Prix n={r.cout} />
+          </div>
+        </div>
+        <div className="p-5 max-w-md mx-auto space-y-5">
+          <div className="bg-white rounded-2xl p-4 shadow-sm border border-stone-100">
+            <h3 className="font-semibold text-stone-800 mb-3">🛒 Ingrédients</h3>
+            <ul className="space-y-1.5 text-sm text-stone-600">
+              {r.ingredients.map(i => <li key={i}>• {i}</li>)}
+            </ul>
+          </div>
+          <div className="bg-white rounded-2xl p-4 shadow-sm border border-stone-100">
+            <h3 className="font-semibold text-stone-800 mb-3">👨‍🍳 Préparation</h3>
+            <ol className="space-y-3">
+              {r.etapes.map((e, i) => (
+                <li key={i} className="flex gap-3 text-sm text-stone-600">
+                  <span className="shrink-0 w-6 h-6 rounded-full bg-amber-100 text-amber-700 text-xs font-bold flex items-center justify-center">{i + 1}</span>
+                  <span>{e}</span>
+                </li>
+              ))}
+            </ol>
+          </div>
+          <div className="bg-amber-50 rounded-2xl p-4 border border-amber-100">
+            <h3 className="font-semibold text-amber-800 mb-2">🎯 Le conseil technique du chef</h3>
+            <p className="text-sm text-stone-700">{r.conseil}</p>
+          </div>
+          <div className="bg-white rounded-2xl p-4 shadow-sm border border-stone-100">
+            <h3 className="font-semibold text-stone-800 mb-2">📖 Le savais-tu ?</h3>
+            <p className="text-sm text-stone-600">{r.anecdote}</p>
+          </div>
+          <div className="bg-emerald-50 rounded-2xl p-4 border border-emerald-100">
+            <h3 className="font-semibold text-emerald-800 mb-2">🥗 L'équilibre de l'assiette</h3>
+            <p className="text-sm text-stone-700">{r.equilibre}</p>
+          </div>
+          <div className="bg-white rounded-2xl p-4 shadow-sm border border-stone-100">
+            <h3 className="font-semibold text-stone-800 mb-2">📖 Mon carnet</h3>
+            <button
+              onClick={() => basculerFavori(r.id)}
+              className={`w-full py-2.5 rounded-xl font-medium text-sm mb-3 transition ${favoris.includes(r.id) ? "bg-amber-500 text-white" : "border border-amber-300 text-amber-700"}`}
+            >
+              {favoris.includes(r.id) ? "★ Sauvegardée dans mon carnet" : "☆ Sauvegarder dans mon carnet"}
+            </button>
+            <textarea
+              className="w-full rounded-xl border border-stone-200 px-4 py-3 text-sm focus:outline-none focus:border-amber-400 min-h-[90px]"
+              placeholder="Tes commentaires : ce que tu as appris, modifié, raté ou réussi, une idée pour la prochaine fois..."
+              value={notes[r.id] || ""}
+              onChange={e => majNote(r.id, e.target.value)}
+            />
+            {notes[r.id] && <p className="text-xs text-emerald-600 mt-2">✓ Commentaire enregistré</p>}
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  // ---------- Écran cours / quiz ----------
+  if (coursOuvert) {
+    if (modeQuiz) return <Quiz cours={modeQuiz} onRetour={() => setModeQuiz(null)} />;
+    const c = coursOuvert;
+    return (
+      <div className="min-h-screen bg-stone-50 pb-28">
+        <div className="bg-amber-500 text-white p-6 pb-8 rounded-b-3xl">
+          <button onClick={() => setCoursOuvert(null)} className="text-white/80 text-sm mb-3">← Retour</button>
+          <div className="text-5xl mb-2">{c.image}</div>
+          <h1 className="text-2xl font-bold">{c.titre}</h1>
+          <p className="text-sm text-white/90 mt-1">Cours · {c.duree}</p>
+        </div>
+        <div className="p-5 max-w-md mx-auto space-y-4">
+          {c.contenu.map((p, i) => (
+            <p key={i} className="text-sm text-stone-700 leading-relaxed">{p}</p>
+          ))}
+          <button onClick={() => setModeQuiz(c)}
+            className="w-full py-3 rounded-xl bg-stone-800 text-white font-semibold active:scale-[0.98] transition mt-2">
+            🧠 Tester mes connaissances
+          </button>
+        </div>
+      </div>
+    );
+  }
+
+  // ---------- Application ----------
+  return (
+    <div className="min-h-screen bg-stone-50 pb-24" style={{ fontFamily: "system-ui, -apple-system, sans-serif" }}>
+      {/* En-tête */}
+      <div className="bg-amber-500 text-white px-5 pt-6 pb-8 rounded-b-3xl">
+        <p className="text-white/80 text-sm">Salut {profil.nom} 👋</p>
+        <h1 className="text-2xl font-bold">Ma Cuisine</h1>
+        {profil.platReve && (
+          <p className="text-sm text-white/85 mt-1">Objectif du moment : réussir « {profil.platReve} »</p>
+        )}
+      </div>
+
+      <div className="p-5 max-w-md mx-auto space-y-8">
+        {onglet === "accueil" && (
+          <>
+            {/* Recette du jour */}
+            <section>
+              <h2 className="font-semibold text-stone-800 mb-3 flex items-center gap-2">
+                🍳 {profil.rythme === 0 ? "Recette du jour" : "Recette de la semaine"} <span className="text-sm font-normal text-stone-400">{SAISONS[saison]} sélection de saison</span>
+              </h2>
+              <CarteRecette r={recetteJour} onOuvrir={setRecetteOuverte} exclu={profil.exclusions} saison={saison} budget={profil.budget} />
+              <div className="grid grid-cols-2 gap-3 mt-3 text-center">
+                <div className="bg-white rounded-2xl p-3 shadow-sm border border-stone-100">
+                  <div className="text-xl font-bold text-stone-800">{profil.niveau + 1}/4</div>
+                  <div className="text-xs text-stone-500">Niveau</div>
+                </div>
+                <div className="bg-white rounded-2xl p-3 shadow-sm border border-stone-100">
+                  <div className="text-xl font-bold text-stone-800">{nbQuizFaits}/{COURS.length}</div>
+                  <div className="text-xs text-stone-500">Quiz réussis</div>
+                </div>
+              </div>
+            </section>
+
+            {/* Toutes les recettes */}
+            <section>
+              <h2 className="font-semibold text-stone-800 mb-3">📚 Toutes les recettes</h2>
+              <div className="flex gap-2 overflow-x-auto pb-2 -mx-1 px-1">
+                <button onClick={() => setFiltreTheme("tous")}
+                  className={`shrink-0 px-3 py-1.5 rounded-full border text-xs font-medium ${filtreTheme === "tous" ? "bg-stone-800 text-white border-stone-800" : "bg-white border-stone-200"}`}>
+                  Toutes
+                </button>
+                {THEMES.map(t => (
+                  <button key={t.id} onClick={() => setFiltreTheme(t.id)}
+                    className={`shrink-0 px-3 py-1.5 rounded-full border text-xs font-medium ${filtreTheme === t.id ? "bg-stone-800 text-white border-stone-800" : "bg-white border-stone-200"}`}>
+                    {t.label}
+                  </button>
+                ))}
+              </div>
+              <div className="space-y-3">
+                {RECETTES
+                  .filter(r => filtreTheme === "tous" || (r.themes || []).includes(filtreTheme))
+                  .map(r => <CarteRecette key={r.id} r={r} onOuvrir={setRecetteOuverte} exclu={profil.exclusions} saison={saison} budget={profil.budget} />)}
+              </div>
+            </section>
+          </>
+        )}
+
+        {onglet === "marche" && (
+          <section>
+            <h2 className="font-semibold text-stone-800 mb-1">🛒 Le marché du jour</h2>
+            <p className="text-xs text-stone-400 mb-4">
+              5 produits à découvrir · carte {Math.min(idxProduit + 1, produitsJour.length)} / {produitsJour.length}
+            </p>
+            <CarteProduit
+              produit={produitsJour[idxProduit % produitsJour.length]}
+              onSuivant={() => setIdxProduit(i => (i + 1) % produitsJour.length)}
+              onPrecedent={() => setIdxProduit(i => (i + produitsJour.length - 1) % produitsJour.length)}
+            />
+          </section>
+        )}
+
+        {onglet === "cours" && (
+          <section>
+            <h2 className="font-semibold text-stone-800 mb-3">🎓 Cours de gastronomie</h2>
+            <div className="space-y-3">
+              {scoreCours.map(({ c, s }) => (
+                <button key={c.id} onClick={() => setCoursOuvert(c)}
+                  className="w-full text-left bg-white rounded-2xl shadow-sm border border-stone-100 p-4 hover:shadow-md transition active:scale-[0.98] flex items-center gap-4">
+                  <div className="text-4xl w-14 h-14 rounded-xl bg-amber-50 flex items-center justify-center shrink-0">{c.image}</div>
+                  <div className="flex-1 min-w-0">
+                    <div className="font-semibold text-stone-800">{c.titre}</div>
+                    <div className="text-xs text-stone-500 mt-0.5">{c.duree} · {c.quiz.length} questions</div>
+                  </div>
+                  {s !== null && (
+                    <span className="px-2 py-1 rounded-full bg-emerald-100 text-emerald-700 text-xs font-medium">{s}/{c.quiz.length}</span>
+                  )}
+                </button>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {onglet === "carnet" && (
+          <section>
+            <h2 className="font-semibold text-stone-800 mb-3">📖 Mon carnet</h2>
+            {favoris.length === 0 ? (
+              <div className="bg-white rounded-2xl p-6 shadow-sm border border-stone-100 text-center">
+                <div className="text-4xl mb-2">📖</div>
+                <p className="text-sm text-stone-500">Ton carnet est vide. Sauvegarde des recettes depuis leur page (☆ Sauvegarder) et note tes impressions après les avoir testées !</p>
+              </div>
+            ) : (
+              <div className="space-y-3">
+                {RECETTES.filter(r => favoris.includes(r.id)).map(r => (
+                  <div key={r.id}>
+                    <CarteRecette r={r} onOuvrir={setRecetteOuverte} exclu={profil.exclusions} saison={saison} budget={profil.budget} />
+                    {notes[r.id] && (
+                      <p className="text-xs text-stone-500 bg-amber-50 rounded-xl px-3 py-2 mt-1.5 border border-amber-100">
+                        💬 {notes[r.id]}
+                      </p>
+                    )}
+                  </div>
+                ))}
+              </div>
+            )}
+          </section>
+        )}
+
+        {onglet === "profil" && (
+          <section className="space-y-4">
+            <div className="bg-white rounded-2xl shadow-sm border border-stone-100 p-5 space-y-5">
+              <div>
+                <h2 className="font-semibold text-stone-800 text-lg">{profil.nom}</h2>
+                <p className="text-xs text-stone-400">Modifie tout ce que tu veux, c'est enregistré automatiquement ✓</p>
+              </div>
+
+              <div>
+                <div className="text-xs uppercase tracking-wide text-stone-400 font-medium mb-2">Niveau</div>
+                <div className="flex flex-wrap gap-2">
+                  {NIVEAUX.map((n, i) => (
+                    <button key={n} onClick={() => setProfilAndSave(p => ({ ...p, niveau: i }))}
+                      className={`px-3 py-1.5 rounded-full border text-sm ${profil.niveau === i ? "bg-amber-500 text-white border-amber-500" : "bg-white border-stone-200"}`}>
+                      {n}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              <div>
+                <div className="text-xs uppercase tracking-wide text-stone-400 font-medium mb-2">Mes univers de cuisine</div>
+                <div className="flex flex-wrap gap-2">
+                  {THEMES.map(t => (
+                    <button key={t.id} onClick={() => setProfilAndSave(p => ({
+                      ...p,
+                      themes: p.themes.includes(t.id) ? p.themes.filter(x => x !== t.id) : [...p.themes, t.id],
+                    }))}
+                      className={`px-3 py-1.5 rounded-full border text-sm ${profil.themes.includes(t.id) ? "bg-amber-500 text-white border-amber-500" : "bg-white border-stone-200"}`}>
+                      {t.label}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              <div>
+                <div className="text-xs uppercase tracking-wide text-stone-400 font-medium mb-2">Budget par plat</div>
+                <div className="flex gap-2">
+                  {BUDGETS.map((b, i) => (
+                    <button key={b} onClick={() => setProfilAndSave(p => ({ ...p, budget: i }))}
+                      className={`flex-1 px-2 py-2 rounded-xl border text-sm ${profil.budget === i ? "bg-emerald-600 text-white border-emerald-600" : "bg-white border-stone-200"}`}>
+                      {b}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              <div>
+                <div className="text-xs uppercase tracking-wide text-stone-400 font-medium mb-2">Aliments exclus</div>
+                <div className="flex gap-2 mb-3">
+                  <input
+                    className="flex-1 rounded-xl border border-stone-200 px-3 py-2 text-sm focus:outline-none focus:border-amber-400"
+                    placeholder="Ajouter un aliment..."
+                    value={profil.saisieExclusion || ""}
+                    onChange={e => setProfil(p => ({ ...p, saisieExclusion: e.target.value }))}
+                  />
+                  <button
+                    onClick={() => {
+                      const v = profil.saisieExclusion?.trim();
+                      if (v) setProfilAndSave(p => ({ ...p, exclusions: [...p.exclusions, v], saisieExclusion: "" }));
+                    }}
+                    className="px-3 rounded-xl bg-rose-500 text-white text-sm font-medium"
+                  >
+                    + Ajouter
+                  </button>
+                </div>
+                {profil.exclusions.length ? (
+                  <div className="flex flex-wrap gap-1.5">
+                    {profil.exclusions.map(a => (
+                      <button key={a} onClick={() => setProfilAndSave(p => ({ ...p, exclusions: p.exclusions.filter(x => x !== a) }))}
+                        className="px-2 py-1 rounded-full bg-rose-100 text-rose-700 text-xs font-medium">
+                        {a} ✕
+                      </button>
+                    ))}
+                  </div>
+                ) : <p className="text-stone-400 text-sm">Aucun, tu es omnivore !</p>}
+              </div>
+
+              <div>
+                <div className="text-xs uppercase tracking-wide text-stone-400 font-medium mb-2">Rythme</div>
+                <div className="flex gap-2">
+                  {RYTHMES.map((r, i) => (
+                    <button key={r} onClick={() => setProfilAndSave(p => ({ ...p, rythme: i }))}
+                      className={`flex-1 px-2 py-2 rounded-xl border text-sm ${profil.rythme === i ? "bg-amber-500 text-white border-amber-500" : "bg-white border-stone-200"}`}>
+                      {r}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              <div>
+                <div className="text-xs uppercase tracking-wide text-stone-400 font-medium mb-2">Plat de rêve</div>
+                <input
+                  className="w-full rounded-xl border border-stone-200 px-3 py-2 text-sm focus:outline-none focus:border-amber-400"
+                  value={profil.platReve || ""}
+                  onChange={e => setProfilAndSave(p => ({ ...p, platReve: e.target.value }))}
+                  placeholder="Ex : un soufflé au chocolat..."
+                />
+              </div>
+            </div>
+
+            <div className="bg-white rounded-2xl shadow-sm border border-stone-100 p-5">
+              <div className="text-xs uppercase tracking-wide text-stone-400 font-medium mb-2">🎓 Mes quiz gastronomiques</div>
+              <div className="space-y-2">
+                {COURS.map(c => {
+                  const s = loadQuizScore(c.id);
+                  return (
+                    <div key={c.id} className="flex items-center gap-3 text-sm">
+                      <span className="text-lg">{c.image}</span>
+                      <span className="flex-1 text-stone-700">{c.titre}</span>
+                      {s === null ? (
+                        <span className="text-stone-400 text-xs">Pas encore tenté</span>
+                      ) : (
+                        <span className={`px-2 py-0.5 rounded-full text-xs font-semibold ${s === c.quiz.length ? "bg-emerald-100 text-emerald-700" : s >= c.quiz.length / 2 ? "bg-amber-100 text-amber-700" : "bg-rose-100 text-rose-700"}`}>
+                          {s}/{c.quiz.length}
+                        </span>
+                      )}
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          </section>
+        )}
+      </div>
+
+      {/* Barre de navigation */}
+      <nav className="fixed bottom-0 left-0 right-0 bg-white border-t border-stone-100 flex py-2 pb-[env(safe-area-inset-bottom)] max-w-md mx-auto">
+        {[
+          { id: "accueil", icone: "🍳", label: "Cuisiner" },
+          { id: "marche", icone: "🛒", label: "Marché" },
+          { id: "cours", icone: "🎓", label: "Apprendre" },
+          { id: "carnet", icone: "📖", label: "Carnet" },
+          { id: "profil", icone: "👤", label: "Profil" },
+        ].map(t => (
+          <button key={t.id} onClick={() => setOnglet(t.id)} className="flex-1 flex flex-col items-center gap-0.5 py-1 min-w-0">
+            <span className={`text-xl transition-transform ${onglet === t.id ? "scale-110" : "opacity-50 grayscale"}`}>{t.icone}</span>
+            <span className={`text-[10px] truncate ${onglet === t.id ? "text-amber-600 font-semibold" : "text-stone-400"}`}>{t.label}</span>
+          </button>
+        ))}
+      </nav>
+    </div>
+  );
+}

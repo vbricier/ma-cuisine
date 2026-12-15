@@ -1,0 +1,35 @@
+{
+  "id": "risotto-cremeux",
+  "titre": "Risotto crémeux aux champignons",
+  "categorie": "Cuisine française",
+  "themes": ["francaise", "vegetarien"],
+  "saisons": ["automne", "hiver"],
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "40 min",
+  "photo": "assets/recettes/risotto.jpg",
+  "ingredients": [
+    { "nom": "riz arborio", "quantite": "300 g" },
+    { "nom": "champignons de Paris", "quantite": "250 g" },
+    { "nom": "oignon", "quantite": "1" },
+    { "nom": "bouillon de volaille", "quantite": "1 l" },
+    { "nom": "parmesan", "quantite": "80 g", "allergene": true },
+    { "nom": "vin blanc sec", "quantite": "10 cl" },
+    { "nom": "huile d'olive", "quantite": "2 c. à s." }
+  ],
+  "etapes": [
+    "Émincer l'oignon et les champignons.",
+    "Faire suer l'oignon dans l'huile d'olive, 3 min, sans coloration.",
+    "Ajouter le riz, remuer 2 min : il doit devenir translucide (nacre).",
+    "Verser le vin blanc et laisser évaporer complètement.",
+    "Ajouter le bouillon chaud louche par louche, en remuant souvent. Compter 18 min.",
+    "À mi-cuisson, faire revenir les champignons à part et les ajouter.",
+    "Hors du feu, incorporer le parmesan. Couvrir 2 min, puis servir aussitôt."
+  ],
+  "conseil": "Le secret du risotto, c'est le mantecatura : hors du feu, ajoutez un morceau de beurre froid et le parmesan, puis secouez la casserole. L'émulsion obtenue rend le risotto brillant et crémeux, sans crème !",
+  "anecdote": "Le riz arborio libère son amidon pendant la cuisson : c'est lui qui crée cette texture veloutée, pas la crème. Un vrai risotto italien n'en contient jamais.",
+  "equilibre": "Céréales + légumes + protéines du parmesan : ajoutez une salade verte vinaigrée pour la fraîcheur.",
+  "variantes": [
+    { "si_exclu": "parmesan", "remplacer_par": "levure maltée pour un goût fromager sans produits laitiers" }
+  ]
+}

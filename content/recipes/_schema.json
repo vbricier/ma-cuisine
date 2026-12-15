@@ -1,0 +1,23 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Recette Ma Cuisine",
+  "type": "object",
+  "required": ["id", "titre", "themes", "saisons", "difficulte", "cout", "temps", "ingredients", "etapes", "conseil", "anecdote", "equilibre"],
+  "properties": {
+    "id": { "type": "string" },
+    "titre": { "type": "string" },
+    "categorie": { "type": "string" },
+    "themes": { "type": "array", "items": { "type": "string" }, "description": "Univers du profil : francaise, bistronomie, patisserie, asiatique, japonaise, italienne, novatrice, vegetarien, confitures, streetfood" },
+    "saisons": { "oneOf": [ { "const": "toutes" }, { "type": "array", "items": { "enum": ["printemps", "ete", "automne", "hiver"] } } ] },
+    "difficulte": { "type": "integer", "minimum": 1, "maximum": 5 },
+    "cout": { "type": "integer", "minimum": 1, "maximum": 3 },
+    "temps": { "type": "string" },
+    "photo": { "type": "string" },
+    "ingredients": { "type": "array", "items": { "type": "object", "required": ["nom", "quantite"], "properties": { "nom": { "type": "string" }, "quantite": { "type": "string" }, "allergene": { "type": "boolean" } } } },
+    "etapes": { "type": "array", "items": { "type": "string" } },
+    "conseil": { "type": "string" },
+    "anecdote": { "type": "string" },
+    "equilibre": { "type": "string" },
+    "variantes": { "type": "array", "items": { "type": "object", "required": ["si_exclu", "remplacer_par"], "properties": { "si_exclu": { "type": "string" }, "remplacer_par": { "type": "string" } } } }
+  }
+}

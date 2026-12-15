@@ -1,0 +1,17 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Carte produit Ma Cuisine (marché du jour)",
+  "type": "object",
+  "required": ["id", "categorie", "nom", "provenance", "saison", "cuisson", "accords", "info"],
+  "properties": {
+    "id": { "type": "string" },
+    "categorie": { "enum": ["vegetal", "fromage", "viande", "poisson", "herbe"] },
+    "nom": { "type": "string" },
+    "photo": { "type": "string" },
+    "provenance": { "type": "string" },
+    "saison": { "type": "string" },
+    "cuisson": { "type": "string" },
+    "accords": { "type": "string" },
+    "info": { "type": "string" }
+  }
+}
