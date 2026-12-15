@@ -1,0 +1,53 @@
+{
+  "id": "veloute-potimarron",
+  "titre": "Velouté de potimarron grillé",
+  "categorie": "Cuisine végétarienne",
+  "themes": [
+    "vegetarien",
+    "francaise"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 1,
+  "cout": 1,
+  "temps": "50 min",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "potimarron",
+      "quantite": "1 (1,2 kg)"
+    },
+    {
+      "nom": "oignon",
+      "quantite": "1"
+    },
+    {
+      "nom": "bouillon de légumes",
+      "quantite": "75 cl"
+    },
+    {
+      "nom": "crème fraîche",
+      "quantite": "10 cl",
+      "allergene": true
+    },
+    {
+      "nom": "noisettes torréfiées",
+      "quantite": "40 g"
+    },
+    {
+      "nom": "sauge",
+      "quantite": "4 feuilles"
+    }
+  ],
+  "etapes": [
+    "Couper le potimarron en deux, l'oigner d'huile d'olive, le rôtir 40 min à 200 °C (peau comprise, on la retirera après).",
+    "Faire suer oignon et sauge 5 min dans une casserole.",
+    "Récupérer la chair rôtie, l'ajouter avec le bouillon, mixer très fin.",
+    "Crème, sel, poivre, noisettes concassées en topping."
+  ],
+  "conseil": "Rôtir le potimarron au four plutôt que le bouillir change tout : les sucres caramélisent et le velouté gagne un goût de noisette grillée qu'aucune épice ne remplacera.",
+  "anecdote": "Le potimarron n'a pas besoin d'être épluché, sa peau fine se mange : un gain de temps énorme par rapport aux autres courges, dont la peau dure exige un couteau de chef.",
+  "equilibre": "Soupe repas avec du pain complet : légumes, un peu de crème, les noisettes apportent les bons lipides."
+}

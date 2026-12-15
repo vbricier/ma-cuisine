@@ -1,0 +1,55 @@
+{
+  "id": "falafels-maison",
+  "titre": "Falafels maison cuits au four",
+  "categorie": "Cuisine végétarienne",
+  "themes": [
+    "vegetarien",
+    "streetfood",
+    "asiatique"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 1,
+  "temps": "45 min",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "pois chiches secs trempés 12 h",
+      "quantite": "400 g"
+    },
+    {
+      "nom": "oignon",
+      "quantite": "1"
+    },
+    {
+      "nom": "persil + coriandre",
+      "quantite": "1 bouquet"
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": true
+    },
+    {
+      "nom": "cumin",
+      "quantite": "1 c. à c."
+    },
+    {
+      "nom": "farine de pois chiche",
+      "quantite": "3 c. à s."
+    },
+    {
+      "nom": "sésame",
+      "quantite": "2 c. à s."
+    }
+  ],
+  "etapes": [
+    "Égoutter les pois chiches trempés : ils doivent être tendres mais pas cuits.",
+    "Mixer le tout grossièrement (texture sableuse, pas purée lisse).",
+    "Ajouter farine de pois chiche, sel, repos 30 min au frais.",
+    "Former des boulettes aplaties, rouler dans le sésame, cuire 25 min à 200 °C retournés à mi-cuisson."
+  ],
+  "conseil": "Le trempage 12 h est obligatoire avec des pois chiches SECS : les pois chiches en boîte donnent une pâte qui s'écrase à la cuisson, ils sont déjà saturés d'eau.",
+  "anecdote": "Les falafels frits sont originaires d'Égypte où ils se mangent dans le pain avec des crudités. La version au four, plus légère, s'est imposée avec la cuisine moderne, mais les connaisseurs trouvent que la friture reste le vrai falafel.",
+  "equilibre": "Légumineuses + herbes + sésame : protéines végétales complètes. Servir avec tzatziki ou sauce yaourt et crudités."
+}

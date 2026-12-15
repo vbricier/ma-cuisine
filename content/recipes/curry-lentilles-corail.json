@@ -1,0 +1,60 @@
+{
+  "id": "curry-lentilles-corail",
+  "titre": "Curry de lentilles corail coco",
+  "categorie": "Cuisine végétarienne",
+  "themes": [
+    "vegetarien",
+    "asiatique"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 1,
+  "cout": 1,
+  "temps": "35 min",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "lentilles corail",
+      "quantite": "300 g"
+    },
+    {
+      "nom": "lait de coco",
+      "quantite": "40 cl"
+    },
+    {
+      "nom": "oignon",
+      "quantite": "1"
+    },
+    {
+      "nom": "tomates concassées",
+      "quantite": "400 g"
+    },
+    {
+      "nom": "curry en poudre",
+      "quantite": "2 c. à s."
+    },
+    {
+      "nom": "gingembre frais",
+      "quantite": "20 g"
+    },
+    {
+      "nom": "épinards frais",
+      "quantite": "200 g"
+    },
+    {
+      "nom": "citron vert",
+      "quantite": "1"
+    }
+  ],
+  "etapes": [
+    "Faire suer l'oignon émincé 3 min, ajouter curry et gingembre, torréfier 1 min.",
+    "Ajouter lentilles rincées, tomates et lait de coco. Mijoter 20 min à feu doux.",
+    "Ajouter les épinards 3 min avant la fin, ils doivent juste fondre.",
+    "Terminer par un jus de citron vert hors du feu, servir avec du riz basmati."
+  ],
+  "conseil": "Les lentilles corail n'ont pas besoin de trempage mais rincez-les : elles cuisent dans leur propre amidon. Le citron vert à la fin est indispensable : l'acidité réveille la graisse du lait de coco.",
+  "anecdote": "La lentille corail est une lentille décortiquée : c'est pour ça qu'elle fond en purée, contrairement à la lentille verte du Puy qui garde sa forme. Deux lentilles, deux métiers.",
+  "equilibre": "Légumineuses + légumes + riz : plat végétarien complet, riche en protéines végétales et en fibres."
+}

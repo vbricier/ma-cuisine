@@ -1,0 +1,64 @@
+{
+  "id": "lasagnes-legumes",
+  "titre": "Lasagnes aux légumes d'automne",
+  "categorie": "Cuisine végétarienne",
+  "themes": [
+    "vegetarien",
+    "italienne"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "1 h 20",
+  "portions": 6,
+  "ingredients": [
+    {
+      "nom": "feuilles de lasagne",
+      "quantite": "12",
+      "allergene": true
+    },
+    {
+      "nom": "courgette",
+      "quantite": "2"
+    },
+    {
+      "nom": "aubergine",
+      "quantite": "1"
+    },
+    {
+      "nom": "poivron rouge",
+      "quantite": "1"
+    },
+    {
+      "nom": "tomates concassées",
+      "quantite": "800 g"
+    },
+    {
+      "nom": "mozzarella",
+      "quantite": "250 g",
+      "allergene": true
+    },
+    {
+      "nom": "béchamel",
+      "quantite": "50 cl",
+      "allergene": true
+    },
+    {
+      "nom": "parmesan",
+      "quantite": "100 g",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Tailler les légumes en petits dés, les sauter 10 min à feu vif par petites fournées, assaisonner.",
+    "Réduire les tomates concassées 15 min avec ail et basilic pour une sauce épaisse.",
+    "Monter : béchamel, lasagne, légumes, sauce tomate, mozzarella, et reboucler 4 fois.",
+    "Four à 180 °C, 40 min. Repos 10 min avant de couper."
+  ],
+  "conseil": "Les légumes rendent de l'eau : ils doivent être saisis à feu vif et non « mijotés », sinon la lasagne se transforme en soupe en cuisson. La sauce tomate doit être très réduite, presque confite.",
+  "anecdote": "Les lasagnes aux légumes sont une tradition des monastères italiens du vendredi : la cuisine du « magro » (maigre, sans viande) a produit certains des plus grands classiques de la cuisine italienne.",
+  "equilibre": "Légumes + fromages + féculent : plat unique complet. Une salade verte croquante à côté suffit."
+}

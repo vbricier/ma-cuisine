@@ -1,0 +1,54 @@
+{
+  "id": "tarte-salee-tomate-moutarde",
+  "titre": "Tarte salée tomate-moutarde",
+  "categorie": "Cuisine végétarienne",
+  "themes": [
+    "vegetarien",
+    "francaise"
+  ],
+  "saisons": [
+    "ete",
+    "automne"
+  ],
+  "difficulte": 1,
+  "cout": 1,
+  "temps": "1 h",
+  "portions": 6,
+  "ingredients": [
+    {
+      "nom": "pâte brisée",
+      "quantite": "1",
+      "allergene": true
+    },
+    {
+      "nom": "tomates",
+      "quantite": "6"
+    },
+    {
+      "nom": "moutarde forte",
+      "quantite": "3 c. à s."
+    },
+    {
+      "nom": "moutarde à l'ancienne",
+      "quantite": "2 c. à s."
+    },
+    {
+      "nom": "gruyère râpé",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "herbes de Provence",
+      "quantite": "1 c. à s."
+    }
+  ],
+  "etapes": [
+    "Étaler la pâte, piquer, précuire 12 min à 180 °C.",
+    "Étaler la moutarde généreusement sur le fond précuit.",
+    "Trancher les tomates en rondelles, égoutter sur du papier absorbant 10 min.",
+    "Disposer les tomates, gruyère, herbes, huile d'olive. Cuire 30 min à 180 °C."
+  ],
+  "conseil": "Faites dégorger les rondelles de tomates sur du papier absorbant avant montage : la tarte ne se gorgera pas d'eau et le fond restera croustillant.",
+  "anecdote": "Cette tarte vient de la Provence où la moutarde tient lieu de sauce : elle donne du piquant aux tomates douces. La recette a fait le tour des cantines françaises dans les années 1990.",
+  "equilibre": "Entrée ou plat léger avec une salade. Les tomates apportent vitamines et fraîcheur."
+}

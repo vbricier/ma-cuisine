@@ -1,0 +1,61 @@
+{
+  "id": "burger-vegetarien",
+  "titre": "Burger végétarien champignons-pois chiches",
+  "categorie": "Cuisine végétarienne",
+  "themes": [
+    "vegetarien",
+    "streetfood"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 1,
+  "temps": "40 min",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "pois chiches égouttés",
+      "quantite": "400 g"
+    },
+    {
+      "nom": "champignons de Paris",
+      "quantite": "300 g"
+    },
+    {
+      "nom": "oignon",
+      "quantite": "1"
+    },
+    {
+      "nom": " chapelure",
+      "quantite": "4 c. à s.",
+      "allergene": true
+    },
+    {
+      "nom": "œufs",
+      "quantite": "1",
+      "allergene": true
+    },
+    {
+      "nom": "cumin",
+      "quantite": "1 c. à c."
+    },
+    {
+      "nom": "buns",
+      "quantite": "4",
+      "allergene": true
+    },
+    {
+      "nom": "sauce yaourt-citron",
+      "quantite": "à volonté",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Sauter champignons et oignon 8 min à feu vif jusqu'à évaporation complète de l'eau, refroidir.",
+    "Écraser les pois chiches grossièrement à la fourchette (pas en purée lisse).",
+    "Mélanger légumes, pois chiches, œuf, chapelure, cumin, sel. Former 4 steaks.",
+    "Cuire 4 min par face à la poêle chaude, assembler dans les buns toastés avec la sauce."
+  ],
+  "conseil": "L'erreur classique du steak végétal qui s'émiette : l'eau. Les champignons doivent rendre TOUTE leur eau à la poêle avant d'être mélangés, sinon le steak se délite à la cuisson.",
+  "anecdote": "Le burger végétarien « maison » à base de légumineuses est né dans les années 1980 à Londres, bien avant les steaks industriels : les restaurateurs cherchaient un plat convivial pour les végétariens, sans imiter la viande.",
+  "equilibre": "Légumineuses + légumes + pain : burger complet. Salade et tomates dans le bun pour la fraîcheur."
+}

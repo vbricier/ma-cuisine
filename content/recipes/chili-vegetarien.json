@@ -1,0 +1,59 @@
+{
+  "id": "chili-vegetarien",
+  "titre": "Chili végétarien aux haricots rouges",
+  "categorie": "Cuisine végétarienne",
+  "themes": [
+    "vegetarien"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 1,
+  "cout": 1,
+  "temps": "45 min",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "haricots rouges en boîte",
+      "quantite": "800 g"
+    },
+    {
+      "nom": "tomates concassées",
+      "quantite": "800 g"
+    },
+    {
+      "nom": "oignon",
+      "quantite": "1"
+    },
+    {
+      "nom": "poivron rouge",
+      "quantite": "1"
+    },
+    {
+      "nom": "maïs",
+      "quantite": "200 g"
+    },
+    {
+      "nom": "cumin + paprika fumé",
+      "quantite": "2 c. à c. + 1 c. à c."
+    },
+    {
+      "nom": "chocolat noir",
+      "quantite": "20 g"
+    },
+    {
+      "nom": "riz",
+      "quantite": "300 g"
+    }
+  ],
+  "etapes": [
+    "Faire suer oignon et poivron 5 min, ajouter les épices 1 min.",
+    "Verser tomates et haricots rincés, mijoter 25 min.",
+    "Ajouter maïs et chocolat noir hors ébullition : le cacao épaissit et arrondit la sauce.",
+    "Cuire le riz à part, servir le chili dessus."
+  ],
+  "conseil": "Le carré de chocolat noir est le secret mexicain du chili : le cacao apaise l'acidité des tomates et arrondit les épices, sans goût de chocolat.",
+  "anecdote": "Le chili con carne original texan est resté célèbre pour ne PAS contenir de haricots, selon les puristes. La version végétarienne, elle, fait des haricots la star : retour aux sources des légumineuses.",
+  "equilibre": "Légumineuses + légumes + riz : végétarien complet en protéines et fibres."
+}

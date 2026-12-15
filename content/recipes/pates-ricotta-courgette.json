@@ -1,0 +1,55 @@
+{
+  "id": "pates-ricotta-courgette",
+  "titre": "Pâtes ricotta-courgettes au citron",
+  "categorie": "Cuisine végétarienne",
+  "themes": [
+    "vegetarien",
+    "italienne"
+  ],
+  "saisons": [
+    "ete",
+    "printemps"
+  ],
+  "difficulte": 1,
+  "cout": 2,
+  "temps": "25 min",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "pâtes courtes (fusilli)",
+      "quantite": "400 g",
+      "allergene": true
+    },
+    {
+      "nom": "ricotta",
+      "quantite": "250 g",
+      "allergene": true
+    },
+    {
+      "nom": "courgettes",
+      "quantite": "3"
+    },
+    {
+      "nom": "citron (zeste + jus)",
+      "quantite": "1"
+    },
+    {
+      "nom": "basilic frais",
+      "quantite": "1 bouquet"
+    },
+    {
+      "nom": "parmesan",
+      "quantite": "50 g",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Râper les courgettes, les sauter 8 min à feu vif en une fine couche pour qu'elles dorent et non qu'elles bouillent.",
+    "Cuire les pâtes, garder une louche d'eau de cuisson.",
+    "Hors du feu : pâtes, ricotta, zeste et jus de citron, un peu d'eau de cuisson pour lisser.",
+    "Courgettes, basilic ciselé, parmesan, poivre."
+  ],
+  "conseil": "La ricotta ne chauffe jamais sur le feu : mélangée hors du feu à l'eau de cuisson, elle devient une sauce crémeuse ; chauffée, elle grainit.",
+  "anecdote": "Le duo courgette-citron est un classique sicilien : l'acidité du citron évite la monotonie de la courgette, réputée fade seule. Le zeste apporte plus d'arôme que le jus.",
+  "equilibre": "Féculents + légumes + fromage frais : repas végétarien léger et complet."
+}
