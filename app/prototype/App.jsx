@@ -487,6 +487,17 @@ function Prix({ n }) {
   return <span className="text-emerald-600 font-semibold">{"€".repeat(n)}<span className="text-stone-300">{"€".repeat(3 - n)}</span></span>;
 }
 
+// Ajuste la quantité d'un ingrédient ("300 g de riz") selon le nombre de personnes
+function adapterQuantite(ing, facteur) {
+  if (facteur === 1) return ing;
+  const m = ing.match(/^(\d+(?:[.,]\d+)?)\s*(.*)$/);
+  if (!m) return ing;
+  let n = parseFloat(m[1].replace(",", ".")) * facteur;
+  n = Math.round(n * 4) / 4;
+  const val = Number.isInteger(n) ? String(n) : String(n).replace(".", ",");
+  return val + (m[2] ? " " + m[2] : "");
+}
+
 function CarteRecette({ r, onOuvrir, exclu, saison, budget }) {
   const bloque = exclu && r.ingredients.some(i => exclu.some(a => i.toLowerCase().includes(a.toLowerCase())));
   const cher = budget !== undefined && r.cout > budget + 1;
@@ -959,6 +970,7 @@ export default function App() {
   const [filtreTheme, setFiltreTheme] = React.useState("tous");
   const [idxProduit, setIdxProduit] = React.useState(0);
   const [frigo, setFrigo] = React.useState([]);
+  const [portions, setPortions] = React.useState(4);
   const produitsJour = React.useMemo(() => produitsDuJour(), []);
   const [favoris, setFavoris] = React.useState([]);
   const [notes, setNotes] = React.useState({});
@@ -1037,9 +1049,20 @@ export default function App() {
         </div>
         <div className="p-5 max-w-md mx-auto space-y-5">
           <div className="bg-white rounded-2xl p-4 shadow-sm border border-stone-100">
-            <h3 className="font-semibold text-stone-800 mb-3">🛒 Ingrédients</h3>
+            <div className="flex items-center justify-between mb-3 gap-2">
+              <h3 className="font-semibold text-stone-800">🛒 Ingrédients</h3>
+              <div className="flex gap-1">
+                <span className="text-xs text-stone-400 self-center mr-1">Pour</span>
+                {[1, 2, 4, 6, 8].map(p => (
+                  <button key={p} onClick={() => setPortions(p)}
+                    className={`w-7 h-7 rounded-full text-xs font-semibold transition ${portions === p ? "bg-amber-500 text-white" : "bg-stone-100 text-stone-500"}`}>
+                    {p}
+                  </button>
+                ))}
+              </div>
+            </div>
             <ul className="space-y-1.5 text-sm text-stone-600">
-              {r.ingredients.map(i => <li key={i}>• {i}</li>)}
+              {r.ingredients.map(i => <li key={i}>• {adapterQuantite(i, portions / (r.portions || 4))}</li>)}
             </ul>
           </div>
           <div className="bg-white rounded-2xl p-4 shadow-sm border border-stone-100">
@@ -1114,12 +1137,12 @@ export default function App() {
   // ---------- Application ----------
   return (
     <div className="min-h-screen bg-stone-50 pb-24" style={{ fontFamily: "system-ui, -apple-system, sans-serif" }}>
-      {/* En-tête */}
-      <div className="bg-amber-500 text-white px-5 pt-6 pb-8 rounded-b-3xl">
+      {/* En-tête (toujours visible) */}
+      <div className="sticky top-0 z-20 bg-amber-500 text-white px-5 pt-6 pb-4 rounded-b-2xl shadow-sm">
         <p className="text-white/80 text-sm">Salut {profil.nom} 👋</p>
         <h1 className="text-2xl font-bold">Ma Cuisine</h1>
         {profil.platReve && (
-          <p className="text-sm text-white/85 mt-1">Objectif du moment : réussir « {profil.platReve} »</p>
+          <p className="text-sm text-white/85 mt-0.5">Objectif du moment : réussir « {profil.platReve} »</p>
         )}
       </div>
 
@@ -1339,27 +1362,3 @@ export default function App() {
                   const s = loadQuizScore(c.id);
                   return (
                     <div key={c.id} className="flex items-center gap-3 text-sm">
-                      <span className="text-lg">{c.image}</span>
-                      <span className="flex-1 text-stone-700">{c.titre}</span>
-                      {s === null ? (
-                        <span className="text-stone-400 text-xs">Pas encore tenté</span>
-                      ) : (
-                        <span className={`px-2 py-0.5 rounded-full text-xs font-semibold ${s === c.quiz.length ? "bg-emerald-100 text-emerald-700" : s >= c.quiz.length / 2 ? "bg-amber-100 text-amber-700" : "bg-rose-100 text-rose-700"}`}>
-                          {s}/{c.quiz.length}
-                        </span>
-                      )}
-                    </div>
-                  );
-                })}
-              </div>
-            </div>
-          </section>
-        )}
-      </div>
-
-      {/* Barre de navigation */}
-      <nav className="fixed bottom-0 left-0 right-0 bg-white border-t border-stone-100 flex py-2 pb-[env(safe-area-inset-bottom)] max-w-md mx-auto">
-        {[
-          { id: "accueil", icone: "🍳", label: "Cuisiner" },
-          { id: "marche", icone: "🛒", label: "Marché" },
-          { id: "cours", icone: "🎓", label: "Apprendre" },
