@@ -35,19 +35,23 @@
       "allergene": true
     },
     {
-      "nom": "crème liquide entière (pour la meringue italienne)",
-      "quantite": "non - voir sirop",
-      "allergene": false
+      "nom": "blancs d'œufs (pour la meringue)",
+      "quantite": "3",
+      "allergene": true
+    },
+    {
+      "nom": "sucre (pour le sirop de la meringue)",
+      "quantite": "100 g"
     }
   ],
   "etapes": [
     "Précuire la pâte sablée 15 min à 180 °C, à blanc.",
     "Crémer les œufs avec le sucre, ajouter le jus et les zestes de citron, puis le beurre fondu.",
     "Cuire la crème au bain-marie en remuant 8 à 10 min : elle épaissit sans bouillir. Verser sur le fond, réfrigérer 3 h.",
-    "Meringue : monter 3 blancs en neige ferme en versant un sirop de sucre cuit à 118 °C.",
-    "Dresser la meringue au douille ou à la cuillère, la dorer 5 min au chalumeau ou sous le gril."
+    "Meringue : cuire un sirop de sucre à 118 °C, le verser sur les blancs montés en neige ferme.",
+    "Dresser la meringue, la dorer 5 min au chalumeau ou sous le gril."
   ],
-  "conseil": "La crème au citron doit épaissir à la nappe, jamais bouillir, sinon elle tranche. Si elle gratte sur le fond de la casserole, elle est prête. Et le sirop à 118 °C pour la meringue italienne rend la meringue stable et non crue.",
+  "conseil": "La crème au citron doit épaissir à la nappe, jamais bouillir, sinon elle tranche. Le sirop à 118 °C rend la meringue italienne stable et non crue.",
   "anecdote": "La meringue italienne (sirop cuit) ne retombe jamais, contrairement à la meringue française. La tarte au citron meringuée est devenue le test technique classique des entretiens en pâtisserie : elle évalue la pâte, la crème et la meringue en un seul dessert.",
   "equilibre": "Dessert aux fruits frais, plus léger qu'une pâtisserie à la crème. À déguster nature."
 }

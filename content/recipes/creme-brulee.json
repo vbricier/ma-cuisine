@@ -33,6 +33,10 @@
     {
       "nom": "cassonade (pour la croûte)",
       "quantite": "3 c. à s."
+    },
+    {
+      "nom": "sel",
+      "quantite": "1 pincée"
     }
   ],
   "etapes": [
@@ -42,7 +46,7 @@
     "Réfrigérer 4 h minimum.",
     "Saupoudrer de cassonade, caraméliser au chalumeau (ou sous le gril très chaud) juste avant de servir."
   ],
-  "conseil": "Ne jamais faire bouillir la crème ni fouetter les jaunes : les bulles d'air deviennent des trous dans la crème cuite. Et la crème se cuit à 84 °C : au-delà, elle tranche.",
-  "anecdote": "La première recette imprimée de crème brûlée date de 1691, dans le « Cuisinier royal et bourgeois » de Massialot. Le cassage de la croûte du bout de la cuillère fait partie du cérémonial : les restaurants réservent souvent des cuillères légères pour l'occasion.",
+  "conseil": "Ne jamais faire bouillir la crème ni fouetter les jaunes : les bulles d'air deviennent des trous dans la crème cuite. La crème se cuit à 84 °C : au-delà, elle tranche.",
+  "anecdote": "La première recette imprimée de crème brûlée date de 1691, dans le « Cuisinier royal et bourgeois » de Massialot. Le cassage de la croûte du bout de la cuillère fait partie du cérémonial.",
   "equilibre": "Crème et sucre, pur plaisir : une petite portion après un repas léger de légumes."
 }
