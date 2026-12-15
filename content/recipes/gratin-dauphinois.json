@@ -1,0 +1,57 @@
+{
+  "id": "gratin-dauphinois",
+  "titre": "Gratin dauphinois (le vrai)",
+  "categorie": "Cuisine française",
+  "themes": [
+    "francaise",
+    "bistronomie",
+    "vegetarien"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 2,
+  "cout": 1,
+  "temps": "1 h 30",
+  "portions": 6,
+  "ingredients": [
+    {
+      "nom": "pommes de terre",
+      "quantite": "1,2 kg"
+    },
+    {
+      "nom": "lait entier",
+      "quantite": "50 cl",
+      "allergene": true
+    },
+    {
+      "nom": "crème liquide",
+      "quantite": "25 cl",
+      "allergene": true
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": true
+    },
+    {
+      "nom": "beurre",
+      "quantite": "20 g",
+      "allergene": true
+    },
+    {
+      "nom": "noix de muscade",
+      "quantite": "1 pincée"
+    }
+  ],
+  "etapes": [
+    "Éplucher et trancher les pommes de terre en rondelles de 3 mm, sans les rincer : l'amidon lie le gratin.",
+    "Les précuire 10 min dans le lait à frémissement avec l'ail écrasé.",
+    "Verser dans le plat frotté à l'ail et beurré, saler entre les couches, muscade.",
+    "Ajouter la crème, cuire 1 h à 160 °C : la lame d'un couteau doit pénétrer sans résistance, le dessus doré."
+  ],
+  "conseil": "La recette dauphinoise originale ne contient NI fromage NI oeufs : c'est l'amidon des pommes de terre non rincées qui lie naturellement. Le fromage sur le dessus, c'est la version « savoyarde », pas dauphinoise.",
+  "anecdote": "Le gratin dauphinois est mentionné pour la première fois en 1788 dans un dîner donné à Gap pour les états du Dauphiné. La discorde régionale sur l'ajout de fromage date de toujours, et les puristes ne pardonnent pas.",
+  "equilibre": "Féculent crémeux : parfait en accompagnement d'une viande grillée et d'une salade, ou en plat végétarien avec une salade complète."
+}

@@ -1,0 +1,61 @@
+{
+  "id": "clafoutis-cerises",
+  "titre": "Clafoutis aux cerises",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "francaise",
+    "patisserie",
+    "vegetarien"
+  ],
+  "saisons": [
+    "ete",
+    "printemps"
+  ],
+  "difficulte": 1,
+  "cout": 1,
+  "temps": "50 min",
+  "portions": 6,
+  "ingredients": [
+    {
+      "nom": "cerises (dénoyautées ou non)",
+      "quantite": "600 g"
+    },
+    {
+      "nom": "œufs",
+      "quantite": "4",
+      "allergene": true
+    },
+    {
+      "nom": "sucre",
+      "quantite": "120 g"
+    },
+    {
+      "nom": "farine",
+      "quantite": "80 g",
+      "allergene": true
+    },
+    {
+      "nom": "lait",
+      "quantite": "25 cl",
+      "allergene": true
+    },
+    {
+      "nom": "beurre",
+      "quantite": "30 g",
+      "allergene": true
+    },
+    {
+      "nom": "vanille",
+      "quantite": "1 pincée"
+    }
+  ],
+  "etapes": [
+    "Beurrer un plat, disposer les cerises en une couche.",
+    "Mélanger œufs, sucre, farine, lait, vanille : un appareil fluide comme une pâte à crêpes.",
+    "Verser sur les cerises, quelques noisettes de beurre.",
+    "Four à 180 °C, 40 min : doré et encore tremblant au centre. Tiède, c'est meilleur."
+  ],
+  "conseil": "Ne pas trop cuire : le clafoutis doit rester moelleux, pas devenir un cake. Et dénoyauter les cerises est un choix : les puristes limousins disent que les noyaux donnent du goût d'amande. À toi de voir le risque.",
+  "anecdote": "Le clafoutis vient du Limousin, son nom vient de « clafir », « remplir » en patois. On le dégustait au moment des moissons pour accompagner la saison des cerises, un plat paysan devenu un classique de la pâtisserie familiale.",
+  "equilibre": "Fruits + œufs + lait : dessert léger et familial. Moins riche qu'une tarte, naturellement équilibré."
+}

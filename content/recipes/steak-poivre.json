@@ -1,0 +1,51 @@
+{
+  "id": "steak-poivre",
+  "titre": "Steak au poivre, sauce à la crème",
+  "categorie": "Cuisine française",
+  "themes": [
+    "francaise",
+    "bistronomie"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "20 min",
+  "portions": 2,
+  "ingredients": [
+    {
+      "nom": "faux-filet ou entrecôte (2 à 3 cm d'épaisseur)",
+      "quantite": "2"
+    },
+    {
+      "nom": "poivre noir en grains concassé",
+      "quantite": "2 c. à s."
+    },
+    {
+      "nom": "crème fraîche",
+      "quantite": "15 cl",
+      "allergene": true
+    },
+    {
+      "nom": "cognac (optionnel)",
+      "quantite": "4 cl"
+    },
+    {
+      "nom": "beurre",
+      "quantite": "30 g",
+      "allergene": true
+    },
+    {
+      "nom": "échalote",
+      "quantite": "1"
+    }
+  ],
+  "etapes": [
+    "Écraser les grains de poivre au mortier (pas trop fin), en presser chaque face du steak.",
+    "Saisir 2 min par face dans le beurre mousseux. Réserver sous alu 5 min.",
+    "Déglacer la poêle avec le cognac (flamber si tu oses), gratter les sucs, ajouter échalote puis crème.",
+    "Réduire 2 min, poivre du moulin, napper les steaks du reste de repos inclus."
+  ],
+  "conseil": "La viande doit sortir du frigo 30 min avant cuisson et être séchée. Le repos sous alu après saisie est non négociable : le jus revient au centre et la viande reste tendre.",
+  "anecdote": "Le steak au poivre est né dans les bistros parisiens du XIXe siècle, où le poivre concassé masquait les viandes un peu passées. Devenu un classique, le flambage au cognac reste le spectacle préféré des dîneurs.",
+  "equilibre": "Viande + sauce riche : servez avec des pommes de terre sautées et une salade, ou des haricots verts pour la légèreté."
+}

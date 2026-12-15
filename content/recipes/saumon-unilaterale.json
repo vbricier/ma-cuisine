@@ -1,0 +1,46 @@
+{
+  "id": "saumon-unilaterale",
+  "titre": "Saumon à l'unilatérale",
+  "categorie": "Cuisine française",
+  "themes": [
+    "francaise",
+    "bistronomie"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 3,
+  "temps": "15 min",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "pavés de saumon (peau comprise)",
+      "quantite": "4"
+    },
+    {
+      "nom": "beurre",
+      "quantite": "40 g",
+      "allergene": true
+    },
+    {
+      "nom": "aneth frais",
+      "quantite": "1/2 bouquet"
+    },
+    {
+      "nom": "citron",
+      "quantite": "1"
+    },
+    {
+      "nom": "pomme de terre vapeur (accompagnement)",
+      "quantite": "800 g"
+    }
+  ],
+  "etapes": [
+    "Sécher les pavés, saler côté chair. Poser côté peau dans la poêle froide avec un filet d'huile.",
+    "Cuire à feu moyen 8 min côté peau UNIQUEMENT : la chaleur monte lentement, la chair rose reste tendre.",
+    "Quand le dessus rosit, ajouter beurre, aneth, citron, arroser, couvrir le feu 1 min.",
+    "Retourner 20 secondes maximum, servir côté peau croustillante en dessous."
+  ],
+  "conseil": "La cuisson « à l'unilatérale » évite le saumon sec : la chaleur douce vient du dessous, la chair cuite lentement reste moelleuse. Le beurre mousseux à la fin arrose et parfume.",
+  "anecdote": "Cette technique vient de la cuisine du poissonnier Fernand Point, un des pères de la cuisine française moderne. Il faut dire que le saumon sec est le péché capital des buffets : la cuisson lente et courte à la peau est le remède.",
+  "equilibre": "Poisson gras riche en oméga 3 + pommes de terre : ajoutez une salade d'épinards pour un repas complet."
+}

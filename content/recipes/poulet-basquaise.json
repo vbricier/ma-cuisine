@@ -1,0 +1,61 @@
+{
+  "id": "poulet-basquaise",
+  "titre": "Poulet basquaise",
+  "categorie": "Cuisine française",
+  "themes": [
+    "francaise",
+    "bistronomie"
+  ],
+  "saisons": [
+    "ete",
+    "automne"
+  ],
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "1 h 15",
+  "portions": 6,
+  "ingredients": [
+    {
+      "nom": "poulet en morceaux",
+      "quantite": "1,5 kg"
+    },
+    {
+      "nom": "poivrons rouges et verts",
+      "quantite": "4"
+    },
+    {
+      "nom": "oignons",
+      "quantite": "2"
+    },
+    {
+      "nom": "tomates concassées",
+      "quantite": "800 g"
+    },
+    {
+      "nom": "jambon de Bayonne (optionnel)",
+      "quantite": "100 g"
+    },
+    {
+      "nom": "piment d'Espelette",
+      "quantite": "1 c. à c."
+    },
+    {
+      "nom": "ail",
+      "quantite": "3 gousses",
+      "allergene": true
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "3 c. à s."
+    }
+  ],
+  "etapes": [
+    "Saisir les morceaux de poulet en cocotte 8 min, réserver.",
+    "Faire fondre oignons et poivrons en lanières 10 min à feu doux, ajouter l'ail et le jambon.",
+    "Ajouter les tomates et le piment, laisser mijoter 10 min.",
+    "Rendre le poulet, cuire couvert 30 min : la sauce doit être épaisse et parfumée. Rectifier, servir avec du riz."
+  ],
+  "conseil": "Les poivrons doivent fondre, pas rester croquants : 10 min à feu doux les transforment en confiture parfumée. C'est toute la différence entre un poulet basquaise et un poulet aux poivrons pressés.",
+  "anecdote": "Le piment d'Espelette, star de la basquaise, est le seul piment français protégé (AOC). Ramené du Mexique au XVIe siècle par un navigateur basque, il a remplacé le poivre dans la cuisine locale et est devenu une fierté nationale.",
+  "equilibre": "Volaille + légumes + tomates : plat complet. Riz pour la sauce, c'est l'accord du Pays basque."
+}

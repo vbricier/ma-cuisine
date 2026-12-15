@@ -1,0 +1,66 @@
+{
+  "id": "cassoulet",
+  "titre": "Cassoulet maison",
+  "categorie": "Cuisine française",
+  "themes": [
+    "francaise",
+    "bistronomie"
+  ],
+  "saisons": [
+    "hiver"
+  ],
+  "difficulte": 4,
+  "cout": 2,
+  "temps": "4 h (dont cuisson lente)",
+  "portions": 8,
+  "ingredients": [
+    {
+      "nom": "haricots blancs (lingots) trempés 12 h",
+      "quantite": "600 g"
+    },
+    {
+      "nom": "confit de canard",
+      "quantite": "4 cuisses"
+    },
+    {
+      "nom": "saucisse de Toulouse",
+      "quantite": "4"
+    },
+    {
+      "nom": "lardons ou poitrine",
+      "quantite": "300 g"
+    },
+    {
+      "nom": "carottes",
+      "quantite": "2"
+    },
+    {
+      "nom": "oignons",
+      "quantite": "2"
+    },
+    {
+      "nom": "tomates concassées",
+      "quantite": "400 g"
+    },
+    {
+      "nom": "bouquet garni + ail",
+      "quantite": "1 + 4 gousses",
+      "allergene": true
+    },
+    {
+      "nom": "chapelure",
+      "quantite": "4 c. à s.",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Cuire les haricots trempés 1 h à frémissement avec carottes, oignon, bouquet garni.",
+    "Dorer saucisses et poitrine, réserver la graisse rendue.",
+    "Dans la graisse, suer oignon et ail, ajouter les tomates, puis les haricots avec leur bouillon : le niveau doit affleurer.",
+    "Composer en cocotte : haricots, viandes, encore haricots. Le liquide doit juste affleurer.",
+    "Four 150 °C, 2 h. Casser la croûte 2 fois pendant la cuisson (tradition oblige), chapelure en surface, finir 20 min à 180 °C."
+  ],
+  "conseil": "Le vrai secret du cassoulet : « Il faut casser la croûte sept fois », disent les Toulousains. En pratique, la casser 2-3 fois enfoncer les saveurs caramélisées dans le plat. Le bouillon doit frémir à peine tout au long.",
+  "anecdote": "Trois villes se disputent l'origine du cassoulet : Castelnaudary, Carcassonne et Toulouse, chacune avec sa version (porc, mouton, confit de canard). Le nom vient de « cassole », la terraise en terre cuite dans laquelle il cuit.",
+  "equilibre": "Plat unique riche : haricots + viandes. Une salade verte à côté, et rien d'autre."
+}

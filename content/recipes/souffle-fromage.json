@@ -1,0 +1,59 @@
+{
+  "id": "souffle-fromage",
+  "titre": "Soufflé au fromage",
+  "categorie": "Cuisine française",
+  "themes": [
+    "francaise",
+    "bistronomie"
+  ],
+  "saisons": "toutes",
+  "difficulte": 4,
+  "cout": 2,
+  "temps": "50 min",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "beurre",
+      "quantite": "80 g",
+      "allergene": true
+    },
+    {
+      "nom": "farine",
+      "quantite": "60 g",
+      "allergene": true
+    },
+    {
+      "nom": "lait",
+      "quantite": "50 cl",
+      "allergene": true
+    },
+    {
+      "nom": "œufs",
+      "quantite": "6",
+      "allergene": true
+    },
+    {
+      "nom": "comté râpé",
+      "quantite": "150 g",
+      "allergene": true
+    },
+    {
+      "nom": "moutarde",
+      "quantite": "1 c. à c."
+    },
+    {
+      "nom": "noix de muscade",
+      "quantite": "1 pincée"
+    }
+  ],
+  "etapes": [
+    "Béchamel épaisse : beurre, farine, lait, muscade. Hors du feu, ajouter le comté et la moutarde.",
+    "Incorporer les jaunes un par un. Laisser tiédir.",
+    "Monter les blancs en neige ferme avec une pincée de sel, les incorporer en 3 fois : 1/3 vivement, le reste délicatement.",
+    "Beurrer largement le moule (beurre vers le haut pour « guider » la montée), verser, lisser.",
+    "Four à 190 °C, 25 min sans OUVRIR le four. Servir à la minute : un soufflé attendu retombe."
+  ],
+  "conseil": "Les blancs montés sont la clef : trop fouettés (secs), ils ne se mélangent pas et tranchent ; pas assez, ils retombent. La consistance : pic souple et brillant. Le moule beurré vers le haut (brossure verticale) guide la montée.",
+  "anecdote": "Le soufflé est né au XVIIIe siècle,popularisé par le chef Vincent La Chapelle qui comprena que les blancs d'œufs battus en neige gonflent à la chaleur. Le nom vient de « souffler » : le plat doit son succès à la tension dramatique — va-t-il retomber ?",
+  "equilibre": "Œufs + fromage : protéines et calcium. Une salade verte croquante, c'est l'équilibre parfait."
+}

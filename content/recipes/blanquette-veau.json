@@ -1,0 +1,68 @@
+{
+  "id": "blanquette-veau",
+  "titre": "Blanquette de veau",
+  "categorie": "Cuisine française",
+  "themes": [
+    "francaise",
+    "bistronomie"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 3,
+  "cout": 3,
+  "temps": "2 h 15",
+  "portions": 6,
+  "ingredients": [
+    {
+      "nom": "épaule de veau en morceaux",
+      "quantite": "1,2 kg"
+    },
+    {
+      "nom": "carottes",
+      "quantite": "3"
+    },
+    {
+      "nom": "oignons",
+      "quantite": "2"
+    },
+    {
+      "nom": "bouquet garni",
+      "quantite": "1"
+    },
+    {
+      "nom": "champignons de Paris",
+      "quantite": "250 g"
+    },
+    {
+      "nom": "crème fraîche",
+      "quantite": "25 cl",
+      "allergene": true
+    },
+    {
+      "nom": "beurre",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "jaunes d'œufs (pour lier)",
+      "quantite": "2",
+      "allergene": true
+    },
+    {
+      "nom": "citron",
+      "quantite": "1/2"
+    }
+  ],
+  "etapes": [
+    "Blanchir la viande 5 min dans l'eau bouillante, rincer : c'est LE geste de la blanquette, il enlève l'écume.",
+    "Remettre la viande à cuire couverte d'eau froide avec carottes, oignons, bouquet garni, 1 h 30 à frémissement (jamais bouillonnement).",
+    "Ajouter les champignons 20 min avant la fin.",
+    "Préparer un roux blanc au beurre, délayer avec le bouillon filtré : la sauce doit napper.",
+    "Hors du feu, lier avec crème + jaunes + jus de citron. Servir avec du riz."
+  ],
+  "conseil": "Une blanquette ne colore JAMAIS : ni la viande (d'où le blanchiment), ni le bouillon (frémissement seulement). C'est le plat blanc par excellence, la sauce se lie à la toute fin pour rester crémeuse.",
+  "anecdote": "La blanquette est le plat du dimanche des familles françaises depuis le XVIIIe siècle. Le veau, viande blanche, donne son nom : « blanquette » vient de « blanc », et le citron dans la sauce est l'ajout parisien qui a modernisé la recette paysanne.",
+  "equilibre": "Viande + légumes + sauce crémeuse : servez avec du riz pour absorber la sauce, et une salade pour la fraîcheur."
+}
