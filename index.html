@@ -23,6 +23,17 @@
         d.textContent = t;
       } catch (x) {}
     }
+    // Capteur d'erreurs Babel : les erreurs de compilation ne remontent que via la console
+    var __ce = console.error;
+    console.error = function () {
+      montrerErreur("ERREUR CONSOLE : " + Array.prototype.slice.call(arguments).map(function (x) { return x && x.message ? x.message : String(x); }).join(" "));
+      __ce.apply(console, arguments);
+    };
+    var __cw = console.warn;
+    console.warn = function () {
+      montrerErreur("Alerte : " + Array.prototype.slice.call(arguments).join(" "));
+      __cw.apply(console, arguments);
+    };
     window.addEventListener("error", function (e) {
       var f = e.target && e.target.src ? " (script " + String(e.target.src).split("/").pop() + " non charge)" : "";
       montrerErreur("Erreur : " + (e.message || "inconnue") + (e.filename ? " (" + String(e.filename).split("/").pop() + ":" + e.lineno + ")" : "") + f);
@@ -103,7 +114,7 @@
 </head>
 <body>
   <div id="debug-erreurs"></div>
-  <div id="root"><div style="text-align:center; padding:40px; color:#837a6b;">Chargement de Ma Cuisine… v5</div></div>
+  <div id="root"><div style="text-align:center; padding:40px; color:#837a6b;">Chargement de Ma Cuisine… v6</div></div>
   <script>
     window.addEventListener("error", function (e) {
       var d = document.getElementById("debug-erreurs");
@@ -1292,7 +1303,7 @@ function App() {
   if (!charge) return (
     <div className="min-h-screen bg-stone-50 flex flex-col items-center justify-center gap-3">
       <div className="text-5xl animate-pulse">🍳</div>
-      <p className="text-stone-400 text-sm">Chargement de Ma Cuisine… v5</p>
+      <p className="text-stone-400 text-sm">Chargement de Ma Cuisine… v6</p>
     </div>
   );
   if (!profil) {
