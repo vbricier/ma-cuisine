@@ -1197,7 +1197,7 @@ function App() {
   const versObjectif = profil.platReve
     ? RECETTES
         .map(r => ({ r, s: scoreObjectif(r, profil.platReve) }))
-        .filter(x => x.s > 0 && x.r.id !== recetteJour && recetteJour.id)
+        .filter(x => x.s > 0 && x.r.id !== (recetteJour && recetteJour.id))
         .sort((a, b) => b.s - a.s)
         .slice(0, 3)
     : [];
