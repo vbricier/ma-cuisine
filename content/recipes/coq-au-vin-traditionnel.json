@@ -1,0 +1,91 @@
+{
+  "id": "coq-au-vin-traditionnel",
+  "titre": "Coq au vin rouge, le classique réconfortant",
+  "categorie": "Cuisine française",
+  "themes": [
+    "française",
+    "bistronomie"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 4,
+  "cout": 2,
+  "temps": "2h30",
+  "portions": 4,
+  "emoji": "🍷🍗",
+  "ingredients": [
+    {
+      "nom": "coq ou poulet fermier",
+      "quantite": "1,5 kg (en morceaux)",
+      "allergene": false
+    },
+    {
+      "nom": "vin rouge (Bourgogne ou Côtes-du-Rhône)",
+      "quantite": "75 cl",
+      "allergene": false
+    },
+    {
+      "nom": "lardons fumés",
+      "quantite": "150 g",
+      "allergene": false
+    },
+    {
+      "nom": "oignons grelots",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "champignons de Paris",
+      "quantite": "300 g",
+      "allergene": false
+    },
+    {
+      "nom": "carottes",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "farine",
+      "quantite": "2 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "bouquet garni (thym, laurier, persil)",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "beurre",
+      "quantite": "30 g",
+      "allergene": true
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "sel et poivre",
+      "quantite": "au goût",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Dans une cocotte, faire revenir les morceaux de coq dans l’huile d’olive et le beurre à feu vif jusqu’à ce qu’ils soient dorés. Réserver.",
+    "Dans la même cocotte, faire revenir les lardons, les oignons grelots, les carottes coupées en rondelles et l’ail émincé pendant 5 min.",
+    "Ajouter les champignons émincés et laisser colorer 3 min. Saupoudrer de farine, mélanger et mouiller avec le vin rouge.",
+    "Remettre le coq dans la cocotte, ajouter le bouquet garni, saler et poivrer. Porter à ébullition, puis couvrir et laisser mijoter à feu doux pendant 1h30.",
+    "Retirer le bouquet garni et vérifier la cuisson de la viande. Si la sauce est trop liquide, laisser réduire à feu vif sans couvercle.",
+    "Servir chaud, accompagné de pommes de terre vapeur ou de pain frais."
+  ],
+  "conseil": "Ne pas hésiter à flamber le vin avec un peu de cognac avant de mouiller pour plus de profondeur ! Et surtout, ne pas précuire trop longtemps la viande avant la mise au vin, sinon elle sera sèche.",
+  "anecdote": "Le coq au vin est un plat emblématique de la cuisine bourguignonne, popularisé au XIXe siècle. À l’origine, il était préparé avec un vrai coq (plus coriace qu’un poulet), d’où la longue cuisson pour attendrir la chair. Aujourd’hui, on utilise souvent du poulet fermier pour plus de tendreté.",
+  "equilibre": "Pour équilibrer ce plat riche, accompagnez-le de légumes verts (haricots ou épinards) et d’une salade verte avec une vinaigrette légère. Le vin rouge apporte des antioxydants, mais à consommer avec modération !"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "dahl-cremeux-lentilles-corail",
+  "titre": "Dahl crémeux aux lentilles corail et épices douces",
+  "categorie": "Vegetarien",
+  "themes": [
+    "vegetarien"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 2,
+  "cout": 1,
+  "temps": "35 min",
+  "portions": 4,
+  "emoji": "🥣🌿",
+  "ingredients": [
+    {
+      "nom": "lentilles corail",
+      "quantite": "250 g",
+      "allergene": false
+    },
+    {
+      "nom": "oignon jaune",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "gingembre frais",
+      "quantite": "15 g",
+      "allergene": false
+    },
+    {
+      "nom": "tomate",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "lait de coco léger",
+      "quantite": "200 ml",
+      "allergene": false
+    },
+    {
+      "nom": "cumin en poudre",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "curcuma",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "ghee ou beurre",
+      "quantite": "1 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "citron vert",
+      "quantite": "1/2 (jus)",
+      "allergene": false
+    },
+    {
+      "nom": "persil frais",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Rince les lentilles corail sous l’eau froide. Elles cuisent vite, pas besoin de trempage.",
+    "Dans une casserole, fais fondre le ghee et fais revenir l’oignon émincé, l’ail et le gingembre râpé 3 min.",
+    "Ajoute le cumin et le curcuma, puis la tomate coupée en dés. Cuis 2 min.",
+    "Verse les lentilles, couvre d’eau à hauteur de 2 cm au-dessus (environ 750 ml). Porte à ébullition, écume si nécessaire.",
+    "Baisse le feu et laisse cuire 20 min à couvert, en remuant de temps en temps. Ajoute le lait de coco en fin de cuisson.",
+    "Le dahl doit être crémeux : si trop épais, ajoute un peu d’eau chaude. Assaisonne avec le jus de citron vert.",
+    "Parsème de persil frais avant de servir."
+  ],
+  "conseil": "Évite de saler en début de cuisson : les lentilles durcissent. Attends qu’elles soient tendres pour ajuster l’assaisonnement.",
+  "anecdote": "En Inde, le dahl est un plat quotidien, souvent servi avec du riz ou du naan. Les lentilles corail, originaires du Moyen-Orient, ont été adoptées pour leur cuisson rapide et leur texture fondante.",
+  "equilibre": "Servez avec du riz complet et une salade de carottes râpées à l’orange pour un apport en vitamine A. Ajoute des amandes effilées pour le croquant et les bonnes graisses."
+}

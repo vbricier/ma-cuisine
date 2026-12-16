@@ -1,0 +1,88 @@
+{
+  "id": "curry-pois-chiches-coco",
+  "titre": "Curry de pois chiches onctueux à la noix de coco",
+  "categorie": "Vegetarien",
+  "themes": [
+    "vegetarien"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "40 min",
+  "portions": 4,
+  "emoji": "🌶️🥥",
+  "ingredients": [
+    {
+      "nom": "pois chiches cuits",
+      "quantite": "400 g (2 boîtes)",
+      "allergene": false
+    },
+    {
+      "nom": "lait de coco",
+      "quantite": "400 ml",
+      "allergene": false
+    },
+    {
+      "nom": "oignon rouge",
+      "quantite": "1 gros",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "gingembre frais",
+      "quantite": "20 g",
+      "allergene": false
+    },
+    {
+      "nom": "tomates concassées",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "poudre de curry",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "curcuma",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "épinards frais",
+      "quantite": "100 g",
+      "allergene": false
+    },
+    {
+      "nom": "citron",
+      "quantite": "1/2 (jus)",
+      "allergene": false
+    },
+    {
+      "nom": "coriandre fraîche",
+      "quantite": "1 bouquet",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Émince l’oignon, l’ail et le gingembre. Fais revenir dans l’huile d’olive à feu moyen pendant 3 min.",
+    "Ajoute la poudre de curry et le curcuma, mélange 1 min pour libérer les arômes.",
+    "Incorpore les tomates concassées et laisse mijoter 5 min à feu doux.",
+    "Verse le lait de coco et les pois chiches égouttés. Porte à ébullition puis laisse cuire 15 min à feu doux.",
+    "Ajoute les épinards et le jus de citron, mélange jusqu’à ce que les épinards soient tendres (2-3 min).",
+    "Rectifie l’assaisonnement (sel, poivre). Parsème de coriandre fraîche avant de servir.",
+    "Accompagne de riz basmati cuit à part."
+  ],
+  "conseil": "Ne fais pas bouillir trop fort le lait de coco, sinon il peut se séparer. Remue régulièrement pour un résultat crémeux.",
+  "anecdote": "Le curry, bien qu’associé à l’Inde, tire son nom du tamoul 'kari' signifiant 'sauce'. Les Britanniques ont popularisé ce terme en Europe au XVIIIe siècle.",
+  "equilibre": "Ajoute une portion de riz complet pour les glucides complexes et des graines de courge pour un apport en oméga-3. Une salade de concombre à l’ail complétera avec fraîcheur."
+}

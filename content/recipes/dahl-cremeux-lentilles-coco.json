@@ -1,0 +1,83 @@
+{
+  "id": "dahl-cremeux-lentilles-coco",
+  "titre": "Dahl crémeux aux lentilles corail et noix de coco",
+  "categorie": "Vegetarien",
+  "themes": [
+    "vegetarien"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 1,
+  "temps": "35 min",
+  "portions": 4,
+  "emoji": "🥣🌶️",
+  "ingredients": [
+    {
+      "nom": "lentilles corail",
+      "quantite": "250 g",
+      "allergene": false
+    },
+    {
+      "nom": "lait de coco",
+      "quantite": "200 ml",
+      "allergene": false
+    },
+    {
+      "nom": "oignon rouge",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "gingembre frais",
+      "quantite": "20 g",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "cumin en poudre",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "curcuma",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "piment frais (optionnel)",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "tomates",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "coriandre fraîche",
+      "quantite": "1 bouquet",
+      "allergene": false
+    },
+    {
+      "nom": "huile de coco",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Rince les lentilles corail sous l’eau froide.",
+    "Dans une casserole, fais revenir l’oignon émincé, l’ail et le gingembre râpé dans l’huile de coco pendant 3 min.",
+    "Ajoute le cumin, le curcuma et le piment émincé (si utilisé). Mélange 1 min.",
+    "Incorpore les lentilles, les tomates coupées en dés, 500 ml d’eau et le lait de coco. Porte à ébullition.",
+    "Baisse le feu et laisse mijoter 20-25 min en remuant de temps en temps, jusqu’à ce que les lentilles soient tendres.",
+    "Ajoute un peu d’eau si le dahl est trop épais. Sale à ton goût.",
+    "Parsème de coriandre fraîche avant de servir."
+  ],
+  "conseil": "Évite de saler les lentilles au début de la cuisson, cela durcit leur enveloppe et allonge le temps de cuisson. Attends qu’elles soient presque cuites.",
+  "anecdote": "En Inde, le dahl est souvent servi dans des bols en terre cuite jetables, tradition appelées 'kulhad', qui donnent une saveur unique au plat.",
+  "equilibre": "Associe ce dahl à du riz basmati pour les glucides et à une portion de légumes croquants (concombre, carotte) pour le croquant et les fibres."
+}

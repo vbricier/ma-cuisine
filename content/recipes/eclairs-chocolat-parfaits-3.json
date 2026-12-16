@@ -1,0 +1,66 @@
+{
+  "id": "eclairs-chocolat-parfaits-3",
+  "titre": "Éclairs au chocolat, le must du croquant-fondant",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "patisserie"
+  ],
+  "saisons": "toutes",
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "1h45",
+  "portions": 8,
+  "emoji": "🍫✨",
+  "ingredients": [
+    {
+      "nom": "pâte à choux",
+      "quantite": "200 g (farine, beurre, œufs, eau, sel)",
+      "allergene": true
+    },
+    {
+      "nom": "chocolat noir 70%",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "crème fleurette",
+      "quantite": "200 ml",
+      "allergene": true
+    },
+    {
+      "nom": "beurre doux",
+      "quantite": "30 g",
+      "allergene": true
+    },
+    {
+      "nom": "sucre",
+      "quantite": "50 g",
+      "allergene": false
+    },
+    {
+      "nom": "œufs",
+      "quantite": "4",
+      "allergene": true
+    },
+    {
+      "nom": "fécule de maïs",
+      "quantite": "10 g",
+      "allergene": false
+    },
+    {
+      "nom": "extrait de vanille",
+      "quantite": "1 c. à café",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffe le four à 200°C (th.6-7). Prépare la pâte à choux : porte à ébullition 125 ml d’eau, 50 g de beurre, 1 pincée de sel. Hors du feu, ajoute 125 g de farine d’un coup, mélange énergiquement. Remets à feu doux 1 min pour dessécher la pâte. Incorpore 3 œufs un à un, puis 1 blanc pour une pâte lisse.",
+    "Dresse des boudins de 10 cm sur une plaque avec une poche à douille (douille cannelée). Enfourne 20-25 min à 180°C (ne pas ouvrir le four !). Laisse refroidir.",
+    "Prépare la crème pâtissière au chocolat : fais chauffer 200 ml de lait avec la vanille. Fouette 2 jaunes + 50 g de sucre + 10 g de maïzena, verse le lait chaud, puis remets à feu doux. Ajoute 100 g de chocolat fondu et 20 g de beurre. Laisse refroidir.",
+    "Garnis les éclairs avec la crème à l’aide d’une poche à douille (trou percé à la base).",
+    "Fais fondre 100 g de chocolat avec 100 ml de crème chaude pour le glaçage. Trempe le dessus des éclairs et laisse prendre au frigo 30 min."
+  ],
+  "conseil": "Pour des éclairs bien droits, trace des traits au crayon sur le papier cuisson avant de dresser la pâte. Et surtout, ne garnis pas tes éclairs tant qu’ils ne sont pas *complètement* froids, sinon ils ramollissent !",
+  "anecdote": "L’éclair est né au XIXe siècle grâce au pâtissier Antonin Carême, qui l’a popularisé à Paris. Son nom vient de sa forme longue et brillante, comme un éclair de lumière.",
+  "equilibre": "Servez avec un coulis de framboise maison (sans sucre ajouté) pour contrer le côté riche. Une poignée de noix concassées apporte du croquant et des oméga-3."
+}

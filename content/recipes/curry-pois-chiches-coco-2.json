@@ -1,0 +1,83 @@
+{
+  "id": "curry-pois-chiches-coco-2",
+  "titre": "Curry de pois chiches crémeux à la noix de coco",
+  "categorie": "Plat principal",
+  "themes": [
+    "vegetarien"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "40 min",
+  "portions": 4,
+  "emoji": "🌶️🥥",
+  "ingredients": [
+    {
+      "nom": "pois chiches cuits",
+      "quantite": "400 g",
+      "allergene": false
+    },
+    {
+      "nom": "lait de coco",
+      "quantite": "400 ml",
+      "allergene": false
+    },
+    {
+      "nom": "oignon",
+      "quantite": "1 gros",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "gingembre frais",
+      "quantite": "20 g",
+      "allergene": false
+    },
+    {
+      "nom": "curry en poudre",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "tomates concassées",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "épinards frais",
+      "quantite": "150 g",
+      "allergene": false
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "citron",
+      "quantite": "1/2 (jus)",
+      "allergene": false
+    },
+    {
+      "nom": "coriandre fraîche",
+      "quantite": "10 g",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Émince l’oignon, l’ail et le gingembre. Fais-les revenir dans l’huile d’olive à feu moyen pendant 3 min.",
+    "Ajoute le curry en poudre et mélange 1 min pour libérer les arômes.",
+    "Incorpore les tomates concassées, les pois chiches égouttés et le lait de coco. Porte à ébullition puis laisse mijoter 15 min à feu doux.",
+    "Ajoute les épinards et laisse cuire 5 min supplémentaires jusqu’à ce qu’ils soient tendres.",
+    "Presse le jus de citron et ajoute-le en fin de cuisson. Rectifie l’assaisonnement (sel, poivre).",
+    "Parsème de coriandre fraîche ciselée avant de servir.",
+    "Accompagne de riz basmati ou de naan (optionnel)."
+  ],
+  "conseil": "Ne fais pas bouillir trop fort le lait de coco pour éviter qu’il ne se sépare. Remue régulièrement !",
+  "anecdote": "Le curry, bien que souvent associé à l’Inde, tire son nom du tamoul 'kari' signifiant 'sauce'. Les Britanniques ont popularisé ce terme en Europe au XVIIIᵉ siècle.",
+  "equilibre": "Pour une assiette équilibrée, ajoute une portion de céréales (riz complet) et une salade de concombre à la menthe pour la fraîcheur."
+}

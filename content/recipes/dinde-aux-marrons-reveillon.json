@@ -1,0 +1,82 @@
+{
+  "id": "dinde-aux-marrons-reveillon",
+  "titre": "Dinde aux marrons, écume dorée du réveillon",
+  "categorie": "Fetes",
+  "themes": [
+    "fetes",
+    "francaise"
+  ],
+  "saisons": [
+    "hiver"
+  ],
+  "difficulte": 4,
+  "cout": 3,
+  "temps": "3h30",
+  "portions": 8,
+  "emoji": "🦃🌰",
+  "ingredients": [
+    {
+      "nom": "dinde (3-4 kg)",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "marrons cuits sous vide",
+      "quantite": "500 g",
+      "allergene": false
+    },
+    {
+      "nom": "champignons de Paris",
+      "quantite": "300 g",
+      "allergene": false
+    },
+    {
+      "nom": "lardons fumés",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "beurre doux",
+      "quantite": "150 g",
+      "allergene": true
+    },
+    {
+      "nom": "farine",
+      "quantite": "2 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "crème fraîche épaisse",
+      "quantite": "20 cl",
+      "allergene": true
+    },
+    {
+      "nom": "armagnac",
+      "quantite": "5 cl",
+      "allergene": false
+    },
+    {
+      "nom": "bouquet garni",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "sel et poivre",
+      "quantite": "au goût",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffe le four à 180°C (th.6). Sors la dinde 1h avant cuisson pour qu’elle soit à température ambiante.",
+    "Dans une poêle, fais revenir les lardons sans matière grasse. Ajoute les champignons émincés et déglace avec l’armagnac. Réserve.",
+    "Fais revenir les marrons 5 min dans la même poêle avec 20 g de beurre. Ajoute la crème, la farine, sale et poivre. Mélange pour obtenir une farce onctueuse.",
+    "Garnis la dinde avec la farce aux marrons et champignons. Ficelle-la pour la fermer.",
+    "Badigeonne la dinde de beurre fondu, sale et poivre. Enfourne pour 2h30 en arrosant régulièrement avec son jus.",
+    "À mi-cuisson, ajoute le bouquet garni dans le plat. Vérifie la cuisson avec la pointe d’un couteau (jus clair).",
+    "Sors la dinde et laisse-la reposer 20 min sous une cloche avant de découper.",
+    "Serve avec les marrons restants et le jus de cuisson réduit à feu doux."
+  ],
+  "conseil": "Ne zappe pas le temps de repos : c’est là que les sucs se redistribuent ! Et attention à ne pas trop serrer la ficelle pour éviter que la farce ne gonfle trop.",
+  "anecdote": "La dinde, importée d’Amérique par les Espagnols au XVIᵉ siècle, a remplacé peu à peu le paon et le cygne sur les tables royales françaises. Henri IV en aurait fait le plat star des fêtes pour son coût plus abordable.",
+  "equilibre": "Accompagne de pommes de terre rôties et d’une salade d’endives aux noix pour équilibrer le gras. Pense à un vin rouge léger comme un Beaujolais."
+}

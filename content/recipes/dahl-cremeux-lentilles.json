@@ -1,0 +1,86 @@
+{
+  "id": "dahl-cremeux-lentilles",
+  "titre": "Dahl crémeux de lentilles corail et tomates",
+  "categorie": "Plat principal",
+  "themes": [
+    "vegetarien"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 1,
+  "cout": 1,
+  "temps": "35 min",
+  "portions": 4,
+  "emoji": "🍛🥣",
+  "ingredients": [
+    {
+      "nom": "lentilles corail",
+      "quantite": "250 g",
+      "allergene": false
+    },
+    {
+      "nom": "oignon rouge",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "3 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "tomates pelées",
+      "quantite": "400 g",
+      "allergene": false
+    },
+    {
+      "nom": "lait de coco",
+      "quantite": "200 ml",
+      "allergene": false
+    },
+    {
+      "nom": "curcuma",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "cumin en poudre",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "gingembre râpé",
+      "quantite": "10 g",
+      "allergene": false
+    },
+    {
+      "nom": "piment vert",
+      "quantite": "1 (facultatif)",
+      "allergene": false
+    },
+    {
+      "nom": "huile de tournesol",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "persil frais",
+      "quantite": "15 g",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Lave les lentilles corail (pas besoin de les faire tremper).",
+    "Dans une casserole, fais revenir l’oignon émincé, l’ail et le gingembre dans l’huile pendant 3 min.",
+    "Ajoute le curcuma, le cumin et le piment émincé (si utilisé). Mélange 1 min.",
+    "Incorpore les lentilles, les tomates pelées et 500 ml d’eau. Porte à ébullition puis baisse le feu et laisse cuire 20-25 min en remuant de temps en temps.",
+    "Ajoute le lait de coco en fin de cuisson pour un effet crémeux. Assaisonne avec du sel.",
+    "Parsème de persil frais avant de servir.",
+    "Servez chaud avec du pain naan ou du riz."
+  ],
+  "conseil": "Évite de saler les lentilles en début de cuisson : cela durcit leur enveloppe et allonge le temps de cuisson.",
+  "anecdote": "En Inde, le dahl est un plat quotidien, souvent servi avec du riz ou du pain. Les lentilles corail, riches en protéines, sont une base alimentaire depuis plus de 8 000 ans !",
+  "equilibre": "Complète avec une portion de légumes croquants (carottes râpées) et une touche de yaourt nature pour adoucir les saveurs."
+}

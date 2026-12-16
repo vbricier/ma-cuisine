@@ -1,0 +1,66 @@
+{
+  "id": "foie-gras-mi-cuit-maison",
+  "titre": "Foie gras mi-cuit, douceur onctueuse des fêtes",
+  "categorie": "Fetes",
+  "themes": [
+    "fetes",
+    "francaise"
+  ],
+  "saisons": [
+    "hiver"
+  ],
+  "difficulte": 3,
+  "cout": 3,
+  "temps": "24h (dont 12h de marinade)",
+  "portions": 6,
+  "emoji": "🍖✨",
+  "ingredients": [
+    {
+      "nom": "foie gras cru de canard (lobe entier, ~500 g)",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "sel",
+      "quantite": "10 g",
+      "allergene": false
+    },
+    {
+      "nom": "sucre",
+      "quantite": "5 g",
+      "allergene": false
+    },
+    {
+      "nom": "poivre blanc moulu",
+      "quantite": "2 g",
+      "allergene": false
+    },
+    {
+      "nom": "armagnac ou cognac",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "papier sulfurisé",
+      "quantite": "1 feuille",
+      "allergene": false
+    },
+    {
+      "nom": "film alimentaire",
+      "quantite": "1 rouleau",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Dénerve délicatement le foie gras en séparant les lobes sans les casser. Élimine les veines et les taches de sang.",
+    "Dans un bol, mélange sel, sucre et poivre. Saupoudre uniformément le foie gras des deux côtés, puis arrose avec l’alcool. Place dans un plat couvert au frigo pour 12h.",
+    "Sors le foie gras et essuie-le avec un torchon propre. Reconstitue la forme du lobe en le roulant serré dans du papier sulfurisé, puis dans du film alimentaire (comme un bonbon).",
+    "Fais chauffer une casserole d’eau à 65°C (utilise un thermomètre de cuisine). Plonge le foie gras (toujours emballé) et maintient la température entre 60°C et 65°C pendant 20 min.",
+    "Sors le foie gras et plonge-le immédiatement dans de l’eau glacée pour stopper la cuisson. Laisse refroidir.",
+    "Conserve au frigo 24h avant dégustation. Tranche finement au moment de servir.",
+    "Serve avec des toasts grillés, de la confiture d’oignons ou des chutneys."
+  ],
+  "conseil": "Ne dépasse pas 65°C sinon le foie gras va fondre comme du beurre ! Et surtout, utilise un thermomètre : à l’œil, c’est trop risqué.",
+  "anecdote": "Le foie gras était déjà apprécié dans l’Égypte antique, où l’on engravait les oies avec des figues. Les Romains ont ensuite perfectionné la technique avec l’alimentation forcée… bien avant que Strasbourg ne devienne la capitale mondiale du foie gras au XVIIIᵉ siècle.",
+  "equilibre": "Pour équilibrer, accompagne de fruits frais (figues, pommes) ou de pain complet. Évite les accompagnements trop sucrés pour ne pas masquer le goût subtil du foie gras."
+}

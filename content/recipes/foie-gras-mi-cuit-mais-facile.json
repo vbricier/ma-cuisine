@@ -1,0 +1,65 @@
+{
+  "id": "foie-gras-mi-cuit-mais-facile",
+  "titre": "Foie gras mi-cuit maison, fondant à souhait",
+  "categorie": "Fetes",
+  "themes": [
+    "fetes",
+    "francaise"
+  ],
+  "saisons": [
+    "hiver"
+  ],
+  "difficulte": 4,
+  "cout": 3,
+  "temps": "2h30 (dont 2h de repos)",
+  "portions": 6,
+  "emoji": "🦆✨",
+  "ingredients": [
+    {
+      "nom": "foie gras de canard cru (lobe entier)",
+      "quantite": "500 g",
+      "allergene": false
+    },
+    {
+      "nom": "sel fin",
+      "quantite": "10 g",
+      "allergene": false
+    },
+    {
+      "nom": "poivre blanc moulu",
+      "quantite": "2 g",
+      "allergene": false
+    },
+    {
+      "nom": "sucre semoule",
+      "quantite": "5 g",
+      "allergene": false
+    },
+    {
+      "nom": "armagnac ou cognac",
+      "quantite": "2 cuillères à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "papier sulfurisé",
+      "quantite": "1 feuille",
+      "allergene": false
+    },
+    {
+      "nom": "film alimentaire",
+      "quantite": "1 rouleau",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préparer le foie gras : séparer délicatement les lobes en retirant les nerfs avec la pointe d’un couteau. Veiller à ne pas percer la chair.",
+    "Assaisonner : saupoudrer uniformément le sel, le sucre et le poivre sur toutes les faces. Arroser d’armagnac. Laisser mariner 1h à température ambiante.",
+    "Façonner : serrer les lobes dans un moule à foie gras ou une terrine en les tassant bien. Couvrir de papier sulfurisé et de film alimentaire.",
+    "Cuisson au bain-marie : préchauffer le four à 100°C. Placer le moule dans un plat rempli d’eau chaude (à mi-hauteur). Enfourner pour 1h30.",
+    "Refroidissement : sortir du four, presser légèrement avec un couvercle et une petite charge (ex. boîte de conserve). Laisser refroidir 2h au frigo avant de démouler.",
+    "Dégustation : trancher au couteau chaud pour des parts nettes. Servir avec des toasts (gluten) ou des pommes acidulées."
+  ],
+  "conseil": "Évite de trop cuire ton foie gras : il doit rester rosé à cœur (60-65°C max). Si tu n’as pas de thermomètre, surveille la texture : elle doit trembler légèrement comme un flan. Et surtout, ne le sale pas trop à l’avance, il risquerait de durcir !",
+  "anecdote": "Le foie gras mi-cuit est né au XIXe siècle grâce à un cuisinier français qui, par erreur, oublia ses terrines dans le four trop longtemps... mais découvrit que cette cuisson partielle sublimait la texture ! Aujourd’hui, c’est un incontournable des fêtes, protégé par un décret en France depuis 1990.",
+  "equilibre": "Accompagne ce plat riche de légumes croquants (endives, radis) et d’un vin blanc moelleux (Sauternes) pour équilibrer le gras. Pense aussi à une salade d’agrumes en entrée pour allègement l’assiette."
+}

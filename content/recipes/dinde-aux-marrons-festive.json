@@ -1,0 +1,80 @@
+{
+  "id": "dinde-aux-marrons-festive",
+  "titre": "Dinde aux marrons et champignons, sauce aux échalotes",
+  "categorie": "Fêtes",
+  "themes": [
+    "fêtes",
+    "française"
+  ],
+  "saisons": [
+    "hiver"
+  ],
+  "difficulte": 4,
+  "cout": 3,
+  "temps": "3h30 (dont 2h30 de cuisson)",
+  "portions": 8,
+  "emoji": "🦃🎄",
+  "ingredients": [
+    {
+      "nom": "dinde fermière (environ 4 kg)",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "marrons cuits sous vide",
+      "quantite": "500 g",
+      "allergene": false
+    },
+    {
+      "nom": "champignons de Paris",
+      "quantite": "300 g",
+      "allergene": false
+    },
+    {
+      "nom": "échalotes",
+      "quantite": "4",
+      "allergene": false
+    },
+    {
+      "nom": "beurre demi-sel",
+      "quantite": "150 g",
+      "allergene": true
+    },
+    {
+      "nom": "vin blanc sec",
+      "quantite": "20 cl",
+      "allergene": false
+    },
+    {
+      "nom": "crème fraîche épaisse",
+      "quantite": "20 cl",
+      "allergene": true
+    },
+    {
+      "nom": "farine",
+      "quantite": "2 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "bouquet garni (thym, laurier, persil)",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "sel et poivre",
+      "quantite": "au goût",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffe le four à 180°C (th.6). Badigeonne la dinde de beurre fondu, sale et poivre à l’intérieur et à l’extérieur. Place-la sur un lit d’oignons et de carottes dans un plat à rôtir.",
+    "Enfourne la dinde pendant 2h (arrose-la régulièrement avec son jus). Pendant ce temps, fais revenir les échalotes émincées dans 50 g de beurre, ajoute les champignons coupés en lamelles et déglace avec le vin blanc. Laisse réduire de moitié.",
+    "Ajoute les marrons coupés en morceaux et la crème fraîche. Sale et poivre. Réserve au chaud.",
+    "Sors la dinde du four, retire-la du plat et place-la sous une cloche. Dans le jus de cuisson, ajoute la farine diluée dans un peu d’eau froide pour lier la sauce. Porte à ébullition 5 min en remuant.",
+    "Incorpore la préparation aux marrons et champignons à la sauce. Goûte et rectifie l’assaisonnement.",
+    "Découpe la dinde en tranches et nappe de sauce avant de servir."
+  ],
+  "conseil": "Ne pas oublier de sortir la dinde du frigo 1h avant cuisson pour une viande plus tendre. Et surtout, ne pas la cuire à feu trop vif, sinon elle sera sèche !",
+  "anecdote": "La dinde aux marrons est un classique des fêtes depuis le XIXe siècle, popularisé par les bourgeois parisiens. À l’origine, on utilisait des marrons sauvages, bien plus savoureux que ceux en conserve, mais bien plus longs à préparer !",
+  "equilibre": "Accompagnez ce plat riche de purée de céleri-rave ou de choux de Bruxelles vapeur pour équilibrer avec des fibres. Un vin rouge léger comme un Beaujolais complétera le repas sans alourdir."
+}

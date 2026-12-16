@@ -1,0 +1,68 @@
+{
+  "id": "eclairs-chocolat-parfaits",
+  "titre": "Éclairs au chocolat noir et ganache onctueuse",
+  "categorie": "Patisserie",
+  "themes": [
+    "patisserie"
+  ],
+  "saisons": "toutes",
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "1h45",
+  "portions": 8,
+  "emoji": "🍫💫",
+  "ingredients": [
+    {
+      "nom": "pâte à choux",
+      "quantite": "200 g (farine, beurre, œufs, eau)",
+      "allergene": true
+    },
+    {
+      "nom": "chocolat noir 70%",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "crème fraîche épaisse",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "beurre",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "sucre",
+      "quantite": "50 g",
+      "allergene": false
+    },
+    {
+      "nom": "œufs",
+      "quantite": "3 (pour la pâte)",
+      "allergene": true
+    },
+    {
+      "nom": "lait",
+      "quantite": "100 ml",
+      "allergene": true
+    },
+    {
+      "nom": "fécule de maïs",
+      "quantite": "20 g",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffe le four à 180°C (th. 6).",
+    "Prépare la pâte à choux comme pour le Paris-Brest, mais dresse des bâtonnets de 10 cm sur une plaque avec une douille lisse (Ø 1 cm).",
+    "Enfourne 20-25 min jusqu’à ce qu’ils soient dorés et creux. Laisse refroidir.",
+    "Prépare la crème pâtissière : fais chauffer le lait avec 50 g de chocolat noir. Verse sur 50 g de sucre + 20 g de fécule + 2 jaunes d’œufs. Remets à feu doux jusqu’à épaississement.",
+    "Incorpore 50 g de beurre mou à la crème refroidie. Garnis les éclairs à la poche.",
+    "Fais fondre 150 g de chocolat noir avec 100 g de crème fraîche au bain-marie pour la ganache. Trempe le dessus des éclairs et laisse prendre au frigo 30 min.",
+    "Déguste à température ambiante pour une texture fondante."
+  ],
+  "conseil": "Pour des éclairs bien droits, trace des traits au crayon sur la plaque avant de dresser la pâte. Et attention : la ganache doit être à 35°C max pour un enrobage parfait !",
+  "anecdote": "L’éclair est né au XIXᵉ siècle sous le nom de 'petit chou' avant d’être rebaptisé par le pâtissier Antonin Carême, qui l’a popularisé dans les salons parisiens.",
+  "equilibre": "Servez avec des fraises ou des framboises pour apporter de la vitamine C et réduire l’index glycémique."
+}

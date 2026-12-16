@@ -1,0 +1,87 @@
+{
+  "id": "dinde-aux-marrons",
+  "titre": "Dinde aux marrons, pommes et lardons",
+  "categorie": "Fêtes",
+  "themes": [
+    "fêtes",
+    "française"
+  ],
+  "saisons": [
+    "hiver"
+  ],
+  "difficulte": 4,
+  "cout": 3,
+  "temps": "3h30",
+  "portions": 6,
+  "emoji": "🦃",
+  "ingredients": [
+    {
+      "nom": "dinde (environ 3 kg)",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "marrons cuits sous vide",
+      "quantite": "500 g",
+      "allergene": false
+    },
+    {
+      "nom": "pommes de terre",
+      "quantite": "1 kg",
+      "allergene": false
+    },
+    {
+      "nom": "lardons fumés",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "beurre doux",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "farine",
+      "quantite": "2 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "bouillon de volaille",
+      "quantite": "500 ml",
+      "allergene": false
+    },
+    {
+      "nom": "oignons",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "thym",
+      "quantite": "1 branche",
+      "allergene": false
+    },
+    {
+      "nom": "vin blanc sec",
+      "quantite": "200 ml",
+      "allergene": false
+    },
+    {
+      "nom": "sel et poivre",
+      "quantite": "au goût",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffer le four à 180°C (th.6).",
+    "Dans une cocotte, faire revenir les oignons émincés et les lardons dans 50 g de beurre. Ajouter la farine et bien mélanger.",
+    "Déglacer avec le vin blanc et le bouillon. Ajouter les marrons et le thym. Réserver.",
+    "Farcir la dinde avec ce mélange et ficeler. Badigeonner de beurre fondu, saler et poivrer.",
+    "Enfourner pour 2h30 en arrosant régulièrement avec le jus de cuisson.",
+    "Ajouter les pommes de terre coupées en morceaux autour de la dinde après 1h30 de cuisson.",
+    "Vérifier la cuisson en plantant la pointe d’un couteau dans la cuisse : le jus doit être clair.",
+    "Laisser reposer 20 min avant de découper."
+  ],
+  "conseil": "Ne pas trop serrer la ficelle pour éviter que la dinde ne se déforme à la cuisson. Et surtout, ne zappe pas l’arrosage toutes les 30 min, sinon adieu la peau croustillante !",
+  "anecdote": "La dinde, originaire du Mexique, a été rapportée en Europe par les conquistadors. Elle a remplacé le paon comme plat de fête sous Henri IV, car ce dernier la trouvait plus tendre et moins chère.",
+  "equilibre": "Accompagnez de haricots verts vapeur et d’une salade d’endives aux noix pour équilibrer avec des fibres et des oméga-3. Limitez les portions de lardons pour les régimes pauvres en sel."
+}

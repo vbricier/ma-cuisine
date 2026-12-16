@@ -1,0 +1,78 @@
+{
+  "id": "curry-pois-chiches-epinards",
+  "titre": "Curry de pois chiches et épinards onctueux",
+  "categorie": "Vegetarien",
+  "themes": [
+    "vegetarien"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "40 min",
+  "portions": 4,
+  "emoji": "🌿🍛",
+  "ingredients": [
+    {
+      "nom": "pois chiches cuits",
+      "quantite": "400 g",
+      "allergene": false
+    },
+    {
+      "nom": "épinards frais",
+      "quantite": "300 g",
+      "allergene": false
+    },
+    {
+      "nom": "lait de coco",
+      "quantite": "200 ml",
+      "allergene": false
+    },
+    {
+      "nom": "oignon",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "curry en poudre",
+      "quantite": "2 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "coriandre fraîche",
+      "quantite": "1 bouquet",
+      "allergene": false
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "tomates concassées",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "citron",
+      "quantite": "1/2 (jus)",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Émince l’oignon et l’ail. Fais-les revenir dans l’huile d’olive à feu moyen pendant 3 min.",
+    "Ajoute le curry en poudre et mélange 1 min pour libérer les arômes.",
+    "Incorpore les tomates concassées et laisse mijoter 5 min à feu doux.",
+    "Ajoute les pois chiches égouttés, le lait de coco et 100 ml d’eau. Porte à ébullition, puis baisse le feu et laisse cuire 15 min.",
+    "Lave les épinards et ajoute-les en fin de cuisson. Remue jusqu’à ce qu’ils soient tendres (3-4 min).",
+    "Ajoute le jus de citron et la coriandre ciselée. Rectifie l’assaisonnement.",
+    "Sers chaud avec du riz basmati ou du naan."
+  ],
+  "conseil": "Ne fais pas bouillir trop fort le lait de coco après l’avoir ajouté, sinon il peut se séparer. Mélange doucement et garde un feu doux.",
+  "anecdote": "Le curry, bien qu’associé à l’Inde, doit son nom aux colons britanniques qui ont adapté le mot tamoul 'kari' (sauce) pour désigner ce plat épicé.",
+  "equilibre": "Pour une assiette complète, accompagne ce plat de riz complet (glucides complexes) et d’une salade verte riche en vitamine C pour favoriser l’absorption du fer des épinards."
+}

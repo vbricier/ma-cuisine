@@ -1,0 +1,76 @@
+{
+  "id": "foie-gras-mi-cuit",
+  "titre": "Foie gras mi-cuit maison et sa gelée de pommes",
+  "categorie": "Fêtes",
+  "themes": [
+    "fêtes",
+    "française"
+  ],
+  "saisons": [
+    "hiver"
+  ],
+  "difficulte": 5,
+  "cout": 3,
+  "temps": "24h (dont 12h de repos)",
+  "portions": 8,
+  "emoji": "🍖",
+  "ingredients": [
+    {
+      "nom": "foie gras cru de canard (lobe entier)",
+      "quantite": "500 g",
+      "allergene": false
+    },
+    {
+      "nom": "sel fin",
+      "quantite": "10 g",
+      "allergene": false
+    },
+    {
+      "nom": "poivre blanc moulu",
+      "quantite": "2 g",
+      "allergene": false
+    },
+    {
+      "nom": "sucre semoule",
+      "quantite": "5 g",
+      "allergene": false
+    },
+    {
+      "nom": "pommes (type Golden)",
+      "quantite": "4",
+      "allergene": false
+    },
+    {
+      "nom": "jus de citron",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "feuille de laurier",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "vin blanc moelleux (type Jurançon)",
+      "quantite": "10 cl",
+      "allergene": false
+    },
+    {
+      "nom": "gélatine (ou agar-agar)",
+      "quantite": "2 g",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Désnerver le foie gras en séparant délicatement les lobes. Veiller à ne pas percer la peau.",
+    "Melanger sel, sucre et poivre. Saupoudrer uniformément le foie gras et le disposer dans un plat. Couvrir et laisser mariner 12h au frigo en le retournant 2 fois.",
+    "Éplucher et couper les pommes en dés. Les faire compoter avec le jus de citron, le laurier et 5 cl de vin blanc jusqu’à obtenir une purée. Filtrer et ajouter la gélatine préalablement réhydratée.",
+    "Préchauffer le four à 100°C (th.3-4). Essuyer le foie gras et le tasser dans un moule à cake (sans graisser). Verser le reste de vin blanc.",
+    "Cuire au bain-marie 1h à 1h15. La température interne doit atteindre 60-65°C (utiliser un thermomètre).",
+    "Laisser refroidir à température ambiante, puis réfrigérer 4h minimum sous presse (poids léger).",
+    "Démouler et servir avec la gelée de pommes en accompagnement."
+  ],
+  "conseil": "Évite de cuire le foie gras à trop haute température : il deviendrait dur et perdrait son onctuosité. Et surtout, pas de précipitation au désnervement, c’est là que tout se joue !",
+  "anecdote": "Le foie gras est devenu un symbole des fêtes en France grâce à l’impératrice Joséphine, qui en était friande. Au XIXe siècle, les Alsaciens l’ont popularisé en le préparant mi-cuit, une technique toujours utilisée aujourd’hui.",
+  "equilibre": "Servir avec des toasts de pain complet (pour les fibres) et une salade de mesclun aux noix. Limiter la quantité à 50 g par personne pour équilibrer l’apport en graisses saturées."
+}

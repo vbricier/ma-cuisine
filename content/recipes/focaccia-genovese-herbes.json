@@ -1,0 +1,67 @@
+{
+  "id": "focaccia-genovese-herbes",
+  "titre": "Focaccia génoise moelleuse aux romarin et gros sel",
+  "categorie": "Cuisine italienne",
+  "themes": [
+    "italienne"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 1,
+  "temps": "3h (dont 2h de repos)",
+  "portions": 6,
+  "emoji": "🍕🌿",
+  "ingredients": [
+    {
+      "nom": "farine type 00 ou T55",
+      "quantite": "500 g",
+      "allergene": true
+    },
+    {
+      "nom": "eau tiède",
+      "quantite": "300 ml",
+      "allergene": false
+    },
+    {
+      "nom": "levure boulangère fraîche",
+      "quantite": "20 g",
+      "allergene": false
+    },
+    {
+      "nom": "huile d'olive vierge extra",
+      "quantite": "150 ml",
+      "allergene": false
+    },
+    {
+      "nom": "sel fin",
+      "quantite": "10 g",
+      "allergene": false
+    },
+    {
+      "nom": "romarin frais",
+      "quantite": "2 branches",
+      "allergene": false
+    },
+    {
+      "nom": "gros sel",
+      "quantite": "2 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "sucre",
+      "quantite": "1 c. à café",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Délaye la levure dans l’eau tiède avec le sucre. Dans un saladier, mélange la farine et le sel, creuse un puits et verse le mélange eau-levure. Pétris 10 min jusqu’à obtenir une pâte lisse.",
+    "Incorpore 50 ml d’huile d’olive et pétris encore 2 min. Couvre d’un torchon et laisse lever 1h30 à température ambiante (la pâte doit doubler de volume).",
+    "Étale la pâte sur une plaque huilée (30x40 cm) en appuyant avec les doigts pour créer des trous. Couvre et laisse reposer 30 min.",
+    "Préchauffe le four à 200°C (th.6-7). Arrose la pâte de 50 ml d’huile d’olive, parsème de romarin effeuillé et de gros sel. Enfonce à nouveau tes doigts pour marquer les alvéoles.",
+    "Enfourne 20-25 min jusqu’à ce que la focaccia soit dorée. Sors du four, arrose du reste d’huile d’olive et laisse tiédir.",
+    "Découpe en carrés et déguste tiède."
+  ],
+  "conseil": "Pour une texture ultra-aérée, laisse reposer la pâte au frigo toute une nuit après la première levée. Et n’économise pas l’huile d’olive : c’est elle qui donne tout le moelleux !",
+  "anecdote": "La focaccia, ancêtre de la pizza, était déjà préparée par les Étrusques il y a 2 500 ans. À Gênes, on la dégustait traditionnellement au petit-déjeuner, trempée dans du café ou du vin.",
+  "equilibre": "Sers avec une soupe de légumes (courgettes, tomates) ou une salade de mesclun pour compenser les glucides. Évite les accompagnements trop gras."
+}

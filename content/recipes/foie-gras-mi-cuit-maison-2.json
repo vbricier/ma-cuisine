@@ -1,0 +1,76 @@
+{
+  "id": "foie-gras-mi-cuit-maison-2",
+  "titre": "Foie gras mi-cuit maison, chutney de figues",
+  "categorie": "Fêtes",
+  "themes": [
+    "fêtes",
+    "française"
+  ],
+  "saisons": [
+    "hiver"
+  ],
+  "difficulte": 5,
+  "cout": 3,
+  "temps": "24h (dont 12h de marinade)",
+  "portions": 6,
+  "emoji": "🍖🎁",
+  "ingredients": [
+    {
+      "nom": "foie gras de canard cru (lobe entier, ~500 g)",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "sel fin",
+      "quantite": "10 g",
+      "allergene": false
+    },
+    {
+      "nom": "poivre blanc moulu",
+      "quantite": "2 g",
+      "allergene": false
+    },
+    {
+      "nom": "sucre",
+      "quantite": "5 g",
+      "allergene": false
+    },
+    {
+      "nom": "armagnac ou cognac",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "figues séchées",
+      "quantite": "100 g",
+      "allergene": false
+    },
+    {
+      "nom": "vinaigre balsamique",
+      "quantite": "3 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "oignon rouge",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "miel",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Dénerve délicatement le foie gras en séparant les deux lobes sans les percer. Élimine les vaisseaux sanguins avec la pointe d’un couteau.",
+    "Dans un bol, mélange le sel, le sucre, le poivre et l’alcool. Badigeonne le foie gras avec ce mélange et place-le dans un plat couvert, au réfrigérateur, pendant 12h (retourne-le à mi-temps).",
+    "Préchauffe le four à 100°C (th.3-4). Sorte le foie gras du frigo, essuie-le avec du papier absorbant. Enroule-le dans du film étirable en serrant bien pour lui donner une forme cylindrique.",
+    "Plonge le foie gras dans un bain-marie (eau à 60°C) pendant 5 min pour le réchauffer progressivement. Puis enfourne-le dans un plat rempli d’eau tiède (bain-marie) pendant 20 min.",
+    "À la sortie du four, plonge-le dans de l’eau glacée pour stopper la cuisson. Laisse-le refroidir avant de le mettre au frigo 4h minimum.",
+    "Prépare le chutney : fais revenir l’oignon émincé dans une poêle, ajoute les figues coupées, le vinaigre, le miel et laisse mijoter 15 min à feu doux.",
+    "Démoule le foie gras et tranche-le finement. Servez avec le chutney."
+  ],
+  "conseil": "La température est cruciale : si le four est trop chaud, le foie gras va fondre ou devenir granulaire. Utilise un thermomètre de cuisson pour vérifier que le cœur atteint 50-55°C max !",
+  "anecdote": "Le foie gras mi-cuit est une spécialité française apparue au XVIIIe siècle, inspirée des techniques de conservation des Égyptiens et des Romains. Le Sud-Ouest, berceau de la production, en a fait un symbole de gastronomie.",
+  "equilibre": "Pour équilibrer ce plat riche, servez-le avec des toasts de pain complet, une salade de mesclun et des cornichons. Accompagnez d’un vin liquoreux comme un Sauternes pour une harmonie parfaite."
+}
