@@ -581,6 +581,54 @@ function pimpRecette(r) {
   return idees.slice(0, 4);
 }
 
+
+// ---------- Parcours du plat de rève : techniques à maîtriser ----------
+const TECHNIQUES_REVE = [
+  { id: "pates", label: "Cuire des pâtes al dente", mots: ["pâtes", "spaghetti", "al dente", "carbonara", "penne", "tagliatelle"] },
+  { id: "blancs", label: "Monter des blancs en neige", mots: ["blancs", "mousse", "souffl", "meringue", "battre les"] },
+  { id: "creme", label: "Crème pâtissière, anglaise ou ganache", mots: ["crème pâtissière", "creme patissiere", "crème anglaise", "ganache", "glaçage", "glacage"] },
+  { id: "caramel", label: "Cuire un caramel", mots: ["caramel", "tatin", "confiture"] },
+  { id: "pate", label: "Réaliser une pâte (brisée, feuilletée, levée)", mots: ["pâte brisée", "pâte feuilletée", "pâte levée", "feuillet", "brioche", "foncer"] },
+  { id: "braiser", label: "Braiseries et mijotés", mots: ["brais", "mijot", "bourguignon", "vin rouge", "confit", "blanquette", "daube", "cocotte"] },
+  { id: "saisir", label: "Saisir et rôtir une viande", mots: ["saisir", "rôtir", "roti ", "rôt", "grill", "croustillan", "haute température", "haute temperature"] },
+  { id: "sauces", label: "Monter une sauce (déglacer, émulsionner)", mots: ["déglacer", "deglacer", "roux", "émulsion", "emulsion", "beurre blanc", "monter une sauce"] },
+  { id: "risotto", label: "Cuisson progressive type risotto", mots: ["risotto", "nacrer", "louche par louche", "crémeux", "cremeux"] },
+  { id: "poisson", label: "Cuisson du poisson", mots: ["saumon", "cabillaud", "dorade", "unilatéral", "unilateral", "poisson", "sardine"] },
+  { id: "friture", label: "Friture maîtrisée", mots: ["friture", "beignet", "tempura", "karaage", "frit ", "huile à 170", "huile a 170", "huile à 180"] },
+  { id: "genoise", label: "Biscuits, génoises et montages", mots: ["génoise", "genoise", "biscuit", "bûche", "buche", "gâteau", "gateau", "monter un"] },
+  { id: "chocolat", label: "Travailler le chocolat (tempérage)", mots: ["chocolat", "tempérage", "temperage", "pâte de couverture"] },
+  { id: "legumes", label: "Glacer et confire des légumes", mots: ["glacer", "confire", "caraméliser", "carameliser", "fondre les "] },
+  { id: "oeufs", label: "Maîtriser les œufs (brouillés, mollets, omelette)", mots: ["brouill", "mollet", "omelette", "œuf", "oeuf", "poché", "poche"] },
+];
+function loadEtapesReveFaites() {
+  try { const a = JSON.parse(localStorage.getItem("ma-cuisine-etapes-reve") || "[]"); return Array.isArray(a) ? a : []; } catch (e) { return []; }
+}
+function saveEtapesReveFaites(a) { try { localStorage.setItem("ma-cuisine-etapes-reve", JSON.stringify(a)); } catch (e) {} }
+function etapesReve(platReve) {
+  if (!platReve) return [];
+  const proches = RECETTES
+    .map(r => ({ r, s: scoreObjectif(r, platReve) }))
+    .filter(x => x.s > 0)
+    .sort((a, b) => b.s - a.s)
+    .slice(0, 6);
+  const corpus = (platReve + " " + proches.map(x => x.r.titre + " " + (x.r.etapes || []).join(" ")).join(" ")).toLowerCase();
+  const faites = loadEtapesReveFaites();
+  const etapes = TECHNIQUES_REVE.filter(t => t.mots.some(m => corpus.indexOf(m) >= 0));
+  return etapes.map(t => ({ id: t.id, label: t.label, mots: t.mots, fait: faites.indexOf(t.id) >= 0 }));
+}
+function validerEtapesReve(recette) {
+  const profil = loadProfil();
+  if (!profil || !profil.platReve || !recette) return;
+  const etapes = etapesReve(profil.platReve);
+  if (!etapes.length) return;
+  const texte = (recette.titre + " " + (recette.etapes || []).join(" ") + " " + (recette.conseil || "")).toLowerCase();
+  const faites = loadEtapesReveFaites();
+  etapes.forEach(t => {
+    if (faites.indexOf(t.id) < 0 && t.mots.some(m => texte.indexOf(m) >= 0)) faites.push(t.id);
+  });
+  saveEtapesReveFaites(faites);
+}
+
 function CarteRecette({ r, onOuvrir, exclu, saison, budget }) {
   const bloque = exclu && r.ingredients.some(i => exclu.some(a => i.toLowerCase().includes(a.toLowerCase())));
   const cher = budget !== undefined && r.cout > budget + 1;
@@ -1147,6 +1195,10 @@ function App() {
     saveAvis(na);
     setAvis(na);
     marquerJourCuisine();
+    if (na[id] && na[id].statut === 0) {
+      const recetteTestee = RECETTES.find(r => r.id === id);
+      if (recetteTestee) validerEtapesReve(recetteTestee);
+    }
   };
 
   // Empêche l'écran de se verrouiller pendant le mode pas-à-pas (si le navigateur le permet)
@@ -1205,6 +1257,7 @@ function App() {
         .sort((a, b) => b.s - a.s)
         .slice(0, 3)
     : [];
+  const etapesReveProfil = profil.platReve ? etapesReve(profil.platReve) : [];
   const scoreCours = COURS.map(c => ({ c, s: loadQuizScore(c.id) }));
   const nbQuizFaits = scoreCours.filter(x => x.s !== null).length;
 
@@ -1260,7 +1313,7 @@ function App() {
     };
     return (
       <div className="min-h-screen bg-stone-50 pb-28">
-        <div className="bg-amber-500 text-white p-6 pb-8 rounded-b-3xl">
+        <div className="bg-amber-500 text-white p-6 pb-8 rounded-b-3xl" style={{ paddingTop: "calc(env(safe-area-inset-top, 0px) + 1.5rem)" }}>
           <button onClick={() => setRecetteOuverte(null)} className="text-white/90 text-base font-medium px-3 -ml-3 py-2 -mt-2 mb-2 active:opacity-60 transition">← Retour</button>
           <div className="text-5xl mb-2">{r.image}</div>
           <h1 className="text-2xl font-bold">{r.titre}</h1>
@@ -1431,7 +1484,7 @@ function App() {
     const c = coursOuvert;
     return (
       <div className="min-h-screen bg-stone-50 pb-28">
-        <div className="bg-amber-500 text-white p-6 pb-8 rounded-b-3xl">
+        <div className="bg-amber-500 text-white p-6 pb-8 rounded-b-3xl" style={{ paddingTop: "calc(env(safe-area-inset-top, 0px) + 1.5rem)" }}>
           <button onClick={() => setCoursOuvert(null)} className="text-white/90 text-base font-medium px-3 -ml-3 py-2 -mt-2 mb-2 active:opacity-60 transition">← Retour</button>
           <div className="text-5xl mb-2">{c.image}</div>
           <h1 className="text-2xl font-bold">{c.titre}</h1>
@@ -1454,7 +1507,7 @@ function App() {
   return (
     <div className="min-h-screen bg-stone-50 pb-24" style={{ fontFamily: "system-ui, -apple-system, sans-serif" }}>
       {/* En-tête (toujours visible) */}
-      <div className="marche-awning sticky top-0 z-20 bg-amber-500 text-white px-5 pt-6 pb-4 rounded-b-2xl shadow-sm">
+      <div className="marche-awning sticky top-0 z-20 bg-amber-500 text-white px-5 pt-6 pb-4 rounded-b-2xl shadow-sm" style={{ paddingTop: "calc(env(safe-area-inset-top, 0px) + 1.5rem)" }}>
         <p className="text-white/80 text-sm">Salut {profil.nom} 👋</p>
         <h1 className="text-2xl font-bold">Ma Cuisine</h1>
         {profil.platReve && (
@@ -1488,12 +1541,26 @@ function App() {
             </section>
 
             {/* Parcours vers le plat de rêve */}
-            {profil.platReve && versObjectif.length > 0 && (
+            {profil.platReve && (versObjectif.length > 0 || etapesReveProfil.length > 0) && (
               <section>
                 <h2 className="font-semibold text-stone-800 mb-1">🎯 Des étapes vers « {profil.platReve} »</h2>
                 <p className="text-xs text-stone-400 mb-3">
                   Ces recettes partagent techniques et ingrédients avec ton objectif : chaque réussite te rapproche du grand jour.
                 </p>
+                {etapesReveProfil.length > 0 && (
+                  <div className="bg-white rounded-2xl border border-stone-100 shadow-sm p-4 mb-3">
+                    <div className="text-[10px] uppercase tracking-wide text-stone-400 font-semibold mb-2">Les techniques à maîtriser</div>
+                    <ul className="space-y-1.5">
+                      {etapesReveProfil.map(t => (
+                        <li key={t.id} className="flex items-center gap-2 text-sm">
+                          <span className={"w-5 h-5 rounded-md border flex items-center justify-center text-[10px] font-bold shrink-0 " + (t.fait ? "bg-emerald-500 border-emerald-500 text-white" : "border-stone-300")}>{t.fait ? "✓" : ""}</span>
+                          <span className={t.fait ? "line-through text-stone-400" : "text-stone-700"}>{t.label}</span>
+                        </li>
+                      ))}
+                    </ul>
+                    <p className="text-[10px] text-stone-400 mt-2 leading-snug">Étapes cochées automatiquement quand tu marques « Réussi » une recette qui travaille la même technique.</p>
+                  </div>
+                )}
                 <div className="space-y-3">
                   {versObjectif.map(({ r, s }, i) => (
                     <div key={r.id} className="relative">
@@ -1753,14 +1820,13 @@ function App() {
 
               <div>
                 <div className="text-xs uppercase tracking-wide text-stone-400 font-medium mb-2">Rythme</div>
-                <div className="flex gap-2">
-                  {RYTHMES.map((r, i) => (
-                    <button key={r} onClick={() => setProfilAndSave(p => ({ ...p, rythme: i }))}
-                      className={`flex-1 px-2 py-2 rounded-xl border text-sm ${profil.rythme === i ? "bg-amber-500 text-white border-amber-500" : "bg-white border-stone-200"}`}>
-                      {r}
-                    </button>
-                  ))}
-                </div>
+                <select
+                  value={profil.rythme}
+                  onChange={e => setProfilAndSave(p => ({ ...p, rythme: Number(e.target.value) }))}
+                  className="w-full rounded-xl border border-stone-200 px-3 py-2.5 text-sm bg-white focus:outline-none focus:border-amber-400"
+                >
+                  {RYTHMES.map((r, i) => <option key={r} value={i}>{r}</option>)}
+                </select>
               </div>
 
               <div>
