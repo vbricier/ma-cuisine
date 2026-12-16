@@ -1,0 +1,48 @@
+name: Bundle contenu
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  bundle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Construire content-bundle.json
+        run: |
+          node -e "
+          const fs = require('fs');
+          const bundle = { recipes: {}, lessons: {}, produits: {} };
+          for (const d of ['recipes', 'lessons', 'produits']) {
+            const dir = 'content/' + d;
+            if (!fs.existsSync(dir)) continue;
+            for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json'))) {
+              try { bundle[d][f.replace(/.json$/, '')] = JSON.parse(fs.readFileSync(dir + '/' + f, 'utf8')); } catch (e) { console.log('SKIP', f, e.message); }
+            }
+          }
+          fs.writeFileSync('content-bundle.json', JSON.stringify(bundle));
+          console.log('OK', Object.keys(bundle.recipes).length, Object.keys(bundle.lessons).length, Object.keys(bundle.produits).length);
+          "
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: gh-pages
+      - name: Publier sur gh-pages
+        run: |
+          cp content-bundle.json gh-pages/content-bundle.json
+          cd gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add content-bundle.json
+          git diff --cached --quiet && echo "aucun changement" && exit 0
+          git commit -m "Mise a jour content-bundle.json"
+          git push
