@@ -1,0 +1,14 @@
+{
+  "id": "citron",
+  "nom": "Le citron",
+  "emoji": "🍋",
+  "categorie": "vegetal",
+  "mots": [
+    "citron"
+  ],
+  "provenance": "Asie du Sud-Est, il est arrivé en Europe via la Perse et l'Italie au Moyen Âge. Aujourd'hui, la France en cultive surtout en Corse et à Menton.",
+  "saison": "Hiver, surtout de novembre à mars",
+  "cuisson": "Jamais cuit seul : son zeste se râpe cru, et son jus s'ajoute en fin de cuisson pour éviter l'amertume.",
+  "accords": "Le poisson, les fruits de mer, l'huile d'olive, le miel, le gingembre, la menthe",
+  "info": "Les marins britanniques du XVIIIe siècle emportaient des citrons pour éviter le scorbut, d'où le surnom 'limeys' (citronnés) pour les Anglais."
+}

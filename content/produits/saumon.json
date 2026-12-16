@@ -1,0 +1,14 @@
+{
+  "id": "saumon",
+  "nom": "Le saumon",
+  "emoji": "🐟",
+  "categorie": "poisson",
+  "mots": [
+    "saumon"
+  ],
+  "provenance": "Pêché dans l'Atlantique et le Pacifique, il remonte les rivières pour frayer, comme en Écosse ou en Alaska.",
+  "saison": "De septembre à mars pour le saumon sauvage, toute l'année pour l'élevage.",
+  "cuisson": "Cuisson douce : 10-12 min à 180°C au four, ou 4-5 min à la poêle à feu moyen.",
+  "accords": "Citron, aneth, beurre, épinards, pommes de terre, vin blanc sec.",
+  "info": "Le saumon change de couleur en cuisant : sa chair rose vient des crustacés qu’il mange, riches en caroténoïdes."
+}

@@ -1,0 +1,14 @@
+{
+  "id": "champignons",
+  "nom": "Le champignon de Paris",
+  "emoji": "🍄",
+  "categorie": "vegetal",
+  "mots": [
+    "champignon"
+  ],
+  "provenance": "Cultivé pour la première fois près de Paris au XVIIe siècle dans d'anciennes carrières. Aujourd'hui, il pousse dans des caves sombres et humides partout en France.",
+  "saison": "Toute l'année grâce à la culture en intérieur",
+  "cuisson": "À la poêle : 5-7 min à feu vif avec un peu de beurre pour éviter qu'ils ne rendent trop d'eau.",
+  "accords": "L'ail, le persil, la crème, le vin blanc, le jambon, les échalotes",
+  "info": "Les champignons de Paris sont les seuls champignons cultivés industriellement en France. Ils poussent sur un compost à base de fumier de cheval !"
+}

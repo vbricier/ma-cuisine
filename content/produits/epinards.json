@@ -1,0 +1,15 @@
+{
+  "id": "epinards",
+  "nom": "Les épinards",
+  "emoji": "🥬",
+  "categorie": "vegetal",
+  "mots": [
+    "épinard",
+    "epinard"
+  ],
+  "provenance": "Originaire de Perse, popularisé en Europe par les Arabes au Moyen Âge. La France l’a adopté grâce à Catherine de Médicis.",
+  "saison": "Printemps et automne, mais disponible toute l'année sous serre.",
+  "cuisson": "Blanchis 2-3 min à l’eau bouillante salée pour préserver la couleur. Évite la cuisson trop longue : ils deviennent amers et perdent leurs vitamines.",
+  "accords": "Le fromage de chèvre, l’ail, la crème fraîche, les œufs, le jus de citron, la noix de muscade.",
+  "info": "Popeye a popularisé les épinards pour leur fer… mais en réalité, leur teneur en fer était surestimée à cause d’une erreur de virgule dans une étude du XIXe siècle !"
+}

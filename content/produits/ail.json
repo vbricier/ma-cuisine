@@ -1,0 +1,14 @@
+{
+  "id": "ail",
+  "nom": "L'ail",
+  "emoji": "🧄",
+  "categorie": "vegetal",
+  "mots": [
+    "ail"
+  ],
+  "provenance": "Originaire d'Asie centrale, il est cultivé depuis plus de 5000 ans et a conquis le bassin méditerranéen grâce aux Égyptiens et aux Romains.",
+  "saison": "Printemps et automne, selon les variétés.",
+  "cuisson": "À feu doux pour éviter l'amertume : 2-3 minutes à la poêle, ou 15-20 minutes au four à 180°C pour un ail confit.",
+  "accords": "Le beurre, le persil, le vin blanc, l'huile d'olive, le parmesan, le pain.",
+  "info": "En France, la fête de l'ail rose de Lautrec, en juillet, célèbre ce trésor violet à la saveur douce."
+}

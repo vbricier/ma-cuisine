@@ -1,0 +1,14 @@
+{
+  "id": "riz",
+  "nom": "Le riz",
+  "emoji": "🍚",
+  "categorie": "vegetal",
+  "mots": [
+    "riz"
+  ],
+  "provenance": "Domestiqué en Asie il y a 10 000 ans, il nourrit aujourd’hui la moitié de la planète.",
+  "saison": "Toute l'année, mais récolté en automne dans les régions tempérées.",
+  "cuisson": "1 volume de riz pour 2 volumes d'eau, à ébullition puis à feu doux 10-15 min (riz blanc).",
+  "accords": "Curry, légumes sautés, soja, noix de coco, œuf, poulet.",
+  "info": "Au Japon, le riz est si sacré qu’on l’appelle 'gohan' (repas) et qu’on le lave rituellement avant cuisson pour respecter son âme."
+}

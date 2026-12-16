@@ -1,0 +1,15 @@
+{
+  "id": "oeufs",
+  "nom": "L'œuf",
+  "emoji": "🥚",
+  "categorie": "oeuf",
+  "mots": [
+    "œuf",
+    "oeuf"
+  ],
+  "provenance": "Domestiqué il y a 8000 ans en Inde et en Chine, l'œuf de poule est devenu un aliment universel, sacré dans de nombreuses cultures.",
+  "saison": "Toute l'année, mais les poules pondent moins en hiver.",
+  "cuisson": "3 minutes pour un œuf mollet, 9 minutes pour un œuf dur, ou 2-3 minutes à la poêle pour un œuf au plat à feu moyen.",
+  "accords": "Le pain, le beurre, le fromage, les asperges, le jambon, la mayonnaise.",
+  "info": "En France, la tradition de l'œuf de Pâques vient du fait que les cloches de l'église, muettes entre le Jeudi Saint et Pâques, étaient dites parties à Rome... et revenaient en apportant des œufs."
+}

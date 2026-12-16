@@ -1,0 +1,14 @@
+{
+  "id": "crevettes",
+  "nom": "La crevette",
+  "emoji": "🦐",
+  "categorie": "poisson",
+  "mots": [
+    "crevette"
+  ],
+  "provenance": "Pêchée des côtes bretonnes aux mangroves tropicales, elle est élevée en Asie depuis les années 1970.",
+  "saison": "Printemps et automne pour les crevettes grises, toute l'année pour les crevettes d'élevage.",
+  "cuisson": "30 secondes à 1 min dans l'eau bouillante salée, ou 2-3 min à la poêle avec de l'ail.",
+  "accords": "Ail, persil, citron, beurre, piment, avocat.",
+  "info": "Les crevettes naissent mâles et deviennent femelles en grandissant : un phénomène appelé 'hermaphrodisme protérogyne' !"
+}

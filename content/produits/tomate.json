@@ -1,0 +1,14 @@
+{
+  "id": "tomate",
+  "nom": "La tomate",
+  "emoji": "🍅",
+  "categorie": "vegetal",
+  "mots": [
+    "tomate"
+  ],
+  "provenance": "Originaire d'Amérique du Sud, elle a conquis l'Europe au XVIe siècle et est devenue un pilier de la cuisine méditerranéenne.",
+  "saison": "De juin à septembre, avec un pic en été.",
+  "cuisson": "À feu doux pour éviter qu'elle ne devienne acide : 5-10 min à 100°C suffisent pour une sauce.",
+  "accords": "Basilic, mozzarella, ail, huile d'olive, oignon, fromage de chèvre.",
+  "info": "Considérée comme toxique en Europe à son arrivée, la tomate était appelée 'pomme d'amour' en France... à cause d'une confusion avec l'aubergine !"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "carotte",
+  "nom": "La carotte",
+  "emoji": "🥕",
+  "categorie": "vegetal",
+  "mots": [
+    "carotte"
+  ],
+  "provenance": "À l'origine violette ou jaune, la carotte orange a été sélectionnée aux Pays-Bas au XVIIe siècle en hommage à la maison d'Orange-Nassau.",
+  "saison": "Printemps et automne, mais disponible toute l'année grâce aux serres et aux conserves.",
+  "cuisson": "10-15 minutes à l'eau bouillante, 20-25 minutes au four à 200°C pour des carottes rôties, ou 5-7 minutes à la poêle.",
+  "accords": "Le cumin, le miel, le beurre, le persil, l'orange, le gingembre.",
+  "info": "Pendant la Seconde Guerre mondiale, les Britanniques ont propagé la rumeur que les carottes amélioraient la vision nocturne pour expliquer les succès de leurs pilotes... et cacher l'usage du radar."
+}

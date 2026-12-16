@@ -1,0 +1,15 @@
+{
+  "id": "creme",
+  "nom": "La crème",
+  "emoji": "🥛",
+  "categorie": "fromage",
+  "mots": [
+    "crème",
+    "creme"
+  ],
+  "provenance": "Inventée en Europe du Nord au Moyen Âge, la crème fraîche est devenue un incontournable de la cuisine française grâce à sa richesse et sa polyvalence.",
+  "saison": "Toute l'année, mais les crèmes les plus onctueuses proviennent des vaches nourries à l'herbe au printemps.",
+  "cuisson": "Ne jamais faire bouillir : incorporer en fin de cuisson à feu très doux (max 70°C) pour éviter qu'elle ne se sépare.",
+  "accords": "Les champignons, le saumon, les pommes de terre, le citron, le sucre, les fruits rouges.",
+  "info": "En Bretagne, la crème fraîche épaisse est si emblématique qu’elle est protégée par une IGP (Indication Géographique Protégée)."
+}

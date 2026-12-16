@@ -1,0 +1,14 @@
+{
+  "id": "lardons",
+  "nom": "Les lardons",
+  "emoji": "🥓",
+  "categorie": "viande",
+  "mots": [
+    "lardon"
+  ],
+  "provenance": "Spécialité française issue du porc, popularisée au Moyen Âge pour conserver la viande.",
+  "saison": "Toute l'année, mais souvent associés aux plats d'hiver.",
+  "cuisson": "Pas besoin de matière grasse : fais-les dorer 3-4 min à feu moyen sans les brûler.",
+  "accords": "Pommes de terre, oignons, crème fraîche, vin blanc, œufs.",
+  "info": "Les vrais lardons sont coupés dans du filet ou de la poitrine de porc, jamais dans du jambon comme certains industriels !"
+}

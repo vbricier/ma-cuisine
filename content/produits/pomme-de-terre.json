@@ -1,0 +1,14 @@
+{
+  "id": "pomme-de-terre",
+  "nom": "La pomme de terre",
+  "emoji": "🥔",
+  "categorie": "vegetal",
+  "mots": [
+    "pomme de terre"
+  ],
+  "provenance": "Originaire des Andes, elle a été rapportée en Europe par les conquistadors espagnols au XVIe siècle. Elle a révolutionné l'agriculture et sauvé des populations de la famine.",
+  "saison": "Toute l'année, mais surtout de septembre à mars pour les variétés de conservation",
+  "cuisson": "À l'eau : 15-20 min dans de l'eau bouillante salée. Au four : 45 min à 200°C pour des pommes de terre croustillantes.",
+  "accords": "Le beurre, la crème fraîche, le fromage, le lard, le romarin, l'ail",
+  "info": "En 1785, Parmentier a popularisé la pomme de terre en France en organisant des repas pour les riches... et en faisant surveiller les champs par des gardes pour susciter la curiosité !"
+}

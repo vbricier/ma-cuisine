@@ -1,0 +1,14 @@
+{
+  "id": "parmesan",
+  "nom": "Le parmesan",
+  "emoji": "🧀",
+  "categorie": "fromage",
+  "mots": [
+    "parmesan"
+  ],
+  "provenance": "Né dans la région de Parme en Italie au XIIe siècle, il est aujourd'hui protégé par une AOP. Seuls les fromages fabriqués selon des méthodes traditionnelles peuvent porter ce nom.",
+  "saison": "Toute l'année, mais affine mieux en hiver",
+  "cuisson": "Râpé sur des pâtes ou des risottos en fin de cuisson, ou fondu à basse température (max 80°C) pour éviter qu'il ne devienne élastique.",
+  "accords": "Les pâtes, le jambon de Parme, les noix, le miel, les figues, le vin rouge corsé",
+  "info": "Un seul meule de parmesan pèse environ 40 kg et demande 550 litres de lait ! Il est affiné minimum 12 mois, parfois jusqu'à 36 mois."
+}
