@@ -34,11 +34,29 @@ const EMOJIS = {
   "fish-chips-maison": "🍟", "chouquette-creme-patisserie": "🍩"
 };
 
+// Listes intégrées : plus besoin de l'API GitHub (fiable même hors ligne du CDN d'API)
+const RECETTES_IDS = ["blanquette-veau","bo-bun-boeuf","boeuf-bourguignon","boeuf-gingembre","brioche-maison","burger-vegetarien","cacio-e-pepe","carbonara","cassoulet","cheeseburger-bistro","chili-vegetarien","chouquette-creme-patisserie","choux-creme","clafoutis-cerises","creme-brulee","croque-monsieur-bistro","curry-coco-poulet","curry-lentilles-corail","falafels-maison","far-breton","financiers-amande","fish-chips-maison","fondant-chocolat","galette-complete","gigot-agneau-romarin","gnocchi-sauce-tomate","gratin-dauphinois","gyoza-poulet","hachis-parmentier","houmous-maison","lasagnes-bolognaise","lasagnes-legumes","makis-saumon","moules-marinières","mousse-chocolat","nouilles-sautees-vegetables","oeufs-brouilles-cremeux","oeufs-mimosa","osso-buco-milanais","pad-thai","pain-campagne","panzanella","pates-pesto","pates-ricotta-courgette","pizza-margherita","poke-bowl-saumon","pot-au-feu","poulet-basquaise","poulet-karaage","quiche-lorraine","raclette-four","ratatouille","riz-cantonais","salade-chevre-chaud","salade-nicoise","saumon-unilaterale","souffle-fromage","soupe-a-loignon","steak-poivre","tarte-citron-meringuee","tarte-fine-tomate-chevre","tarte-pommes","tarte-salee-tomate-moutarde","tarte-tatin","tartiflette","tempura-legumes","tiramisu","veloute-potimarron","vitello-tonnato"];
+const COURS_IDS = ["cours-couteaux","cours-cuissons","cours-fromages","cours-oeufs","cours-riz-pates","cours-sucre","cours-vinaigrettes"];
+const PRODUITS_IDS = ["basilic","betterave","cabillaud","camembert","cantal","ciboulette","echalote","filet-mignon","gigot-agneau","laurier","menthe","poireau","romarin","sardine"];
+
+const RAW = "https://raw.githubusercontent.com/vbricier/ma-cuisine/main/content/";
+
+function avecDelai(promesse, ms) {
+  return Promise.race([
+    promesse,
+    new Promise((_, rejette) => setTimeout(() => rejette(new Error("delai depasse")), ms)),
+  ]);
+}
+
+function chargerFichier(dossier, id) {
+  return avecDelai(fetch(RAW + dossier + "/" + id + ".json").then(r => r.json()), 8000).catch(() => null);
+}
+
 async function chargerRecettes() {
-  const liste = await fetch("https://api.github.com/repos/vbricier/ma-cuisine/contents/content/recipes").then(r => r.json());
-  const fichiers = liste.filter(f => f.name.endsWith(".json") && !f.name.startsWith("_"));
-  const recettes = await Promise.all(fichiers.map(f => fetch(f.download_url).then(r => r.json())));
-  return recettes.map(r => ({
+  const recettes = await Promise.all(RECETTES_IDS.map(id => chargerFichier("recipes", id)));
+  const ok = recettes.filter(Boolean);
+  if (!ok.length) throw new Error("aucune recette chargee");
+  return ok.map(r => ({
     ...r,
     image: EMOJIS[r.id] || "🍽️",
     ingredients: (r.ingredients || []).map(i => (typeof i === "string" ? i : i.quantite + " de " + i.nom)),
@@ -46,18 +64,14 @@ async function chargerRecettes() {
 }
 
 async function chargerCours() {
-  const liste = await fetch("https://api.github.com/repos/vbricier/ma-cuisine/contents/content/lessons").then(r => r.json());
-  const fichiers = liste.filter(f => f.name.endsWith(".json") && !f.name.startsWith("_"));
-  const cours = await Promise.all(fichiers.map(f => fetch(f.download_url).then(r => r.json())));
-  return cours.map(c => ({ ...c, image: c.emoji || "📘" }));
+  const cours = await Promise.all(COURS_IDS.map(id => chargerFichier("lessons", id)));
+  return cours.filter(Boolean).map(c => ({ ...c, image: c.emoji || "📘" }));
 }
 
 async function chargerProduits() {
-  const liste = await fetch("https://api.github.com/repos/vbricier/ma-cuisine/contents/content/produits").then(r => r.json());
-  const fichiers = liste.filter(f => f.name.endsWith(".json") && !f.name.startsWith("_"));
-  const produits = await Promise.all(fichiers.map(f => fetch(f.download_url).then(r => r.json())));
+  const produits = await Promise.all(PRODUITS_IDS.map(id => chargerFichier("produits", id)));
   const parCat = { vegetal: [], fromage: [], viande: [], poisson: [], herbe: [] };
-  produits.forEach(p => { if (parCat[p.categorie]) parCat[p.categorie].push(p); });
+  produits.filter(Boolean).forEach(p => { if (parCat[p.categorie]) parCat[p.categorie].push(p); });
   return parCat;
 }
 
@@ -920,16 +934,16 @@ function App() {
       setNotes(loadNotes());
       setFrigo(loadFrigo());
       try {
-        RECETTES = await chargerRecettes();
+        RECETTES = await avecDelai(chargerRecettes(), 12000);
       } catch (e) {
         RECETTES = RECETTES_SECOURS;
       }
       try {
-        const coursCharges = await chargerCours();
+        const coursCharges = await avecDelai(chargerCours(), 12000);
         if (coursCharges.length) COURS = coursCharges;
       } catch (e) { /* cours par défaut conservés */ }
       try {
-        const prods = await chargerProduits();
+        const prods = await avecDelai(chargerProduits(), 12000);
         if (Object.values(prods).some(a => a.length)) PRODUITS = prods;
       } catch (e) { /* produits par défaut conservés */ }
       setCharge(true);
