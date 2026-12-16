@@ -1,0 +1,55 @@
+{
+  "id": "panzanella",
+  "titre": "Panzanella aux tomates",
+  "categorie": "Cuisine italienne",
+  "themes": [
+    "italienne",
+    "vegetarien"
+  ],
+  "saisons": [
+    "ete"
+  ],
+  "difficulte": 1,
+  "cout": 1,
+  "temps": "20 min",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "pain rassis",
+      "quantite": "300 g"
+    },
+    {
+      "nom": "tomates mûres",
+      "quantite": "6"
+    },
+    {
+      "nom": "concombre",
+      "quantite": "1/2"
+    },
+    {
+      "nom": "oignon rouge",
+      "quantite": "1"
+    },
+    {
+      "nom": "basilic",
+      "quantite": "1 bouquet"
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "5 c. à s."
+    },
+    {
+      "nom": "vinaigre de vin",
+      "quantite": "2 c. à s."
+    }
+  ],
+  "etapes": [
+    "Couper le pain en morceaux, l'arroser d'eau et de vinaigre, laisser ramollir 10 min.",
+    "Couper tomates et concombre en morceaux, émincer l'oignon.",
+    "Presser le pain pour l'essorer, mélanger avec les légumes, basilic ciselé.",
+    "Vinaigrette huile + vinaigre + sel, arroser, laisser reposer 15 min avant de servir."
+  ],
+  "conseil": "Le pain rassis est LA condition : du pain frais donnerait une panzanella pâteuse. C'est le plat anti-gaspillage de la Toscane, né du besoin de ne rien jeter.",
+  "anecdote": "La panzanella est citée par le peintre Agnolo Bronzino au XVIe siècle : « qui veut goûter la panzanella descend du ciel ». Elle a fait la joie des moissons italiennes pendant des siècles.",
+  "equilibre": "Féculents + légumes crus + huile d'olive : entrée-repas légère, parfaite en été."
+}

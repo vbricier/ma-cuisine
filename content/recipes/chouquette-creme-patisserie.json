@@ -1,0 +1,54 @@
+{
+  "id": "chouquette-creme-patisserie",
+  "titre": "Choux à la crème (chouquettes et choux crème)",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "patisserie",
+    "vegetarien"
+  ],
+  "saisons": "toutes",
+  "difficulte": 3,
+  "cout": 1,
+  "temps": "1 h 20",
+  "portions": 15,
+  "ingredients": [
+    {
+      "nom": "pâte à choux (eau, beurre, farine, œufs)",
+      "quantite": "voir recette choux-creme"
+    },
+    {
+      "nom": "sucre perlé",
+      "quantite": "30 g"
+    },
+    {
+      "nom": "lait",
+      "quantite": "50 cl"
+    },
+    {
+      "nom": "jaunes d'œufs",
+      "quantite": "4"
+    },
+    {
+      "nom": "sucre",
+      "quantite": "100 g"
+    },
+    {
+      "nom": "maïzena",
+      "quantite": "50 g"
+    },
+    {
+      "nom": "vanille",
+      "quantite": "1 gousse"
+    }
+  ],
+  "etapes": [
+    "Préparer la pâte à choux (voir la recette des choux à la crème), pocher des petits choux de 3 cm.",
+    "Saupoudrer la moitié de sucre perlé : ce seront les chouquettes.",
+    "Cuire 25 min à 190 °C.",
+    "Crème pâtissière : lait vanillé, jaunes + sucre + maïzena, cuire en crème épaisse, filmer au contact, refroidir.",
+    "Garnir les autres choux de crème pâtissière à la douille cannelée."
+  ],
+  "conseil": "Le sucre perlé sur les chouquettes fond partiellement et crée le petit caramel croustillant en surface. Le sucre normal brûle et devient amer.",
+  "anecdote": "Les chouquettes sont le « goûter rituel » des écoles françaises : vendues au poids dans les boulangeries, elles ont la texture parfaite croustillante-moelleuse qui a fait la réputation de la pâtisserie française.",
+  "equilibre": "Pâtisserie au lait et œufs : goûter équilibré avec un fruit à côté."
+}

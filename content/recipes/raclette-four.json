@@ -1,0 +1,47 @@
+{
+  "id": "raclette-four",
+  "titre": "Raclette au four maison",
+  "categorie": "Cuisine française",
+  "themes": [
+    "francaise",
+    "bistronomie"
+  ],
+  "saisons": [
+    "hiver"
+  ],
+  "difficulte": 1,
+  "cout": 2,
+  "temps": "40 min",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "fromage à raclette",
+      "quantite": "800 g"
+    },
+    {
+      "nom": "pommes de terre à chair ferme",
+      "quantite": "1 kg"
+    },
+    {
+      "nom": "charcuteries (jambon de pays, viande séchée)",
+      "quantite": "300 g"
+    },
+    {
+      "nom": "cornichons",
+      "quantite": "8"
+    },
+    {
+      "nom": "oignon rouge",
+      "quantite": "1"
+    }
+  ],
+  "etapes": [
+    "Cuire les pommes de terre 25 min à l'eau salée.",
+    "Trancher le fromage en lamelles de 5 mm.",
+    "Dresser les assiettes : pommes de terre ouvertes, charcuteries, cornichons, oignon.",
+    "Faire fondre le fromage 3 min sous le gril du four ou au four à 220 °C, verser sur les pommes de terre à table."
+  ],
+  "conseil": "Pas besoin de machine à raclette : le gril du four et des petits ramequins font parfaitement l'affaire. Sortez le fromage 30 min avant pour qu'il fonde uniformément.",
+  "anecdote": "La raclette vient des cantons suisses : les bergers faisaient fondre un demi-fromage près du feu et raclaient la partie fondue sur leur pain. C'est le plat convivial par excellence.",
+  "equilibre": "Plat riche en fromage et charcuterie : accompagnez d'une salade verte bien vinaigrée pour la fraîcheur, et limitez la charcuterie."
+}

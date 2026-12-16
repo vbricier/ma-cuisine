@@ -1,0 +1,42 @@
+{
+  "id": "pain-campagne",
+  "titre": "Pain de campagne maison",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "patisserie",
+    "vegetarien"
+  ],
+  "saisons": "toutes",
+  "difficulte": 3,
+  "cout": 1,
+  "temps": "4 h (dont pousse)",
+  "portions": 8,
+  "ingredients": [
+    {
+      "nom": "farine T80 ou T110",
+      "quantite": "500 g"
+    },
+    {
+      "nom": "eau tiède",
+      "quantite": "350 g"
+    },
+    {
+      "nom": "levure fraîche",
+      "quantite": "10 g"
+    },
+    {
+      "nom": "sel",
+      "quantite": "10 g"
+    }
+  ],
+  "etapes": [
+    "Mélanger farine et eau, laisser 30 min (autolyse) : le gluten se forme tout seul.",
+    "Ajouter levure puis sel, pétrir 10 min : la pâte devient lisse et élastique.",
+    "Première pousse 1 h 30, replier la pâte sur elle-même 2 fois pendant la pousse.",
+    "Façonner une boule serrée, pousse 45 min, four 240 °C avec un coup de buée (l'eau vaporisée au fond du four).",
+    "Cuire 35 min jusqu'à croûte foncée, laisser refroidir sur grille."
+  ],
+  "conseil": "La buée en début de cuisson est la clé de la croûte : sans vapeur, la croûte se forme trop vite et le pain n'explose pas. Un lourd geste du boulanger, facile à la maison.",
+  "anecdote": "Le pain de campagne au levain, c'est le pain français d'avant la levure de bière : chaque famille pétrissait avec son levain « maison », transmis comme un héritage.",
+  "equilibre": "Féculent de base : à savourer avec du beurre ou des fromages, en respectant la portion."
+}

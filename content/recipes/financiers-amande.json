@@ -1,0 +1,49 @@
+{
+  "id": "financiers-amande",
+  "titre": "Financiers aux amandes",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "patisserie",
+    "vegetarien"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "40 min",
+  "portions": 12,
+  "ingredients": [
+    {
+      "nom": "poudre d'amandes",
+      "quantite": "150 g"
+    },
+    {
+      "nom": "sucre glace",
+      "quantite": "150 g"
+    },
+    {
+      "nom": "farine",
+      "quantite": "70 g"
+    },
+    {
+      "nom": "blancs d'œufs",
+      "quantite": "5"
+    },
+    {
+      "nom": "beurre noisette",
+      "quantite": "120 g"
+    },
+    {
+      "nom": "amandes entières",
+      "quantite": "12"
+    }
+  ],
+  "etapes": [
+    "Faire un beurre noisette : cuire le beurre jusqu'à odeur de noisette et couleur ambre, filtrer.",
+    "Mélanger poudre d'amandes, sucre glace, farine.",
+    "Incorporer les blancs NON montés (juste fouettés à la fourchette), puis le beurre noisette tiède.",
+    "Garnir des moules à 3/4, poser une amande, four 200 °C, 12 min."
+  ],
+  "conseil": "Deux secrets : le beurre noisette (il donne le parfum signature) et les blancs non montés (la texture dense-humide typique). Ces détails font la différence entre un financier et un muffin.",
+  "anecdote": "Les financiers ont été créés près de la Bourse de Paris au XIXe siècle : rectangulaires comme des lingots d'or, propres à manger sans couverts, parfaits pour les courtiers pressés. Le nom est resté.",
+  "equilibre": "Petits fours aux amandes : portion plaisir parfaite avec un thé, moins sucré qu'un cookie industriel."
+}

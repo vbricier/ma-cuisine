@@ -1,0 +1,57 @@
+{
+  "id": "bo-bun-boeuf",
+  "titre": "Bo bœuf aux herbes",
+  "categorie": "Cuisine asiatique",
+  "themes": [
+    "asiatique"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "40 min",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "bœuf émincé",
+      "quantite": "500 g"
+    },
+    {
+      "nom": "vermicelles de riz",
+      "quantite": "250 g"
+    },
+    {
+      "nom": "concombre",
+      "quantite": "1"
+    },
+    {
+      "nom": "carotte",
+      "quantite": "2"
+    },
+    {
+      "nom": "menthe + coriandre",
+      "quantite": "2 bouquets"
+    },
+    {
+      "nom": "cacahuètes grillées",
+      "quantite": "60 g"
+    },
+    {
+      "nom": "nuoc-mâm + citron + sucre",
+      "quantite": "4 c. à s. + 2 + 1 c. à s."
+    },
+    {
+      "nom": "oignon frit (optionnel)",
+      "quantite": "40 g"
+    }
+  ],
+  "etapes": [
+    "Mariner le bœuf 15 min dans nuoc-mâm, ail, sucre. Saisir 3 min à feu très vif, réserver.",
+    "Réhydrater les vermicelles 10 min à l'eau chaude, rincer à l'eau froide.",
+    "Couper concombre et carotte en julienne, ciseler les herbes.",
+    "Sauce : nuoc-mâm, citron, sucre, ail, eau (nuoc-mâm cham).",
+    "Dresser en bols : vermicelles, légumes, bœuf, herbes, cacahuètes, sauce à volonté."
+  ],
+  "conseil": "Le bo bun est un plat CRU/tiède : le bœuf doit refroidir un peu avant le dressage, sinon les vermicelles collent et les herbes se flétrissent. Chaque élément garde sa température.",
+  "anecdote": "Le bo bun vient du Vietnam central : c'est le plat complet en un bol, équilibré selon la philosophie vietnamienne du yin et du yang : tiède/froid, cuit/cru, doux/acide.",
+  "equilibre": "Protéines + crudités + féculents légers + herbes : un des repas les plus équilibrés de la cuisine de rue asiatique."
+}

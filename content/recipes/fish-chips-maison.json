@@ -1,0 +1,53 @@
+{
+  "id": "fish-chips-maison",
+  "titre": "Fish and chips maison",
+  "categorie": "Street food",
+  "themes": [
+    "streetfood"
+  ],
+  "saisons": "toutes",
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "50 min",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "filets de cabillaud (ou colin)",
+      "quantite": "600 g"
+    },
+    {
+      "nom": "farine",
+      "quantite": "150 g"
+    },
+    {
+      "nom": "bière blonde",
+      "quantite": "20 cl"
+    },
+    {
+      "nom": "levure chimique",
+      "quantite": "1 c. à c."
+    },
+    {
+      "nom": "pommes de terre",
+      "quantite": "1 kg"
+    },
+    {
+      "nom": "huile de friture",
+      "quantite": "1,5 l"
+    },
+    {
+      "nom": "malt vinegar ou vinaigre",
+      "quantite": "à volonté"
+    }
+  ],
+  "etapes": [
+    "Couper les pommes de terre en bâtonnets, les rincer, les sécher TRÈS soigneusement.",
+    "Double friture des frites : 6 min à 150 °C, refroidir, puis 3 min à 190 °C.",
+    "Pâte à bière : farine, bière très froide, levure, sel : épaisse mais coulante.",
+    "Tremper les filets, frire 5 min à 180 °C jusqu'à couleur dorée profonde.",
+    "Égoutter, sel, vinaigre de malt, sauce tartare à part."
+  ],
+  "conseil": "Le séchage des frites est l'étape que tout le monde bâcle : de l'eau = de la vapeur = des frites molles. Une heure sur un torchon change absolument tout.",
+  "anecdote": "Le fish and chips est né dans les rues de Londres au XIXe siècle : les frites par les Juifs d'Europe de l'Est, le poisson frit par les Juifs portugais. Le plat national anglais est un plat d'immigrés.",
+  "equilibre": "Friture festive : servez avec des petits pois (tradition anglaise) et limitez la portion de frites."
+}

@@ -1,0 +1,45 @@
+{
+  "id": "oeufs-brouilles-cremeux",
+  "titre": "Œufs brouillés ultra-crèmeux",
+  "categorie": "Bistronomie",
+  "themes": [
+    "bistronomie",
+    "vegetarien"
+  ],
+  "saisons": "toutes",
+  "difficulte": 1,
+  "cout": 1,
+  "temps": "10 min",
+  "portions": 2,
+  "ingredients": [
+    {
+      "nom": "œufs",
+      "quantite": "6"
+    },
+    {
+      "nom": "beurre",
+      "quantite": "30 g"
+    },
+    {
+      "nom": "crème fraîche",
+      "quantite": "1 c. à s."
+    },
+    {
+      "nom": "sel fin",
+      "quantite": "1 pincée"
+    },
+    {
+      "nom": "toast de pain de campagne",
+      "quantite": "2"
+    }
+  ],
+  "etapes": [
+    "Fouetter les œufs à la fourchette, sans ajouter de sel.",
+    "Cuire à feu TRÈS doux dans le beurre mousseux, en remuant sans arrêt à la spatule.",
+    "Quand les œufs commencent à prendre, retirer du feu 30 secondes, remettre, deux fois : c'est le secret de la cuisson lente.",
+    "Hors du feu, ajouter la crème pour stopper la cuisson, saler enfin, servir sur toast."
+  ],
+  "conseil": "La règle d'or : feu doux et patience. Les œufs brouillés prennent 6 à 8 minutes à feu très doux, 2 minutes à feu fort. La version douce donne une texture de soie, la version rapide du caoutchouc.",
+  "anecdote": "Les grands chefs appellent ça « des œufs brouillés à la française » : la cuisson douce répétée à sec donne des œufs que les restaurateurs servent en verrine. C'est le plat qui révèle un vrai cuisinier.",
+  "equilibre": "Protéines parfaites + bonnes graisses : petit-déjeuner équilibré avec une salade de fruits frais."
+}

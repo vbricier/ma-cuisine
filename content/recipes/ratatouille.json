@@ -1,0 +1,59 @@
+{
+  "id": "ratatouille",
+  "titre": "Ratatouille confite",
+  "categorie": "Cuisine française",
+  "themes": [
+    "francaise",
+    "vegetarien"
+  ],
+  "saisons": [
+    "ete"
+  ],
+  "difficulte": 2,
+  "cout": 1,
+  "temps": "1 h",
+  "portions": 6,
+  "ingredients": [
+    {
+      "nom": "aubergines",
+      "quantite": "2"
+    },
+    {
+      "nom": "courgettes",
+      "quantite": "4"
+    },
+    {
+      "nom": "poivrons",
+      "quantite": "2"
+    },
+    {
+      "nom": "tomates",
+      "quantite": "8"
+    },
+    {
+      "nom": "oignon",
+      "quantite": "2"
+    },
+    {
+      "nom": "ail",
+      "quantite": "4 gousses"
+    },
+    {
+      "nom": "thym + laurier",
+      "quantite": "2 + 1"
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "6 c. à s."
+    }
+  ],
+  "etapes": [
+    "Cuire chaque légume séparément dans l'huile d'olive : aubergines d'abord, courgettes, poivrons, chacun doit dorer.",
+    "Suer oignon et ail, ajouter les tomates concassées, laisser réduire 15 min.",
+    "Réunir tous les légumes avec le thym, cuire 20 min à feu doux : les saveurs se marient sans que les légumes se délitent.",
+    "Servir tiède, arrosé d'huile d'olive crue."
+  ],
+  "conseil": "La cuisson séparée est le secret de la ratatouille de cuisine : chaque légume garde sa personnalité. Tout ensemble d'un coup, et vous obtenez une moussaka sans la bele : une compote triste.",
+  "anecdote": "La ratatouille niçoise a inspiré son nom au film d'animation : « ratatouille » vient de « touiller », remuer. La version du film (tian en fines lamelles) est une présentation moderne venue des chefs.",
+  "equilibre": "Légumes d'été seulement : c'est une bombe de vitamines. Complétez avec du pain, du riz ou des œufs pour un repas."
+}

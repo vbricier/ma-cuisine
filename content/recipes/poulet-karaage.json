@@ -1,0 +1,57 @@
+{
+  "id": "poulet-karaage",
+  "titre": "Poulet frit karaage japonais",
+  "categorie": "Cuisine asiatique",
+  "themes": [
+    "japonaise",
+    "streetfood"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 1,
+  "temps": "40 min",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "cuisses de poulet désossées",
+      "quantite": "700 g"
+    },
+    {
+      "nom": "sauce soja",
+      "quantite": "4 c. à s."
+    },
+    {
+      "nom": "saké (ou bouillon)",
+      "quantite": "2 c. à s."
+    },
+    {
+      "nom": "gingembre râpé",
+      "quantite": "1 c. à s."
+    },
+    {
+      "nom": "ail",
+      "quantite": "1 gousse"
+    },
+    {
+      "nom": "farine + fécule de maïs",
+      "quantite": "60 g + 60 g"
+    },
+    {
+      "nom": "huile de friture",
+      "quantite": "1 l"
+    },
+    {
+      "nom": "citron + mayonnaise japonaise",
+      "quantite": "1 + à volonté"
+    }
+  ],
+  "etapes": [
+    "Couper le poulet en morceaux de 3 cm, mariner 20 min dans soja, saké, gingembre, ail.",
+    "Égoutter, enrober du mélange farine-fécule.",
+    "Frire 4 min à 160 °C, sortir, reposer 2 min, puis REfrire 1 min à 190 °C : c'est la double friture qui donne le croustillant.",
+    "Sel, citron, mayonnaise japonaise pour tremper."
+  ],
+  "conseil": "La double friture (160 °C puis 190 °C) est la technique japonaise du karaage : la première cuit, la seconde déshydrate la croûte. C'est ce qui rend ce poulet extraordinairement croustillant sans être gras.",
+  "anecdote": "Le karaage (« frit à sec ») est le plat des izakayas et des bento japonais : chaque famille a sa marinade secrète. Le poulet frit japonais est mondialement reconnu comme le meilleur poulet frit.",
+  "equilibre": "Protéines + friture : servez avec du riz blanc et une salade de chou émincé, l'accompagnement japonais classique qui allège."
+}

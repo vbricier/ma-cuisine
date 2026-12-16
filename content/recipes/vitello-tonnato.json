@@ -1,0 +1,54 @@
+{
+  "id": "vitello-tonnato",
+  "titre": "Vitello tonnato",
+  "categorie": "Cuisine italienne",
+  "themes": [
+    "italienne"
+  ],
+  "saisons": [
+    "ete"
+  ],
+  "difficulte": 3,
+  "cout": 3,
+  "temps": "1 h 30 + refroidissement",
+  "portions": 6,
+  "ingredients": [
+    {
+      "nom": "rouelle de veau",
+      "quantite": "800 g"
+    },
+    {
+      "nom": "thon au naturel",
+      "quantite": "200 g"
+    },
+    {
+      "nom": "anchois",
+      "quantite": "4 filets"
+    },
+    {
+      "nom": "câpres",
+      "quantite": "2 c. à s."
+    },
+    {
+      "nom": "mayonnaise",
+      "quantite": "4 c. à s."
+    },
+    {
+      "nom": "citron",
+      "quantite": "1/2"
+    },
+    {
+      "nom": "bouillon",
+      "quantite": "1 l"
+    }
+  ],
+  "etapes": [
+    "Pocher le veau 1 h dans le bouillon frémissant avec carotte et oignon, refroidir dans le bouillon.",
+    "Mixer thon, anchois, câpres, mayonnaise et jus de citron en une sauce lisse.",
+    "Trancher le veau froid très finement.",
+    "Napper les tranches de sauce, câpres en décoration, frais au réfrigérateur 1 h."
+  ],
+  "conseil": "Le veau doit refroidir DANS son bouillon : c'est ce qui le garde rosé et moelleux. Tranché trop tôt, il s'assèche à la coupe.",
+  "anecdote": "Le vitello tonnato est le plat du Piémont : la sauce au thon sur la viande blanche a surpris les puristes, mais c'est devenu LE plat de l'été italien, servi dans toutes les trattorias du Nord.",
+  "equilibre": "Protéines maigres + sauce : entrée estivale très élégante. Le thon remplace une sauce lourde."
+}

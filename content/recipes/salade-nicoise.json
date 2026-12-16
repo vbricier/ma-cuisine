@@ -1,0 +1,59 @@
+{
+  "id": "salade-nicoise",
+  "titre": "Salade niçoise",
+  "categorie": "Cuisine française",
+  "themes": [
+    "francaise",
+    "vegetarien"
+  ],
+  "saisons": [
+    "ete"
+  ],
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "30 min",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "tomates mûres",
+      "quantite": "6"
+    },
+    {
+      "nom": "œufs",
+      "quantite": "4"
+    },
+    {
+      "nom": "thon au naturel",
+      "quantite": "200 g"
+    },
+    {
+      "nom": "haricots verts",
+      "quantite": "200 g"
+    },
+    {
+      "nom": "pommes de terre",
+      "quantite": "4"
+    },
+    {
+      "nom": "olives noires de Nice",
+      "quantite": "100 g"
+    },
+    {
+      "nom": "anchois",
+      "quantite": "6 filets"
+    },
+    {
+      "nom": "huile d'olive + vinaigre",
+      "quantite": "4 c. à s. + 1 c. à s."
+    }
+  ],
+  "etapes": [
+    "Cuire les œufs 9 min, les pommes de terre 20 min, les haricots verts 6 min, refroidir.",
+    "Couper les tomates en quartiers, les pommes de terre en rondelles, écaler les œufs.",
+    "Vinaigrette à l'huile d'olive, sel, poivre, une pointe de vinaigre.",
+    "Dresser tous les ingrédients harmonieusement sans les mélanger, arroser, servir tiède ou frais."
+  ],
+  "conseil": "La vraie niçoise est rude sur les principes : jamais de riz, jamais de cuit où du cru mélangé sans soin. Chaque ingrédient garde sa place, la salade se compose, elle ne se mélange pas.",
+  "anecdote": "La salade niçoise a été codifiée par les cuisinières de Nice avec les produits du marché local : elle a longtemps été un plat pauvre, sans thon, simplement tomates, anchois, huile d'olive et œufs.",
+  "equilibre": "Légumes + protéines (œufs, thon) + féculents : repas complet léger et parfait pour l'été."
+}

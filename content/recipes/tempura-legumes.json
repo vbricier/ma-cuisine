@@ -1,0 +1,58 @@
+{
+  "id": "tempura-legumes",
+  "titre": "Tempura de légumes croustillants",
+  "categorie": "Cuisine asiatique",
+  "themes": [
+    "japonaise",
+    "asiatique",
+    "vegetarien"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 1,
+  "temps": "30 min",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "courgette",
+      "quantite": "1"
+    },
+    {
+      "nom": "patate douce",
+      "quantite": "1"
+    },
+    {
+      "nom": "poivron",
+      "quantite": "1"
+    },
+    {
+      "nom": "champignons shiitaké",
+      "quantite": "8"
+    },
+    {
+      "nom": "farine",
+      "quantite": "120 g"
+    },
+    {
+      "nom": "eau très froide (avec glaçons)",
+      "quantite": "15 cl"
+    },
+    {
+      "nom": "jaune d'œuf",
+      "quantite": "1"
+    },
+    {
+      "nom": "huile de friture",
+      "quantite": "1 l"
+    }
+  ],
+  "etapes": [
+    "Couper les légumes en fines tranches régulières.",
+    "Mélanger farine, jaune et eau GLACÉE à la baguette, quelques secondes : la pâte doit rester grumeleuse, jamais lisse.",
+    "Tremper les légumes un par un, frire par petites fournées 2 min à 170 °C : la pâte doit rester pâle et croustillante.",
+    "Égoutter sur du papier, sel fin, servir aussitôt avec une sauce soja-vinaigre de riz."
+  ],
+  "conseil": "L'eau glacée est le secret n°1 de la tempura : le choc thermique crée des bulles dans la pâte. Pâte lisse = pâte absorbe la graisse. La pâte doit être grumeleuse et épaisse irrégulière.",
+  "anecdote": "La tempura est arrivée au Japon avec les Portugais au XVIe siècle (« tempero », saisonner). Les Japonais l'ont perfectionnée en un art du croustillant léger, le contraire des fritures lourdes occidentales.",
+  "equilibre": "Friture légère de légumes : à déguster en entrée ou avec du riz. Huile bien chaude = moins d'absorption de graisse."
+}

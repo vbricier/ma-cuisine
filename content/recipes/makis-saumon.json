@@ -1,0 +1,50 @@
+{
+  "id": "makis-saumon",
+  "titre": "Makis de saumon maison",
+  "categorie": "Cuisine asiatique",
+  "themes": [
+    "japonaise",
+    "asiatique"
+  ],
+  "saisons": "toutes",
+  "difficulte": 3,
+  "cout": 3,
+  "temps": "1 h 15",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "riz à sushi",
+      "quantite": "300 g"
+    },
+    {
+      "nom": "vinaigre de riz",
+      "quantite": "4 c. à s."
+    },
+    {
+      "nom": "saumon très frais (qualité sashimi)",
+      "quantite": "300 g"
+    },
+    {
+      "nom": "feuilles de nori",
+      "quantite": "8"
+    },
+    {
+      "nom": "wasabi",
+      "quantite": "au choix"
+    },
+    {
+      "nom": "sauce soja",
+      "quantite": "pour tremper"
+    }
+  ],
+  "etapes": [
+    "Cuire le riz, l'assaisonner tiède du vinaigre de riz dilué avec sucre et sel, refroidir à température ambiante.",
+    "Couper le saumon en bâtonnets de 1 cm.",
+    "Poser une feuille de nori sur la natte, étaler le riz sur 2/3 en laissant une bande libre, wasabi léger, saumon au centre.",
+    "Rouler serré avec la natte, humecter la bande libre pour coller.",
+    "Couper en 6 avec un couteau mouillé et très affûté."
+  ],
+  "conseil": "Le couteau mouillé à chaque coupe est LE geste qui change tout : un couteau sec écrase le rouleau. Et n'étalez pas le riz trop épais : le makis doit laisser deviner le poisson.",
+  "anecdote": "Les makis sont nés de la nécessité de conserver le poisson : le vinaigre du riz et la nori étaient des conservateurs naturels. Le sushi « moderne » est né à Edo (Tokyo) au XIXe siècle comme fast-food de rue.",
+  "equilibre": "Poisson + riz + algues : équilibre presque parfait. Le wasabi et le gingembre aident la digestion."
+}

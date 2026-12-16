@@ -1,0 +1,50 @@
+{
+  "id": "brioche-maison",
+  "titre": "Brioche moelleuse",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "patisserie",
+    "vegetarien"
+  ],
+  "saisons": "toutes",
+  "difficulte": 3,
+  "cout": 1,
+  "temps": "3 h + nuit de froid",
+  "portions": 8,
+  "ingredients": [
+    {
+      "nom": "farine T45",
+      "quantite": "500 g"
+    },
+    {
+      "nom": "œufs",
+      "quantite": "4"
+    },
+    {
+      "nom": "beurre",
+      "quantite": "200 g"
+    },
+    {
+      "nom": "sucre",
+      "quantite": "80 g"
+    },
+    {
+      "nom": "levure fraîche",
+      "quantite": "15 g"
+    },
+    {
+      "nom": "sel",
+      "quantite": "8 g"
+    }
+  ],
+  "etapes": [
+    "Pétrir farine, œufs, sucre, levure 10 min : la pâte est très collante, c'est normal.",
+    "Ajouter le beurre froid en morceaux petit à petit : pétrir jusqu'à ce que la pâte se décolle des parois (15 min).",
+    "Pousse 1 h 30, puis nuit au réfrigérateur : le froid facilite le façonnage.",
+    "Façonner, seconde pousse 2 h, dorer à l'œuf.",
+    "Four 170 °C, 25 min jusqu'à couleur dorée profonde."
+  ],
+  "conseil": "La brioche est un test de pétrissage : le beurre doit s'incorporer À LA FIN sur une pâte déjà forte, sinon elle se déchire. La nuit au froid est le secret des brioches bien développées.",
+  "anecdote": "La brioche de Nanterre, la brioche parisienne, la coulibiac : chaque région a sa version. Marie-Antoinette n'a jamais dit « qu'ils mangent de la brioche » — la phrase exacte était dans un livre de Rousseau, avant la révolution, mais la légende a traversé.",
+  "equilibre": "Viennoiserie riche : plaisir du petit-déjeuner, à savourer avec de la confiture, en portion modérée."
+}

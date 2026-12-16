@@ -1,0 +1,62 @@
+{
+  "id": "osso-buco-milanais",
+  "titre": "Osso buco à la milanaise",
+  "categorie": "Cuisine italienne",
+  "themes": [
+    "italienne"
+  ],
+  "saisons": [
+    "hiver"
+  ],
+  "difficulte": 3,
+  "cout": 3,
+  "temps": "2 h 30",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "tranches de jarret de veau",
+      "quantite": "4"
+    },
+    {
+      "nom": "farine",
+      "quantite": "50 g"
+    },
+    {
+      "nom": "carotte",
+      "quantite": "1"
+    },
+    {
+      "nom": "oignon",
+      "quantite": "1"
+    },
+    {
+      "nom": "céleri branche",
+      "quantite": "1"
+    },
+    {
+      "nom": "vin blanc sec",
+      "quantite": "20 cl"
+    },
+    {
+      "nom": "bouillon de volaille",
+      "quantite": "30 cl"
+    },
+    {
+      "nom": "tomates concassées",
+      "quantite": "200 g"
+    },
+    {
+      "nom": "gremolata (persil + ail + zeste de citron)",
+      "quantite": "1 bouquet + 1 + 1"
+    }
+  ],
+  "etapes": [
+    "Fariner les tranches, saisir 3 min par face à l'huile d'olive, réserver.",
+    "Suer carotte, oignon, céleri hachés 8 min, déglacer au vin blanc.",
+    "Rendre la viande, ajouter bouillon et tomates, couvrir, four 150 °C pendant 2 h : la chair doit se détacher à la cuillère.",
+    "Préparer la gremolata : persil, ail, zeste de citron hachés ensemble, parsemer à la fin, jamais cuite."
+  ],
+  "conseil": "L'osso buco se reconnaît à sa gremolata crue ajoutée à la fin : elle apporte la fraîcheur qui équilibre la braisade. La cuire la détruirait.",
+  "anecdote": "L'osso buco (« os troué ») se mange avec la petite cuillère : la moelle de l'os est le trésor du plat. À Milan, il se sert avec le risotto au safran — les deux grands classiques ensemble.",
+  "equilibre": "Viande + légumes + tomates : servez avec un risotto plutôt que des pâtes pour un repas équilibré."
+}

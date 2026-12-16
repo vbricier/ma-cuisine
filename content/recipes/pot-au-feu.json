@@ -1,0 +1,59 @@
+{
+  "id": "pot-au-feu",
+  "titre": "Pot-au-feu traditionnel",
+  "categorie": "Cuisine française",
+  "themes": [
+    "francaise",
+    "bistronomie"
+  ],
+  "saisons": [
+    "hiver"
+  ],
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "3 h",
+  "portions": 6,
+  "ingredients": [
+    {
+      "nom": "bœuf (paleron, gîte, jarret)",
+      "quantite": "1,5 kg"
+    },
+    {
+      "nom": "os à moelle",
+      "quantite": "3"
+    },
+    {
+      "nom": "carottes",
+      "quantite": "6"
+    },
+    {
+      "nom": "poireaux",
+      "quantite": "3"
+    },
+    {
+      "nom": "navets",
+      "quantite": "4"
+    },
+    {
+      "nom": "pommes de terre",
+      "quantite": "8"
+    },
+    {
+      "nom": "bouquet garni",
+      "quantite": "1"
+    },
+    {
+      "nom": "gros sel",
+      "quantite": "2 c. à s."
+    }
+  ],
+  "etapes": [
+    "Plonger la viande dans une grande marmite d'eau froide avec le gros sel, porter à frémissement et écumer soigneusement.",
+    "Ajouter le bouquet garni et laisser frémir 2 h : l'eau ne doit jamais bouillir fort.",
+    "Ajouter les carottes et poireaux, puis 30 min plus tard les navets et pommes de terre, et les os à moelle pour les 20 dernières minutes.",
+    "Servir le bouillon d'abord, à la tasse ou avec des vermicelles, puis la viande et les légumes avec gros sel, moutarde et cornichons."
+  ],
+  "conseil": "L'écumage au démarrage est le geste qui donne un bouillon limpide : écumez tant que ça mousse. Et le frémissement permanent, jamais l'ébullition : une eau qui bouillonne trouble le bouillon et durcit la viande.",
+  "anecdote": "Le pot-au-feu, c'est LE plat familial français : « pot » sur le « feu » permanent des foyers d'autrefois. Chaque région y ajoute sa touche, mais le principe reste inchangé depuis des siècles.",
+  "equilibre": "Viande, légumes racines et boulement : repas complet dans un seul plat. Le bouillon boisson hydrate et console."
+}

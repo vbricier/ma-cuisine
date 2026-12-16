@@ -1,0 +1,54 @@
+{
+  "id": "gnocchi-sauce-tomate",
+  "titre": "Gnocchi à la sauce tomate basilic",
+  "categorie": "Cuisine italienne",
+  "themes": [
+    "italienne",
+    "vegetarien"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 1,
+  "temps": "1 h",
+  "portions": 4,
+  "ingredients": [
+    {
+      "nom": "pommes de terre farineuses",
+      "quantite": "1 kg"
+    },
+    {
+      "nom": "farine",
+      "quantite": "250 g"
+    },
+    {
+      "nom": "œuf",
+      "quantite": "1"
+    },
+    {
+      "nom": "tomates concassées",
+      "quantite": "800 g"
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses"
+    },
+    {
+      "nom": "basilic frais",
+      "quantite": "1 bouquet"
+    },
+    {
+      "nom": "parmesan",
+      "quantite": "80 g"
+    }
+  ],
+  "etapes": [
+    "Cuire les pommes de terre 30 min, les éplucher CHAUDES, les écraser au presse-purée.",
+    "Ajouter œuf, sel, farine progressivement : la pâte doit rester souple, pas collante. Ne pas trop travailler.",
+    "Rouler des boudins, couper des gnocchi de 2 cm, les strier à la fourchette.",
+    "Cuire 2 min dans l'eau bouillante salée : ils remontent quand ils sont prêts.",
+    "Sauce : ail + tomates 15 min, basilic à la fin. Mélanger, parmesan à table."
+  ],
+  "conseil": "Moins il y a de farine, plus les gnocchi sont légers : la pomme de terre chaude absorbe juste ce qu'il faut. Trop de farine, et vous mangez des bouchons de liège.",
+  "anecdote": "Les gnocchi striés à la fourchette ne sont pas qu'esthétiques : les stries accrochent la sauce. C'est un geste de nonna italienne transmis dans toutes les familles.",
+  "equilibre": "Féculents + légumes + fromage : végétarien satisfaisant. Une salade verte à côté pour la fraîcheur."
+}

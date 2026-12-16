@@ -1,0 +1,53 @@
+{
+  "id": "far-breton",
+  "titre": "Far breton aux pruneaux",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "patisserie",
+    "vegetarien"
+  ],
+  "saisons": "toutes",
+  "difficulte": 1,
+  "cout": 1,
+  "temps": "1 h",
+  "portions": 6,
+  "ingredients": [
+    {
+      "nom": "farine de blé",
+      "quantite": "150 g"
+    },
+    {
+      "nom": "œufs",
+      "quantite": "4"
+    },
+    {
+      "nom": "lait",
+      "quantite": "50 cl"
+    },
+    {
+      "nom": "sucre",
+      "quantite": "120 g"
+    },
+    {
+      "nom": "pruneaux d'Agen",
+      "quantite": "200 g"
+    },
+    {
+      "nom": "rhum (optionnel)",
+      "quantite": "1 c. à s."
+    },
+    {
+      "nom": "beurre",
+      "quantite": "20 g"
+    }
+  ],
+  "etapes": [
+    "Faire macérer les pruneaux 1 h dans le rhum ou du thé.",
+    "Mélanger farine, sucre, œufs, lait : une pâte fluide comme une pâte à crêpes épaisse.",
+    "Beurrer un plat, verser la pâte, répartir les pruneaux.",
+    "Four à 180 °C, 45 min : le far doit être ferme et doré, encore tremblant au centre."
+  ],
+  "conseil": "Le far doit rester moelleux, pas sec : s'il a trop gonflé et ressemble à un cake, c'est trop cuit. Vérifiez à 40 min : le centre doit frémir comme une crème prise.",
+  "anecdote": "Le far breton était le « goûter des jours de pluie » des familles bretonnes : farine, œufs, lait, c'était le dessert du dimanche des campagnes. Les pruneaux d'Agen ont enrichi la recette au XIXe siècle avec le commerce fluvial.",
+  "equilibre": "Dessert familial à base de lait et d'œufs : pruneaux et fibres en bonus, sucre raisonnable."
+}

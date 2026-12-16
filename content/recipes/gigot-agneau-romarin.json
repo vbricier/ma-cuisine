@@ -1,0 +1,50 @@
+{
+  "id": "gigot-agneau-romarin",
+  "titre": "Gigot d'agneau au romarin",
+  "categorie": "Cuisine française",
+  "themes": [
+    "francaise"
+  ],
+  "saisons": [
+    "printemps"
+  ],
+  "difficulte": 2,
+  "cout": 3,
+  "temps": "1 h 30",
+  "portions": 8,
+  "ingredients": [
+    {
+      "nom": "gigot d'agneau désossé",
+      "quantite": "1,5 kg"
+    },
+    {
+      "nom": "romarin",
+      "quantite": "4 branches"
+    },
+    {
+      "nom": "ail",
+      "quantite": "6 gousses"
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "3 c. à s."
+    },
+    {
+      "nom": "pommes de terre",
+      "quantite": "1,5 kg"
+    },
+    {
+      "nom": "flageolets",
+      "quantite": "400 g"
+    }
+  ],
+  "etapes": [
+    "Sortir le gigot 1 h avant. Inciser et glisser des lamelles d'ail + romarin dans la chair.",
+    "Enduire d'huile, saler généreusement, poivrer.",
+    "Four à 180 °C : 20 min par 500 g pour un gigot rosé (55 °C à cœur).",
+    "Repos 15 min sous aluminium : le jus se répartit, la découpe est facile. Servir avec les pommes de terre rôties et les flageolets."
+  ],
+  "conseil": "Le repos est aussi important que la cuisson : coupez trop tôt et le jus s'échappe sur la planche au lieu de rester dans la viande. 15 minutes valent mieux que tout assaisonnement.",
+  "anecdote": "L'agneau de Pâques est une tradition millénaire : le printemps est la saison naturelle de l'agneau, et le gigot dominical a traversé les générations comme le plat de fête de famille.",
+  "equilibre": "Viande maigre + légumes + féculents : plat de dimanche équilibré. Les flageolets apportent les fibres."
+}
