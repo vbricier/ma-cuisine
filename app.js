@@ -1103,7 +1103,7 @@ function App() {
   return (
     <div className="min-h-screen bg-stone-50 pb-24" style={{ fontFamily: "system-ui, -apple-system, sans-serif" }}>
       {/* En-tête (toujours visible) */}
-      <div className="sticky top-0 z-20 bg-amber-500 text-white px-5 pt-6 pb-4 rounded-b-2xl shadow-sm">
+      <div className="marche-awning sticky top-0 z-20 bg-amber-500 text-white px-5 pt-6 pb-4 rounded-b-2xl shadow-sm">
         <p className="text-white/80 text-sm">Salut {profil.nom} 👋</p>
         <h1 className="text-2xl font-bold">Ma Cuisine</h1>
         {profil.platReve && (
