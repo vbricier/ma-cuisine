@@ -449,6 +449,49 @@ function saveNotes(n) {
 function loadNotes() {
   try { return JSON.parse(localStorage.getItem("ma-cuisine-notes") || "{}"); } catch (e) { return {}; }
 }
+
+// ---------- Menu hebdomadaire + liste de courses ----------
+const JOURS = ["Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi", "Dimanche"];
+function numSemaine(d) {
+  const date = new Date(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()));
+  const jour = date.getUTCDay() || 7;
+  date.setUTCDate(date.getUTCDate() + 4 - jour);
+  const annee = new Date(Date.UTC(date.getUTCFullYear(), 0, 1));
+  return Math.ceil((((date - annee) / 86400000) + 1) / 7);
+}
+function saveMenu(m) {
+  try { localStorage.setItem("ma-cuisine-menu", JSON.stringify(m)); } catch (e) {}
+}
+function loadMenu() {
+  try { return JSON.parse(localStorage.getItem("ma-cuisine-menu") || "null"); } catch (e) { return null; }
+}
+function saveCoches(c) {
+  try { localStorage.setItem("ma-cuisine-coches", JSON.stringify(c)); } catch (e) {}
+}
+function loadCoches() {
+  try { return JSON.parse(localStorage.getItem("ma-cuisine-coches") || "{}"); } catch (e) { return {}; }
+}
+// Génère 7 recettes pour la semaine : éligibles (exclusions, budget), notées selon
+// le profil, triées par un hash stable (semaine + tentative) pour un menu varié
+// mais identique à chaque ouverture jusqu'au prochain "Un autre menu".
+function idsMenu(recettes, profil, saison, sem, tentative) {
+  const exclus = profil.exclusions || [];
+  const eligibles = recettes.filter(r =>
+    !exclus.some(a => r.ingredients.some(i => i.toLowerCase().includes(a.toLowerCase())))
+  );
+  const base = eligibles.length >= 7 ? eligibles : recettes.slice();
+  const note = r => {
+    let s = (r.themes || []).filter(t => (profil.themes || []).includes(t)).length * 30;
+    if (deSaison(r, saison)) s += 20;
+    if (r.cout <= (profil.budget ?? 1) + 1) s += 10;
+    if (r.difficulte <= (profil.niveau ?? 1) + 2) s += 5;
+    const cle = r.id + "|" + sem + "|" + tentative;
+    let h = 7;
+    for (let i = 0; i < cle.length; i++) h = (h * 31 + cle.charCodeAt(i)) % 9973;
+    return s + h;
+  };
+  return base.slice().sort((a, b) => note(b) - note(a)).slice(0, 7).map(r => r.id);
+}
 const NIVEAUX = ["Grand débutant", "Quelques plats", "Intermédiaire", "Confirmé"];
 const ALIMENTS = ["Coriandre", "Poivron", "Aneth", "Aubergine", "Fruits de mer", "Lentilles", "Épinards", "Foie", "Chèvre", "Bleu", "Champignons", "Oignon cru", "Céleri", "Chou-fleur", "Betterave", "Sardines", "Maquereau", "Moutarde", "Curry", "Gingembre", "Café", "Chocolat noir", "Banane", "Poire", "Laurier", "Saucisse", "Agneau", "Veau", "Crevettes", "Tofu", "Noix de coco", "Miel", "Vinaigre", "Œufs à la coque"];
 const RYTHMES = ["Une recette par jour", "Un menu par semaine"];
@@ -994,6 +1037,9 @@ function App() {
   const produitsJour = React.useMemo(() => produitsDuJour(), []);
   const [favoris, setFavoris] = React.useState([]);
   const [notes, setNotes] = React.useState({});
+  const [menu, setMenu] = React.useState(null);
+  const [coches, setCoches] = React.useState({});
+  const [listeOuverte, setListeOuverte] = React.useState(false);
 
   React.useEffect(() => {
     (async () => {
@@ -1002,6 +1048,10 @@ function App() {
       setFavoris(loadFavoris());
       setNotes(loadNotes());
       setFrigo(loadFrigo());
+      const m = loadMenu();
+      const sem = numSemaine(new Date());
+      setMenu(m && m.sem === sem ? m : { sem, tentative: 0 });
+      setCoches(loadCoches());
       try {
         RECETTES = await avecDelai(chargerRecettes(), 12000);
       } catch (e) {
@@ -1072,6 +1122,35 @@ function App() {
     : [];
   const scoreCours = COURS.map(c => ({ c, s: loadQuizScore(c.id) }));
   const nbQuizFaits = scoreCours.filter(x => x.s !== null).length;
+
+  // ---------- Menu de la semaine + liste de courses ----------
+  const semActuelle = numSemaine(new Date());
+  const tentativeMenu = menu && menu.sem === semActuelle ? menu.tentative : 0;
+  const recettesMenu = idsMenu(RECETTES, profil, saison, semActuelle, tentativeMenu)
+    .map(id => RECETTES.find(r => r.id === id))
+    .filter(Boolean);
+  const changerMenu = () => {
+    const nm = { sem: semActuelle, tentative: tentativeMenu + 1 };
+    setMenu(nm);
+    saveMenu(nm);
+    setCoches({});
+    saveCoches({});
+  };
+  const basculerCourse = (t) => {
+    const nc = { ...coches, [t]: !coches[t] };
+    setCoches(nc);
+    saveCoches(nc);
+  };
+  // Agrégation des ingrédients des 7 recettes, sans doublons
+  const listeCourses = [];
+  const vusCourses = new Set();
+  recettesMenu.forEach(r => (r.ingredients || []).forEach(i => {
+    const cle = i.toLowerCase();
+    const existant = listeCourses.find(x => x.texte.toLowerCase() === cle);
+    if (existant) existant.plats.push(r.titre);
+    else { vusCourses.add(cle); listeCourses.push({ texte: i, plats: [r.titre] }); }
+  }));
+  const nbCoche = listeCourses.filter(x => coches[x.texte]).length;
 
   // ---------- Écran recette ----------
   if (recetteOuverte) {
@@ -1240,6 +1319,70 @@ function App() {
                 </div>
               </section>
             )}
+
+            {/* Menu de la semaine */}
+            <section>
+              <div className="flex items-center justify-between gap-3 mb-3">
+                <h2 className="font-semibold text-stone-800">🗓️ Mon menu de la semaine</h2>
+                <button
+                  onClick={changerMenu}
+                  className="shrink-0 text-xs px-3 py-1.5 rounded-full border border-amber-300 text-amber-700 bg-white font-medium active:scale-95 transition"
+                >
+                  🔀 Un autre menu
+                </button>
+              </div>
+              <div className="bg-white rounded-2xl border border-stone-100 shadow-sm divide-y divide-stone-100 overflow-hidden">
+                {recettesMenu.map((r, i) => (
+                  <button key={r.id + "-" + i} onClick={() => setRecetteOuverte(r)}
+                    className="w-full text-left px-4 py-3 flex items-center gap-3 active:bg-stone-50 transition">
+                    <span className="text-[10px] uppercase tracking-wide text-stone-400 font-semibold w-16 shrink-0">{JOURS[i]}</span>
+                    <span className="text-xl shrink-0">{r.image}</span>
+                    <span className="flex-1 min-w-0 text-sm font-medium text-stone-800 truncate">{r.titre}</span>
+                    <Etoiles n={r.difficulte} />
+                  </button>
+                ))}
+              </div>
+              <button
+                onClick={() => setListeOuverte(o => !o)}
+                className="mt-3 w-full py-3 rounded-xl bg-emerald-600 text-white font-semibold active:scale-[0.98] transition"
+              >
+                🛒 {listeOuverte ? "Masquer la liste de courses" : "Voir la liste de courses"}
+              </button>
+              {listeOuverte && (
+                <div className="mt-3 bg-white rounded-2xl border border-stone-100 shadow-sm p-4">
+                  <div className="flex items-center justify-between mb-3">
+                    <span className="text-sm font-semibold text-stone-800">
+                      {nbCoche} / {listeCourses.length} articles
+                    </span>
+                    {nbCoche > 0 && (
+                      <button
+                        onClick={() => { setCoches({}); saveCoches({}); }}
+                        className="text-xs text-stone-400 underline"
+                      >
+                        Tout décocher
+                      </button>
+                    )}
+                  </div>
+                  <div className="space-y-0.5">
+                    {listeCourses.map(x => (
+                      <button key={x.texte} onClick={() => basculerCourse(x.texte)}
+                        className="w-full flex items-start gap-3 px-2 py-2 rounded-xl text-left active:bg-stone-50 transition">
+                        <span className={`shrink-0 w-5 h-5 mt-0.5 rounded-md border flex items-center justify-center text-xs font-bold ${coches[x.texte] ? "bg-emerald-500 border-emerald-500 text-white" : "border-stone-300"}`}>
+                          {coches[x.texte] ? "✓" : ""}
+                        </span>
+                        <span className="min-w-0 flex-1">
+                          <span className={`block text-sm leading-snug ${coches[x.texte] ? "line-through text-stone-400" : "text-stone-700"}`}>{x.texte}</span>
+                          <span className="block text-[10px] text-stone-400 leading-snug">{x.plats.join(" · ")}</span>
+                        </span>
+                      </button>
+                    ))}
+                  </div>
+                  <p className="text-[10px] text-stone-400 mt-3 leading-snug">
+                    Les quantités sont celles des recettes (environ 4 personnes). Ton panier est enregistré automatiquement, même si tu fermes l'app.
+                  </p>
+                </div>
+              )}
+            </section>
 
             {/* J'ai dans mon frigo */}
             <FrigoSection frigo={frigo} setFrigo={setFrigo} onOuvrir={setRecetteOuverte} saison={saison} budget={profil.budget} />
@@ -1475,6 +1618,7 @@ function App() {
 
 
 ReactDOM.createRoot(document.getElementById("root")).render(<App />);
+
 
   </script>
 </body>
