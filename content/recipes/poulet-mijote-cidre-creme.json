@@ -1,0 +1,87 @@
+{
+  "id": "poulet-mijote-cidre-creme",
+  "titre": "Poulet mijoté au cidre et crème fraîche, légumes glacés au miel",
+  "categorie": "Bistronomie",
+  "themes": [
+    "bistronomie",
+    "novatrice"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "50 min",
+  "portions": 4,
+  "emoji": "🍗🍯",
+  "ingredients": [
+    {
+      "nom": "cuisses de poulet fermier",
+      "quantite": "8 (environ 1,2 kg)",
+      "allergene": false
+    },
+    {
+      "nom": "cidre brut",
+      "quantite": "300 ml",
+      "allergene": false
+    },
+    {
+      "nom": "crème fraîche épaisse",
+      "quantite": "200 ml",
+      "allergene": true
+    },
+    {
+      "nom": "oignons grelots",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "carottes",
+      "quantite": "300 g",
+      "allergene": false
+    },
+    {
+      "nom": "miel de châtaignier",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "beurre demi-sel",
+      "quantite": "30 g",
+      "allergene": true
+    },
+    {
+      "nom": "thym frais",
+      "quantite": "2 branches",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "farine",
+      "quantite": "1 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffe ton four à 160°C (th. 5-6). Dans une cocotte en fonte, fais dorer les cuisses de poulet dans l’huile d’olive à feu moyen-vif pendant 5 min de chaque côté. Réserve.",
+    "Dans la même cocotte, fais revenir les oignons grelots épluchés et les carottes coupées en bâtonnets avec le beurre pendant 8 min. Ajoute l’ail haché et le thym.",
+    "Saupoudre la farine sur les légumes, mélange bien, puis déglace avec le cidre. Porte à ébullition 2 min.",
+    "Remets le poulet dans la cocotte, ajoute la crème fraîche, sale et poivre. Couvre et enfourne pour 30 min.",
+    "Pendant ce temps, fais glacer les carottes restantes (si tu en as plus) : dans une poêle, fais fondre 10 g de beurre avec le miel, ajoute les carottes et laisse caraméliser 10 min à feu doux en remuant.",
+    "Sors la cocotte du four, vérifie la cuisson du poulet (jus clair). Si la sauce est trop liquide, réduis-la 5 min à feu vif sans couvercle.",
+    "Dresse le poulet avec les légumes du mijoté, nappe de sauce et accompagne des carottes glacées."
+  ],
+  "conseil": "Ne saute pas l’étape de déglacer au cidre : c’est là que toute la saveur se concentre ! Et attention à ne pas trop cuire le poulet en cocotte, sinon il sera sec.",
+  "anecdote": "Le cidre était déjà utilisé au Moyen Âge pour attendrir les viandes. En Normandie, on l’appelait le 'vin du pauvre', mais les seigneurs l’appréciaient tout autant pour ses vertus culinaires.",
+  "equilibre": "Pour équilibrer, ajoute une purée de céleri-rave légère ou une salade d’endives aux noix. Les légumes glacés apportent du sucré et des fibres, tandis que le poulet fournit des protéines."
+}

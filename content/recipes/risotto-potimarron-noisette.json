@@ -1,0 +1,81 @@
+{
+  "id": "risotto-potimarron-noisette",
+  "titre": "Risotto onctueux au potimarron et noisettes torréfiées",
+  "categorie": "Plat principal",
+  "themes": [
+    "vegetarien"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "50 min",
+  "portions": 4,
+  "emoji": "🎃🧀",
+  "ingredients": [
+    {
+      "nom": "riz Arborio ou Carnaroli",
+      "quantite": "300 g",
+      "allergene": false
+    },
+    {
+      "nom": "potimarron",
+      "quantite": "500 g",
+      "allergene": false
+    },
+    {
+      "nom": "oignon",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "vin blanc sec",
+      "quantite": "100 ml",
+      "allergene": false
+    },
+    {
+      "nom": "bouillon de légumes",
+      "quantite": "1 L",
+      "allergene": false
+    },
+    {
+      "nom": "parmesan râpé",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "beurre",
+      "quantite": "30 g",
+      "allergene": true
+    },
+    {
+      "nom": "noisettes entières",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "sauge fraîche",
+      "quantite": "5 feuilles",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffe le four à 180°C. Étale les noisettes sur une plaque et torréfie-les 10 min. Hache-les grossièrement.",
+    "Épluche et coupe le potimarron en petits dés. Fais-les cuire à la vapeur 10 min jusqu’à ce qu’ils soient tendres.",
+    "Dans une casserole, fais revenir l’oignon émincé dans l’huile d’olive jusqu’à ce qu’il soit translucide.",
+    "Ajoute le riz et remue 2 min pour le nacrer. Verse le vin blanc et laisse évaporer.",
+    "Incorpore le bouillon chaud petit à petit, en remuant constamment. La cuisson durera 18-20 min.",
+    "5 min avant la fin, ajoute les dés de potimarron et la sauge ciselée. Hors du feu, incorpore le beurre et le parmesan.",
+    "Servez immédiatement parsemé de noisettes torréfiées."
+  ],
+  "conseil": "Ne rince pas le riz avant cuisson : l’amidon libéré est essentiel pour le côté crémeux du risotto !",
+  "anecdote": "Le potimarron, hybride de courge et de potiron, a été créé au Japon au XIXᵉ siècle. Son nom vient de la contraction de 'potiron' et 'marrón' (châtaigne en espagnol), en référence à sa saveur.",
+  "equilibre": "Ajoute une salade d’endives aux noix pour l’amertume et les oméga-3, et un filet d’huile de noix pour lier le tout."
+}

@@ -1,0 +1,72 @@
+{
+  "id": "risotto-milanais-safran",
+  "titre": "Risotto alla Milanese, l'or doré de la Lombardie",
+  "categorie": "Cuisine italienne",
+  "themes": [
+    "italienne"
+  ],
+  "saisons": "toutes",
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "40 min",
+  "portions": 4,
+  "emoji": "🍚🧀",
+  "ingredients": [
+    {
+      "nom": "riz Arborio ou Carnaroli",
+      "quantite": "320 g",
+      "allergene": true
+    },
+    {
+      "nom": "bouillon de volaille",
+      "quantite": "1 L",
+      "allergene": false
+    },
+    {
+      "nom": "oignon jaune",
+      "quantite": "1 pièce",
+      "allergene": false
+    },
+    {
+      "nom": "beurre",
+      "quantite": "80 g",
+      "allergene": true
+    },
+    {
+      "nom": "parmesan râpé",
+      "quantite": "80 g",
+      "allergene": true
+    },
+    {
+      "nom": "safran (filaments)",
+      "quantite": "1 pincée",
+      "allergene": false
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "vin blanc sec",
+      "quantite": "100 ml",
+      "allergene": false
+    },
+    {
+      "nom": "moelle osseuse (optionnelle)",
+      "quantite": "50 g",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Dans une casserole, fais revenir l’oignon émincé dans 50 g de beurre et l’huile d’olive à feu doux pendant 5 min.",
+    "Ajoute le riz et remue 2 min pour le nacrer. Verse le vin blanc et laisse évaporer.",
+    "Incorpore le bouillon chaud louche par louche, en remuant sans cesse. Après 15 min, ajoute le safran dilué dans 2 c. à soupe d’eau chaude.",
+    "Poursuis la cuisson 18-20 min jusqu’à ce que le riz soit al dente et crémeux.",
+    "Hors du feu, incorpore le reste de beurre et le parmesan. Couvre et laisse reposer 2 min.",
+    "Sers immédiatement avec une touche de parmesan râpé et un tour de poivre."
+  ],
+  "conseil": "Ne rince surtout pas le riz avant cuisson : l’amidon est essentiel pour le côté crémeux ! Et remue sans t’arrêter, sinon ça attache.",
+  "anecdote": "Ce risotto doit son nom à la tradition milanaise du XIXe siècle, où le safran – épice précieuse venue d’Orient – était utilisé pour imiter l’or des mosaïques de la cathédrale.",
+  "equilibre": "Accompagne de légumes vapeur (brocolis ou épinards) pour un apport en fibres, et d’une salade verte avec vinaigrette citronnée pour équilibrer le gras."
+}

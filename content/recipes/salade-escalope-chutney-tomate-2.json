@@ -1,0 +1,68 @@
+{
+  "id": "salade-escalope-chutney-tomate-2",
+  "titre": "Salade composée escalope et chutney de tomate",
+  "categorie": "Plat principal",
+  "themes": [
+    "francaise",
+    "confitures"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "25 min",
+  "portions": 4,
+  "emoji": "🥗🍅",
+  "ingredients": [
+    {
+      "nom": "escalopes de dinde",
+      "quantite": "4",
+      "allergene": false
+    },
+    {
+      "nom": "chutney de tomate",
+      "quantite": "100 g",
+      "allergene": false
+    },
+    {
+      "nom": "laitue",
+      "quantite": "1 tête",
+      "allergene": false
+    },
+    {
+      "nom": "tomates",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "oignon rouge",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "vinaigre balsamique",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "3 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "fromage de chèvre frais",
+      "quantite": "100 g",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Fais cuire les escalopes à la poêle 4-5 min de chaque côté à feu moyen (180°C). Réserve.",
+    "Lave et coupe la laitue, les tomates en quartiers et l’oignon en fines lamelles.",
+    "Dans un bol, mélange le vinaigre balsamique, l’huile d’olive, sel et poivre pour la vinaigrette.",
+    "Découpe les escalopes en lanières et badigeonne-les de chutney de tomate.",
+    "Dispose la laitue, les tomates, l’oignon et les escalopes dans des assiettes.",
+    "Émiette le fromage de chèvre et arrose de vinaigrette."
+  ],
+  "conseil": "Ne fais pas trop cuire les escalopes : elles doivent rester tendres. Utilise un thermomètre si tu as un doute (75°C en cœur).",
+  "anecdote": "Le chutney, d’origine indienne, a été popularisé en Europe par les colons britanniques au XIXe siècle. Aujourd’hui, il est souvent utilisé en France pour accompagner les viandes et les fromages.",
+  "equilibre": "Cette salade est déjà équilibrée avec des protéines (escalope), des légumes (laitue, tomate) et des lipides (huile d’olive, chèvre). Ajoute des noix pour un apport en oméga-3."
+}

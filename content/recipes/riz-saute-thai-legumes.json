@@ -1,0 +1,91 @@
+{
+  "id": "riz-saute-thai-legumes",
+  "titre": "Riz sauté thaï aux légumes et tofu croustillant",
+  "categorie": "Cuisine asiatique",
+  "themes": [
+    "asiatique"
+  ],
+  "saisons": [
+    "printemps",
+    "été"
+  ],
+  "difficulte": 2,
+  "cout": 1,
+  "temps": "25 min",
+  "portions": 4,
+  "emoji": "🍚🌶️",
+  "ingredients": [
+    {
+      "nom": "riz thaï cuit (de la veille)",
+      "quantite": "400 g",
+      "allergene": true
+    },
+    {
+      "nom": "tofu ferme",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "petits pois",
+      "quantite": "100 g",
+      "allergene": false
+    },
+    {
+      "nom": "carottes",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "oignon nouveau",
+      "quantite": "4",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "sauce soja",
+      "quantite": "3 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "sauce fish (nuoc mam)",
+      "quantite": "1 c. à café",
+      "allergene": true
+    },
+    {
+      "nom": "piment rouge",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "ciboulette",
+      "quantite": "1 bouquet",
+      "allergene": false
+    },
+    {
+      "nom": "huile de sésame",
+      "quantite": "1 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "œuf",
+      "quantite": "2",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Couper le tofu en dés et les faire dorer dans une poêle avec 1 c. à soupe d’huile à feu moyen. Réserver.",
+    "Émincer l’ail, les oignons nouveaux et les carottes en julienne. Hacher le piment.",
+    "Dans un wok, faire chauffer l’huile de sésame à feu vif. Ajouter l’ail, le piment et les carottes. Cuire 2 min.",
+    "Ajouter les petits pois, les oignons et le riz. Bien mélanger et cuire 3 min en remuant.",
+    "Verser la sauce soja et la sauce fish. Incorporer le tofu doré.",
+    "Pousser le riz sur le côté, casser les œufs dans le wok et les brouiller rapidement avant de les mélanger au riz.",
+    "Parsemer de ciboulette ciselée et servir avec des quartiers de citron vert."
+  ],
+  "conseil": "Utilise du riz de la veille : il est plus sec et ne collera pas à la cuisson. Et surtout, ne le laisse pas tremper dans la sauce avant de le faire sauter, sinon il deviendra pâteux !",
+  "anecdote": "En Thaïlande, le riz sauté (khao pad) est souvent préparé avec les restes de la veille pour éviter le gaspillage. Il était à l’origine un plat du petit-déjeuner pour les travailleurs.",
+  "equilibre": "Ce plat est déjà équilibré avec des protéines (tofu, œuf), des glucides (riz) et des fibres (légumes). Pour un apport en oméga-3, ajoute des graines de sésame grillées."
+}

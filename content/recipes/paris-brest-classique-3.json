@@ -1,0 +1,68 @@
+{
+  "id": "paris-brest-classique-3",
+  "titre": "Paris-Brest revisité à la praliné noisette",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "patisserie"
+  ],
+  "saisons": "toutes",
+  "difficulte": 4,
+  "cout": 2,
+  "temps": "2h30 (dont 1h de repos)",
+  "portions": 6,
+  "emoji": "🥖✨",
+  "ingredients": [
+    {
+      "nom": "pâte à choux",
+      "quantite": "250 g (farine, beurre, œufs, eau)",
+      "allergene": true
+    },
+    {
+      "nom": "beurre",
+      "quantite": "150 g",
+      "allergene": true
+    },
+    {
+      "nom": "sucre glace",
+      "quantite": "100 g",
+      "allergene": false
+    },
+    {
+      "nom": "œufs",
+      "quantite": "5",
+      "allergene": true
+    },
+    {
+      "nom": "praliné noisette",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "crème pâtissière",
+      "quantite": "300 g (lait, jaunes d’œufs, sucre, maïzena)",
+      "allergene": true
+    },
+    {
+      "nom": "amandes effilées",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "sel",
+      "quantite": "1 pincée",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffe le four à 180°C (th.6). Dans une casserole, porte à ébullition 125 ml d’eau, 125 ml de lait, 100 g de beurre, 1 pincée de sel et 1 c. à café de sucre. Hors du feu, ajoute la farine d’un coup et mélange énergiquement.",
+    "Dessèche la pâte à feu doux 2 min, puis incorpore les œufs un à un jusqu’à obtenir une pâte lisse et brillante. Dresser la pâte en couronne sur une plaque avec une poche à douille (diamètre 8-10 cm).",
+    "Enfourne 25-30 min à 180°C. Laisse refroidir complètement.",
+    "Prépare la crème pâtissière : fais chauffer 500 ml de lait avec 1/2 gousse de vanille. Fouette 4 jaunes d’œufs + 100 g de sucre, ajoute 30 g de maïzena. Verse le lait chaud en filet, puis remets le tout à cuire 2 min à feu doux. Incorpore 100 g de praliné noisette dans la crème refroidie.",
+    "Coupe la couronne en deux horizontalement. Garnis le bas de crème pralinée à l’aide d’une poche à douille (douille cannelée). Replace le haut.",
+    "Fais fondre 50 g de beurre, ajoute 50 g de praliné et 50 g de sucre glace pour le glaçage. Étale sur le Paris-Brest et parsème d’amandes effilées torréfiées.",
+    "Réfrigère 1h avant de déguster."
+  ],
+  "conseil": "Ne pas ouvrir le four pendant la cuisson de la pâte à choux, sinon elle risque de retombée ! Et pour un praliné maison, torréfie des noisettes au four (10 min à 180°C) avec du sucre jusqu’à caramélisation, puis mixe.",
+  "anecdote": "Le Paris-Brest a été créé en 1910 par le pâtissier Louis Durand pour célébrer la course cycliste Paris-Brest-Paris. Sa forme en couronne rappelle une roue de vélo !",
+  "equilibre": "Accompagne ce dessert riche en sucre et en lipides d’un thé vert ou d’un café noir pour limiter l’index glycémique. Ajoute des fruits rouges frais pour un apport en vitamines et fibres."
+}

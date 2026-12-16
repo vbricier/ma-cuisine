@@ -1,0 +1,83 @@
+{
+  "id": "quesadilla-3-fromages",
+  "titre": "Quesadilla fondante aux 3 fromages et poulet",
+  "categorie": "streetfood",
+  "themes": [
+    "streetfood"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "30 min",
+  "portions": 4,
+  "emoji": "🧀🌯",
+  "ingredients": [
+    {
+      "nom": "tortillas de blé",
+      "quantite": "8",
+      "allergene": true
+    },
+    {
+      "nom": "blanc de poulet",
+      "quantite": "400 g",
+      "allergene": false
+    },
+    {
+      "nom": "fromage cheddar râpé",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "fromage mozzarella",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "fromage de chèvre",
+      "quantite": "80 g",
+      "allergene": true
+    },
+    {
+      "nom": "poivron rouge",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "oignon rouge",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "huile d’olive",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "épices à tacos",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "coriandre fraîche",
+      "quantite": "20 g",
+      "allergene": false
+    },
+    {
+      "nom": "sauce piquante (optionnelle)",
+      "quantite": "50 ml",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Coupe le poulet en petits dés et fais-le revenir dans une poêle avec l’huile d’olive et les épices à tacos pendant 8 min. Réserve.",
+    "Émince finement le poivron et l’oignon. Fais-les revenir 5 min dans la même poêle.",
+    "Sur une tortilla, dépose une couche de fromage mozzarella, puis le poulet, les légumes, les autres fromages et enfin la coriandre.",
+    "Recouvre avec une deuxième tortilla et presse légèrement.",
+    "Fais chauffer une poêle à feu moyen et cuis la quesadilla 3 min de chaque côté, jusqu’à ce qu’elle soit dorée et croustillante.",
+    "Répète l’opération pour les autres quesadillas.",
+    "Découpe en quartiers et sers avec de la sauce piquante si tu veux du piquant !"
+  ],
+  "conseil": "Pour éviter que le fromage ne coule partout, ne surcharge pas trop la tortilla et utilise une poêle antiadhésive bien chaude. Et surtout, retourne-la d’un coup sec !",
+  "anecdote": "Les quesadillas viennent des Aztèques, qui les préparaient avec du maïs et du fromage de brebis. Les Espagnols ont ensuite introduit le blé et le fromage de vache au Mexique, donnant naissance à la version moderne.",
+  "equilibre": "Ajoute une salade verte avec des tomates cerises et de l’avocat pour équilibrer avec des légumes frais. Un jus de citron vert en boisson apportera une touche rafraîchissante."
+}

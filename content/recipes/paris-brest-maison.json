@@ -1,0 +1,79 @@
+{
+  "id": "paris-brest-maison",
+  "titre": "Paris-Brest revisité, croustillant et onctueux",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "patisserie",
+    "classique"
+  ],
+  "saisons": "toutes",
+  "difficulte": 4,
+  "cout": 2,
+  "temps": "2h30 (dont 1h de repos)",
+  "portions": 6,
+  "emoji": "🥖🍦",
+  "ingredients": [
+    {
+      "nom": "pâte à choux",
+      "quantite": "250 g",
+      "allergene": true
+    },
+    {
+      "nom": "beurre doux",
+      "quantite": "150 g",
+      "allergene": true
+    },
+    {
+      "nom": "lait entier",
+      "quantite": "125 ml",
+      "allergene": true
+    },
+    {
+      "nom": "œufs moyens",
+      "quantite": "4",
+      "allergene": true
+    },
+    {
+      "nom": "sucre en poudre",
+      "quantite": "100 g",
+      "allergene": false
+    },
+    {
+      "nom": "farine T55",
+      "quantite": "150 g",
+      "allergene": true
+    },
+    {
+      "nom": "praliné noisette",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "crème pâtissière",
+      "quantite": "300 g",
+      "allergene": true
+    },
+    {
+      "nom": "sucre glace",
+      "quantite": "50 g",
+      "allergene": false
+    },
+    {
+      "nom": "amandes effilées",
+      "quantite": "30 g",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Préchauffe le four à 180°C (th.6). Dans une casserole, porte à ébullition 125 ml d’eau, le lait, 50 g de beurre et une pincée de sel.",
+    "Hors du feu, ajoute la farine d’un coup et mélange vigoureusement pour former une boule (la pâte doit se décoller). Dessèche 2 min à feu doux.",
+    "Incorpore les œufs un à un en mélangeant bien entre chaque. La pâte doit être lisse et brillante.",
+    "À l’aide d’une poche à douille, forme une couronne de 20 cm de diamètre sur une plaque avec papier cuisson. Parsème d’amandes effilées.",
+    "Enfourne 30-35 min jusqu’à ce que la pâte soit bien dorée et creuse à l’intérieur. Laisse refroidir.",
+    "Fouette la crème pâtissière avec le praliné pour obtenir une crème mousseline. Garnis la couronne coupée en deux.",
+    "Saupoudre de sucre glace avant de servir."
+  ],
+  "conseil": "Ne remplis pas trop la poche à douille pour éviter les bulles d’air dans la pâte à choux. Et surtout, ne pas ouvrir le four pendant la cuisson !",
+  "anecdote": "Le Paris-Brest a été créé en 1910 par Louis Durand, pâtissier à Maisons-Laffitte, pour célébrer la course cycliste Paris-Brest-Paris. Sa forme ronde évoque une roue de vélo !",
+  "equilibre": "Accompagne ce dessert riche de fruits rouges frais pour un apport en fibres et vitamine C. Un thé vert peut aider à digérer les matières grasses."
+}

@@ -1,0 +1,92 @@
+{
+  "id": "poulet-mijote-cidre-epices",
+  "titre": "Poulet mijoté au cidre et épices douces, légumes glacés au miel",
+  "categorie": "Bistronomie",
+  "themes": [
+    "bistronomie",
+    "novatrice"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "1h15",
+  "portions": 4,
+  "emoji": "🍗🍯",
+  "ingredients": [
+    {
+      "nom": "cuisses de poulet (avec peau)",
+      "quantite": "800 g",
+      "allergene": false
+    },
+    {
+      "nom": "cidre brut",
+      "quantite": "500 ml",
+      "allergene": false
+    },
+    {
+      "nom": "oignons grelots",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "carottes",
+      "quantite": "300 g",
+      "allergene": false
+    },
+    {
+      "nom": "miel",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "beurre demi-sel",
+      "quantite": "30 g",
+      "allergene": true
+    },
+    {
+      "nom": "cannelle en bâton",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "badiane (anis étoilé)",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "bouillon de volaille",
+      "quantite": "200 ml",
+      "allergene": false
+    },
+    {
+      "nom": "crème fraîche épaisse",
+      "quantite": "100 ml",
+      "allergene": true
+    },
+    {
+      "nom": "persil plat",
+      "quantite": "1 bouquet",
+      "allergene": false
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Faire revenir les cuisses de poulet dans l'huile d'olive à feu moyen (peau côté bas) pendant 8 min jusqu'à ce qu'elles soient dorées. Réserver.",
+    "Dans la même cocotte, faire fondre les oignons grelots et les carottes coupées en bâtonnets avec le beurre pendant 5 min.",
+    "Ajouter le cidre, le bouillon, la cannelle et la badiane. Porter à ébullition, puis remettre le poulet. Couvrir et mijoter à feu doux pendant 45 min.",
+    "Retirer les épices. Sortir le poulet et réduire la sauce de moitié à feu vif. Hors du feu, ajouter la crème fraîche et réserver.",
+    "Dans une poêle, faire glacer les carottes et oignons dans le miel avec un peu d'eau à feu moyen pendant 10 min jusqu'à caramélisation.",
+    "Servir le poulet nappé de sauce, accompagné des légumes glacés et parsemé de persil ciselé.",
+    "Accompagner de pommes de terre vapeur ou d'une purée pour absorber la sauce."
+  ],
+  "conseil": "Ne pas trop remuer le poulet pendant la cuisson pour éviter qu'il ne se défasse. Et surtout, ne pas oublier de retirer les épices avant de réduire la sauce, sinon leur goût sera trop prononcé !",
+  "anecdote": "Le cidre était déjà utilisé au Moyen Âge pour attendrir les viandes. En Normandie, les paysannes l'appelaient 'le vin du pauvre' et l'utilisaient pour cuisiner le poulet les jours de fête.",
+  "equilibre": "Associez ce plat riche en protéines et en glucides lents (légumes) avec une salade verte croquante pour l'apport en fibres. Le miel apporte une touche sucrée naturelle qui équilibre les épices."
+}

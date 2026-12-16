@@ -1,0 +1,80 @@
+{
+  "id": "risotto-potimarron-cremeux",
+  "titre": "Risotto onctueux au potimarron et parmesan",
+  "categorie": "Vegetarien",
+  "themes": [
+    "vegetarien"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "45 min",
+  "portions": 4,
+  "emoji": "🎃🧀",
+  "ingredients": [
+    {
+      "nom": "riz Arborio ou Carnaroli",
+      "quantite": "320 g",
+      "allergene": false
+    },
+    {
+      "nom": "potimarron (épluché et coupé en dés)",
+      "quantite": "500 g",
+      "allergene": false
+    },
+    {
+      "nom": "oignon jaune",
+      "quantite": "1 unité",
+      "allergene": false
+    },
+    {
+      "nom": "bouillon de légumes",
+      "quantite": "1 L",
+      "allergene": false
+    },
+    {
+      "nom": "vin blanc sec",
+      "quantite": "100 ml",
+      "allergene": false
+    },
+    {
+      "nom": "parmesan râpé",
+      "quantite": "80 g",
+      "allergene": true
+    },
+    {
+      "nom": "beurre",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "noix de muscade",
+      "quantite": "1 pincée",
+      "allergene": false
+    },
+    {
+      "nom": "sel et poivre",
+      "quantite": "au goût",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Fais revenir l’oignon émincé dans une casserole avec l’huile d’olive à feu moyen pendant 3 min.",
+    "Ajoute les dés de potimarron et laisse cuire 5 min en remuant. Verse le vin blanc et laisse réduire.",
+    "Incorpore le riz et mélange 1 min pour le napper. Commence à ajouter le bouillon chaud, louche par louche, en remuant constamment.",
+    "Laisse cuire à feu doux pendant 20-25 min en ajoutant le bouillon petit à petit jusqu’à absorption (le riz doit être al dente).",
+    "Hors du feu, ajoute le beurre, le parmesan, la muscade, sale et poivre. Mélange énergiquement pour un effet *mantecato* (crémeux).",
+    "Couvre et laisse reposer 2 min avant de servir."
+  ],
+  "conseil": "Ne lave surtout pas le riz avant cuisson : l’amidon est essentiel pour la texture crémeuse ! Et remue sans relâche pour éviter que ça attache.",
+  "anecdote": "Le risotto est né dans la plaine du Pô au XIXe siècle, où l’abondance d’eau et de riz a inspiré ce plat emblématique. La technique de cuisson lente (*risottatura*) était déjà décrite dans des recettes du XVIe siècle !",
+  "equilibre": "Pour une assiette complète, accompagne ce risotto riche en glucides complexes d’une salade verte croquante (vitamine C) et de noix concassées (bonnes graisses et protéines végétales)."
+}

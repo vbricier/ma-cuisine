@@ -1,0 +1,72 @@
+{
+  "id": "risotto-milanais-safran-3",
+  "titre": "Risotto Milanais au Safran, Fondant à l'Osso Buco",
+  "categorie": "Cuisine italienne",
+  "themes": [
+    "italienne"
+  ],
+  "saisons": "toutes",
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "50 min",
+  "portions": 4,
+  "emoji": "🍚✨",
+  "ingredients": [
+    {
+      "nom": "riz Arborio ou Carnaroli",
+      "quantite": "320 g",
+      "allergene": true
+    },
+    {
+      "nom": "bouillon de volaille",
+      "quantite": "1 L",
+      "allergene": false
+    },
+    {
+      "nom": "oignon jaune",
+      "quantite": "1 pièce",
+      "allergene": false
+    },
+    {
+      "nom": "vin blanc sec",
+      "quantite": "100 ml",
+      "allergene": false
+    },
+    {
+      "nom": "safran en filaments",
+      "quantite": "1 pincée",
+      "allergene": false
+    },
+    {
+      "nom": "beurre",
+      "quantite": "60 g",
+      "allergene": true
+    },
+    {
+      "nom": "parmesan râpé",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "moelle osseuse (optionnel)",
+      "quantite": "2 tranches",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Fais revenir l’oignon émincé dans l’huile d’olive et 20 g de beurre à feu doux pendant 5 min sans coloration.",
+    "Ajoute le riz et remue 2 min pour le nacrer. Déglace avec le vin blanc et laisse évaporer.",
+    "Incorpore le bouillon chaud louche par louche en remuant constamment. Après 15 min, ajoute le safran dilué dans un peu de bouillon.",
+    "Poursuis la cuisson 18-20 min jusqu’à ce que le riz soit al dente. Hors du feu, ajoute le reste de beurre et le parmesan, puis mélange éventuellement avec la moelle.",
+    "Couvre et laisse reposer 2 min avant de servir.",
+    "Sers immédiatement avec un peu de parmesan râpé et un filet d’huile d’olive."
+  ],
+  "conseil": "Ne rince pas le riz avant cuisson, l’amidon est essentiel pour la texture crémeuse ! Et surtout, ne quitte pas la casserole : le risotto a besoin de ton attention constante.",
+  "anecdote": "Le safran, épice la plus chère au monde, était déjà utilisé par les Romains pour parfumer leurs plats. À Milan, il aurait été introduit par les marchands arabes au Moyen Âge, donnant au risotto sa couleur dorée emblématique.",
+  "equilibre": "Accompagne ce plat riche en glucides avec une salade verte croquante (endive, roquette) et des légumes vapeur (haricots verts) pour un apport en fibres. Un verre de vin blanc sec (comme un Pinot Grigio) sublimera les saveurs."
+}

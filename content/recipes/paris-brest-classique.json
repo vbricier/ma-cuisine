@@ -1,0 +1,68 @@
+{
+  "id": "paris-brest-classique",
+  "titre": "Paris-Brest revisité à la vanille de Madagascar",
+  "categorie": "Patisserie",
+  "themes": [
+    "patisserie"
+  ],
+  "saisons": "toutes",
+  "difficulte": 4,
+  "cout": 2,
+  "temps": "2h30 (dont 1h de repos)",
+  "portions": 6,
+  "emoji": "🥖✨",
+  "ingredients": [
+    {
+      "nom": "pâte à choux",
+      "quantite": "250 g (farine, beurre, œufs)",
+      "allergene": true
+    },
+    {
+      "nom": "beurre doux",
+      "quantite": "150 g",
+      "allergene": true
+    },
+    {
+      "nom": "sucre glace",
+      "quantite": "100 g",
+      "allergene": false
+    },
+    {
+      "nom": "crème pâtissière",
+      "quantite": "400 g (lait, œufs, maïzena)",
+      "allergene": true
+    },
+    {
+      "nom": "gousse de vanille",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "amandes effilées",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "sel",
+      "quantite": "1 pincée",
+      "allergene": false
+    },
+    {
+      "nom": "œufs",
+      "quantite": "4 (pour la pâte)",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Préchauffe le four à 200°C (th. 6-7).",
+    "Prépare la pâte à choux : fais bouillir 125 ml d’eau, 125 ml de lait, 100 g de beurre et une pincée de sel. Hors du feu, ajoute 150 g de farine d’un coup, puis dessèche la pâte à feu doux.",
+    "Incorpore les œufs un à un jusqu’à obtenir une pâte lisse. Dresser une couronne à la poche sur une plaque avec une douille cannelée (Ø 2 cm).",
+    "Enfourne 25-30 min jusqu’à ce que la couronne soit bien gonflée et dorée. Laisse refroidir.",
+    "Prépare la crème pâtissière vanillée : fais chauffer 500 ml de lait avec la gousse de vanille fendue. Verse sur 100 g de sucre + 40 g de maïzena + 4 jaunes d’œufs. Remets à feu doux jusqu’à épaississement.",
+    "Monte la crème au batteur avec 50 g de beurre mou. Remplis la couronne de crème à la poche.",
+    "Parsème d’amandes effilées et de sucre glace. Serre avec une couronne de pâte à choux en haut."
+  ],
+  "conseil": "Ne pas ouvrir le four pendant la cuisson de la pâte à choux, sinon elle retombe ! Et pour une crème ultra-lisse, passe-la au tamis après cuisson.",
+  "anecdote": "Créé en 1910 par Louis Durand, ce gâteau rend hommage à la course cycliste Paris-Brest-Paris. Sa forme de couronne évoque une roue de vélo !",
+  "equilibre": "Accompagne ce dessert riche d’une salade de fruits frais ou d’un thé vert pour équilibrer avec des fibres et des antioxydants."
+}

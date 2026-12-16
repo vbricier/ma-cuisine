@@ -1,0 +1,79 @@
+{
+  "id": "poulet-rotis-miel-citron-glaces",
+  "titre": "Poulet rôti au miel et citron, légumes glacés façon bistronomie",
+  "categorie": "Bistronomie",
+  "themes": [
+    "bistronomie",
+    "novatrice"
+  ],
+  "saisons": "toutes",
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "45 min",
+  "portions": 4,
+  "emoji": "🍗✨",
+  "ingredients": [
+    {
+      "nom": "cuisses de poulet (avec peau)",
+      "quantite": "4 pièces",
+      "allergene": false
+    },
+    {
+      "nom": "miel liquide",
+      "quantite": "3 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "jus de citron frais",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "thym frais",
+      "quantite": "4 branches",
+      "allergene": false
+    },
+    {
+      "nom": "carottes",
+      "quantite": "400 g",
+      "allergene": false
+    },
+    {
+      "nom": "panais",
+      "quantite": "300 g",
+      "allergene": false
+    },
+    {
+      "nom": "beurre demi-sel",
+      "quantite": "30 g",
+      "allergene": true
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "sel et poivre",
+      "quantite": "au goût",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffe ton four à 200°C (th. 6-7). Dans un bol, mélange le miel, le jus de citron, l’ail pressé et les feuilles de thym. Badigeonne les cuisses de poulet avec ce mélange.",
+    "Dans une poêle chaude avec un filet d’huile, fais dorer les cuisses de poulet peau vers le bas pendant 5 min. Retourne et laisse cuire 3 min de plus.",
+    "Transfère le poulet dans un plat allant au four. Enfourne pour 25 min en arrosant de jus à mi-cuisson.",
+    "Pendant ce temps, épluche et coupe les carottes et panais en bâtonnets. Dans une poêle, fais-les revenir 5 min à feu moyen avec le beurre et un peu de thym.",
+    "Ajoute 50 ml d’eau, couvre et laisse mijoter 10 min à feu doux jusqu’à ce que les légumes soient tendres et légèrement caramélisés (glacés).",
+    "Sors le poulet du four, vérifie la cuisson (jus clair) et laisse reposer 5 min.",
+    "Dresse les cuisses de poulet avec les légumes glacés, arrose du jus de cuisson réduit et parsème de thym frais."
+  ],
+  "conseil": "Ne surcharge pas la poêle pour dorer le poulet, sinon il va rendre son jus et ne pas griller. Et surtout, ne zappe pas le temps de repos : le jus se redistribue et la viande reste moelleuse !",
+  "anecdote": "Le poulet au miel était déjà apprécié dans la Rome antique, où Apicius, gourmet et gastronome, le servait arrosé de garum (une sauce de poisson fermenté) et de miel. Heureusement, aujourd’hui, on a simplifié la recette… et supprimé le garum !",
+  "equilibre": "Pour une assiette équilibrée, ajoute une salade verte croquante avec une vinaigrette légère à l’huile de noix. Les légumes glacés apportent des fibres, le poulet des protéines et le miel une touche sucrée naturelle qui évite les desserts trop lourds."
+}

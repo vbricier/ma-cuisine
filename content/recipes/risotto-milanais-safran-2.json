@@ -1,0 +1,72 @@
+{
+  "id": "risotto-milanais-safran-2",
+  "titre": "Risotto alla Milanese, l'or jaune de Lombardie",
+  "categorie": "Cuisine italienne",
+  "themes": [
+    "italienne"
+  ],
+  "saisons": "toutes",
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "40 min",
+  "portions": 4,
+  "emoji": "🍚✨",
+  "ingredients": [
+    {
+      "nom": "riz Arborio ou Carnaroli",
+      "quantite": "320 g",
+      "allergene": true
+    },
+    {
+      "nom": "oignon jaune",
+      "quantite": "1 moyen",
+      "allergene": false
+    },
+    {
+      "nom": "bouillon de volaille",
+      "quantite": "1 L",
+      "allergene": false
+    },
+    {
+      "nom": "vin blanc sec",
+      "quantite": "100 ml",
+      "allergene": false
+    },
+    {
+      "nom": "beurre",
+      "quantite": "80 g",
+      "allergene": true
+    },
+    {
+      "nom": "parmesan râpé",
+      "quantite": "80 g",
+      "allergene": true
+    },
+    {
+      "nom": "safran en filaments",
+      "quantite": "1 pincée",
+      "allergene": false
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "sel et poivre",
+      "quantite": "au goût",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Fais revenir l’oignon émincé dans 30 g de beurre et l’huile d’olive à feu doux pendant 5 min sans coloration.",
+    "Ajoute le riz et remue 2 min pour le nacrer. Verse le vin blanc et laisse évaporer.",
+    "Incorpore le bouillon chaud louche par louche, en remuant constamment. Le riz doit toujours être légèrement couvert.",
+    "À mi-cuisson (après ~15 min), ajoute le safran dilué dans une louche de bouillon. Poursuis la cuisson 10-12 min jusqu’à ce que le riz soit al dente.",
+    "Hors du feu, incorpore le reste de beurre et le parmesan. Rectifie l’assaisonnement.",
+    "Couvre et laisse reposer 2 min avant de servir immédiatement, crémeux et onctueux."
+  ],
+  "conseil": "Ne rince surtout pas le riz avant cuisson : l’amidon est essentiel pour la texture crémeuse ! Et remue sans relâche pour éviter que ça n’attache.",
+  "anecdote": "Le safran, épice la plus chère au monde, aurait été introduit à Milan par les Arabes au Moyen Âge. Ce risotto accompagne traditionnellement l’osso buco.",
+  "equilibre": "Ajoute une salade verte croquante (roquette, endives) avec des tomates cerises pour équilibrer le gras du beurre et du fromage. Un filet de citron sur le risotto allège aussi."
+}

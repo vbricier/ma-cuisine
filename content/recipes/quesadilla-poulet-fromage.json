@@ -1,0 +1,71 @@
+{
+  "id": "quesadilla-poulet-fromage",
+  "titre": "Quesadillas fondantes au poulet et poivrons",
+  "categorie": "streetfood",
+  "themes": [
+    "streetfood"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "30 min",
+  "portions": 4,
+  "emoji": "🌮🧀",
+  "ingredients": [
+    {
+      "nom": "tortillas de blé",
+      "quantite": "8",
+      "allergene": true
+    },
+    {
+      "nom": "blancs de poulet",
+      "quantite": "400 g",
+      "allergene": false
+    },
+    {
+      "nom": "poivrons rouges",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "oignons rouges",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "fromage cheddar râpé",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "crème fraîche",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "huile d’olive",
+      "quantite": "2 cuillères à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "épices taco",
+      "quantite": "1 cuillère à café",
+      "allergene": false
+    },
+    {
+      "nom": "corianandre fraîche",
+      "quantite": "10 g",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Coupe les blancs de poulet en dés et fais-les revenir dans une poêle avec l’huile d’olive et les épices taco pendant 8 min à feu moyen.",
+    "Émince les poivrons et l’oignon, puis ajoute-les au poulet. Cuis 5 min jusqu’à ce qu’ils soient tendres.",
+    "Dans une autre poêle à feu moyen, dépose une tortilla, saupoudre de fromage râpé, ajoute une couche de mélange poulet-légumes, puis recouvre de fromage et d’une deuxième tortilla.",
+    "Laisse dorer 3 min de chaque côté, jusqu’à ce que le fromage soit fondu et que la tortilla soit croustillante.",
+    "Découpe en triangles et sers avec de la crème fraîche et de la coriandre ciselée."
+  ],
+  "conseil": "Évite de surcharger tes quesadillas : trop de garniture = difficile à retourner ! Utilise une poêle antiadhésive pour un résultat parfait.",
+  "anecdote": "Les quesadillas trouvent leurs origines chez les Aztèques, qui les préparaient avec du maïs et du fromage de brebis. Les Espagnols ont ensuite introduit le blé et le fromage de vache au 16ème siècle.",
+  "equilibre": "Ajoute une salade de tomates et avocat pour équilibrer avec des bonnes graisses et des vitamines. Un jus de citron vert en boisson pour digérer."
+}

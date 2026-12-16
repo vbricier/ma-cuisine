@@ -1,0 +1,84 @@
+{
+  "id": "poulet-mijote-citron-confit",
+  "titre": "Poulet mijoté au citron confit et olives vertes",
+  "categorie": "Bistronomie",
+  "themes": [
+    "bistronomie",
+    "novatrice"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "50 min",
+  "portions": 4,
+  "emoji": "🍗🍋",
+  "ingredients": [
+    {
+      "nom": "cuisses de poulet (avec peau)",
+      "quantite": "8",
+      "allergene": false
+    },
+    {
+      "nom": "citrons confits",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "olives vertes dénoyautées",
+      "quantite": "100 g",
+      "allergene": false
+    },
+    {
+      "nom": "oignons rouges",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "3 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "bouillon de volaille",
+      "quantite": "300 ml",
+      "allergene": false
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "3 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "miel",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "cumin en poudre",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "persil frais",
+      "quantite": "1 bouquet",
+      "allergene": false
+    },
+    {
+      "nom": "piment d'Espelette",
+      "quantite": "1 pincée",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffe ton four à 180°C (th.6). Dans une cocotte en fonte, fais dorer les cuisses de poulet à feu vif avec 2 c. à soupe d’huile d’olive, peau côté bas, pendant 5 min. Réserve.",
+    "Dans la même cocotte, fais revenir les oignons émincés et l’ail haché avec le reste d’huile pendant 3 min. Ajoute le cumin et le piment d’Espelette, mélange.",
+    "Coupe les citrons confits en dés (enleve les pépins) et ajoute-les avec les olives, le miel et le bouillon. Remets le poulet, peau vers le haut.",
+    "Porte à ébullition, puis couvre et enfourne pour 30 min.",
+    "Sors la cocotte, retire le couvercle et remets au four 10 min pour caraméliser légèrement la peau.",
+    "Parsème de persil ciselé avant de servir.",
+    "Accompagne de semoule ou de pain grillé pour saucer."
+  ],
+  "conseil": "Ne sale pas trop au début : les citrons confits et les olives apportent déjà beaucoup de saveur. Goûte avant d’ajuster !",
+  "anecdote": "Le citron confit, spécialité marocaine, était déjà utilisé dans la Rome antique pour conserver les agrumes. Les légionnaires en emportaient dans leurs besaces pendant les campagnes.",
+  "equilibre": "Ajoute une salade verte croquante (endives, roquette) pour équilibrer le gras du poulet, et des légumes vapeur (haricots verts) pour les fibres."
+}

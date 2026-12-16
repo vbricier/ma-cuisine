@@ -1,0 +1,86 @@
+{
+  "id": "risotto-champignons-truffe-express",
+  "titre": "Risotto crémeux aux champignons sauvages et huile de truffe",
+  "categorie": "Bistronomie",
+  "themes": [
+    "bistronomie",
+    "novatrice"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 3,
+  "cout": 3,
+  "temps": "35 min",
+  "portions": 4,
+  "emoji": "🍄✨",
+  "ingredients": [
+    {
+      "nom": "riz Arborio ou Carnaroli",
+      "quantite": "320 g",
+      "allergene": false
+    },
+    {
+      "nom": "champignons sauvages (girolles, cèpes)",
+      "quantite": "300 g",
+      "allergene": false
+    },
+    {
+      "nom": "bouillon de volaille",
+      "quantite": "1 L (chaud)",
+      "allergene": false
+    },
+    {
+      "nom": "vin blanc sec",
+      "quantite": "150 ml",
+      "allergene": false
+    },
+    {
+      "nom": "parmesan râpé",
+      "quantite": "80 g",
+      "allergene": true
+    },
+    {
+      "nom": "beurre",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "huile de truffe noire",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "échalote",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "1 gousse",
+      "allergene": false
+    },
+    {
+      "nom": "persil plat",
+      "quantite": "10 g",
+      "allergene": false
+    },
+    {
+      "nom": "sel et poivre",
+      "quantite": "au goût",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Nettoie les champignons à l’aide d’un pinceau ou d’un papier absorbant humide. Émince-les grossièrement. Dans une poêle, fais-les revenir à feu vif dans 20 g de beurre avec l’ail haché pendant 5 min. Réserve.",
+    "Dans une casserole à fond épais, fais fondre 20 g de beurre, ajoute l’échalote émincée et fais revenir 2 min sans coloration. Ajoute le riz et remue 1 min pour le nacrer.",
+    "Déglace avec le vin blanc et laisse évaporer à feu moyen. Commence à ajouter le bouillon chaud, louche par louche, en remuant constamment. Attends que le liquide soit presque absorbé avant d’en ajouter une nouvelle louche (environ 18-20 min au total).",
+    "5 min avant la fin, incorporate les champignons réservés. Le risotto doit être crémeux mais al dente.",
+    "Hors du feu, ajoute le parmesan, le reste de beurre et l’huile de truffe. Rectifie l’assaisonnement.",
+    "Parsème de persil ciselé et serve immédiatement avec un filet d’huile de truffe supplémentaire."
+  ],
+  "conseil": "Le secret d’un risotto réussi ? Un bouillon bien chaud et un remuage constant pour libérer l’amidon du riz. Et surtout, ne rince pas le riz avant cuisson, sinon il perdra son pouvoir crémeux !",
+  "anecdote": "La truffe noire du Périgord était déjà prisée par les Romains, qui l’appelaient le 'diamant noir'. Au XIXe siècle, elle valait son poids en or, et les truffières étaient gardées comme des coffres-forts !",
+  "equilibre": "Pour un repas complet, accompagne ce risotto riche en glucides d’une salade d’endives ou de roquette aux noix. Les champignons apportent des minéraux (potassium, sélénium) et l’huile de truffe, des antioxydants."
+}
