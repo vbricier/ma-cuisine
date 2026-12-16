@@ -24,7 +24,14 @@ const EMOJIS = {
   "souffle-fromage": "🧁", "steak-poivre": "🥩", "gratin-dauphinois": "🥔",
   "saumon-unilaterale": "🐟", "poulet-basquaise": "🍗", "clafoutis-cerises": "🍒",
   "cheeseburger-bistro": "🍔", "poke-bowl-saumon": "🥗", "houmous-maison": "🧆",
-  "galette-complete": "🥞", "tarte-fine-tomate-chevre": "🍕"
+  "galette-complete": "🥞", "tarte-fine-tomate-chevre": "🍕",
+  "pot-au-feu": "🫕", "raclette-four": "🫕", "salade-nicoise": "🥗",
+  "oeufs-brouilles-cremeux": "🍳", "gigot-agneau-romarin": "🐑", "ratatouille": "🍆",
+  "pain-campagne": "🍞", "brioche-maison": "🥐", "far-breton": "🍮",
+  "financiers-amande": "🍪", "osso-buco-milanais": "🍖", "gnocchi-sauce-tomate": "🥟",
+  "panzanella": "🥗", "vitello-tonnato": "🍖", "makis-saumon": "🍣",
+  "bo-bun-boeuf": "🍜", "tempura-legumes": "🍤", "poulet-karaage": "🍗",
+  "fish-chips-maison": "🍟", "chouquette-creme-patisserie": "🍩"
 };
 
 async function chargerRecettes() {
@@ -54,7 +61,6 @@ async function chargerProduits() {
   return parCat;
 }
 
-// Recette de secours si le téléphone est hors ligne au premier lancement
 const RECETTES_SECOURS = [
   {
     id: "boeuf-bourguignon", titre: "Bœuf bourguignon", categorie: "Bistronomie",
