@@ -1,0 +1,66 @@
+{
+  "id": "toast-citrons-confits-marmelade",
+  "titre": "Toast croustillant citrons confits et marmelade d’oranges",
+  "categorie": "Dessert / Goûter",
+  "themes": [
+    "francaise",
+    "confitures"
+  ],
+  "saisons": [
+    "hiver",
+    "automne"
+  ],
+  "difficulte": 1,
+  "cout": 2,
+  "temps": "15 min",
+  "portions": 4,
+  "emoji": "🍞🍊",
+  "ingredients": [
+    {
+      "nom": "pain brioché",
+      "quantite": "4 tranches",
+      "allergene": true
+    },
+    {
+      "nom": "marmelade d’oranges",
+      "quantite": "150 g",
+      "allergene": false
+    },
+    {
+      "nom": "citrons confits",
+      "quantite": "2 c. à soupe (hachés)",
+      "allergene": false
+    },
+    {
+      "nom": "beurre",
+      "quantite": "30 g",
+      "allergene": true
+    },
+    {
+      "nom": "sucre glace",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "amandes effilées",
+      "quantite": "20 g",
+      "allergene": true
+    },
+    {
+      "nom": "canelle",
+      "quantite": "1 pincée",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffe le four à 180°C (thermostat 6).",
+    "Étale une fine couche de beurre sur les tranches de pain brioché.",
+    "Dispose les tranches sur une plaque et fais-les griller 5 min au four jusqu’à ce qu’elles soient dorées.",
+    "À la sortie du four, étale une couche de marmelade d’oranges sur chaque toast.",
+    "Parsème de citrons confits hachés, d’amandes effilées et d’une pincée de cannelle.",
+    "Saupoudre de sucre glace avant de servir."
+  ],
+  "conseil": "Surveille bien la cuisson des toasts pour éviter qu’ils ne brûlent. Le beurre doit être juste fondu, pas noirci !",
+  "anecdote": "Les citrons confits, spécialité marocaine, sont traditionnellement préparés dans du sel et du jus de citron pendant des semaines. Ils étaient déjà utilisés dans la cuisine romaine antique pour conserver les agrumes.",
+  "equilibre": "Pour un goûter équilibré, accompagne ces toasts d’un fruit frais (pomme ou poire) et d’un yaourt nature pour les protéines."
+}

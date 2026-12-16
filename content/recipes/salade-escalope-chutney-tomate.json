@@ -1,0 +1,73 @@
+{
+  "id": "salade-escalope-chutney-tomate",
+  "titre": "Salade croquante à l’escalope et chutney de tomate",
+  "categorie": "Plat complet",
+  "themes": [
+    "francaise",
+    "confitures"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "25 min",
+  "portions": 4,
+  "emoji": "🥗🍅",
+  "ingredients": [
+    {
+      "nom": "escalopes de poulet",
+      "quantite": "4",
+      "allergene": false
+    },
+    {
+      "nom": "chutney de tomate",
+      "quantite": "40 g",
+      "allergene": false
+    },
+    {
+      "nom": "laitue",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "tomates cerises",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "concombre",
+      "quantite": "1/2",
+      "allergene": false
+    },
+    {
+      "nom": "oignon rouge",
+      "quantite": "1/2",
+      "allergene": false
+    },
+    {
+      "nom": "huile d’olive",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "vinaigre balsamique",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "sel et poivre",
+      "quantite": "au goût",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Fais revenir les escalopes dans une poêle avec un filet d’huile d’olive, 4-5 min de chaque côté. Sale et poivre.",
+    "Lave et coupe la laitue, les tomates cerises en deux et le concombre en dés.",
+    "Émince finement l’oignon rouge.",
+    "Dans un bol, mélange l’huile d’olive, le vinaigre balsamique, sel et poivre pour la vinaigrette.",
+    "Découpe les escalopes en lanières et ajoute-les à la salade avec les légumes.",
+    "Arrose de vinaigrette et ajoute des cuillerées de chutney de tomate pour une touche sucrée-acidulée."
+  ],
+  "conseil": "Ne fais pas cuire les escalopes à feu trop vif, elles sécheront. Un feu moyen garantit une viande tendre.",
+  "anecdote": "Le chutney, originaire d’Inde, a été popularisé en Europe par les colons britanniques. Aujourd’hui, il rehausse nos salades françaises !",
+  "equilibre": "Ajoute des noix ou des amandes pour un apport en bonnes graisses et en croquant."
+}

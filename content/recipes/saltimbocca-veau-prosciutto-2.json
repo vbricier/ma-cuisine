@@ -1,0 +1,67 @@
+{
+  "id": "saltimbocca-veau-prosciutto-2",
+  "titre": "Saltimbocca alla Romana, sautés qui dansent en bouche",
+  "categorie": "Cuisine italienne",
+  "themes": [
+    "italienne"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 3,
+  "temps": "25 min",
+  "portions": 4,
+  "emoji": "🥩🍃",
+  "ingredients": [
+    {
+      "nom": "escalopes de veau fines",
+      "quantite": "8 (120 g chacune)",
+      "allergene": false
+    },
+    {
+      "nom": "prosciutto crudo",
+      "quantite": "8 tranches fines",
+      "allergene": false
+    },
+    {
+      "nom": "feuilles de sauge fraîche",
+      "quantite": "16",
+      "allergene": false
+    },
+    {
+      "nom": "beurre",
+      "quantite": "60 g",
+      "allergene": true
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "3 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "vin blanc sec",
+      "quantite": "50 ml",
+      "allergene": false
+    },
+    {
+      "nom": "farine",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "sel et poivre",
+      "quantite": "au goût",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Étale les escalopes entre deux feuilles de papier sulfurisé et aplatis-les légèrement au maillet.",
+    "Dépose une feuille de sauge et une tranche de prosciutto sur chaque escalope. Roule et maintient avec un cure-dent.",
+    "Farine légèrement les rouleaux en les secouant pour enlever l’excès.",
+    "Dans une poêle chaude, fais fondre 20 g de beurre avec l’huile. Fais dorer les saltimbocca 2-3 min de chaque côté à feu moyen-vif. Réserve au chaud.",
+    "Déglace la poêle avec le vin blanc, ajoute le reste de beurre et laisse réduire 1 min. Verse cette sauce sur les saltimbocca.",
+    "Sers immédiatement, avec la sauge bien visible."
+  ],
+  "conseil": "Ne surcharge pas la poêle pour éviter que les rouleaux ne rendent leur jus et ne cuisent à la vapeur. Et retire les cure-dents avant de servir !",
+  "anecdote": "Le nom ‘saltimbocca’ signifie ‘saute en bouche’ en italien : une référence à leur tendreté et à leur goût qui explose dès la première bouchée. Spécialité romaine du XIXe siècle.",
+  "equilibre": "Accompagne de légumes vapeur (haricots verts, brocolis) ou d’une purée de pommes de terre légère pour absorber la sauce. Un vin blanc sec comme un Frascati sublimera le plat."
+}

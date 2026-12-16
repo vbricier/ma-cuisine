@@ -1,0 +1,86 @@
+{
+  "id": "tarte-epinards-feta-pate-brisee",
+  "titre": "Tarte rustique aux épinards, feta et noix de muscade",
+  "categorie": "Vegetarien",
+  "themes": [
+    "vegetarien"
+  ],
+  "saisons": [
+    "printemps",
+    "été"
+  ],
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "55 min",
+  "portions": 4,
+  "emoji": "🥧🌱",
+  "ingredients": [
+    {
+      "nom": "pâte brisée",
+      "quantite": "1 rouleau (250 g)",
+      "allergene": true
+    },
+    {
+      "nom": "épinards frais",
+      "quantite": "500 g",
+      "allergene": false
+    },
+    {
+      "nom": "feta",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "oignon nouveau",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "œufs",
+      "quantite": "2",
+      "allergene": true
+    },
+    {
+      "nom": "crème fraîche épaisse",
+      "quantite": "20 cl",
+      "allergene": true
+    },
+    {
+      "nom": "noix de muscade râpée",
+      "quantite": "1/2 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "huile d’olive",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "1 gousse",
+      "allergene": false
+    },
+    {
+      "nom": "parmesan râpé",
+      "quantite": "30 g",
+      "allergene": true
+    },
+    {
+      "nom": "sel & poivre",
+      "quantite": "au goût",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffe le four à 180°C (th.6). Étale la pâte dans un moule à tarte, pique le fond avec une fourchette et réserve au frigo.",
+    "Lave et égoutte les épinards. Fais-les revenir 5 min à la poêle avec l’huile d’olive, l’ail haché et les oignons émincés. Égoutte bien et presse pour enlever l’eau.",
+    "Dans un saladier, bats les œufs avec la crème, la muscade, du sel et du poivre. Ajoute les épinards et la feta émiettée.",
+    "Verse la préparation sur la pâte. Saupoudre de parmesan.",
+    "Enfourne pour 35-40 min jusqu’à ce que la tarte soit dorée et que la garniture soit prise.",
+    "Laisse tiédir 10 min avant de démouler pour éviter que la garniture ne se défasse.",
+    "Sers tiède avec une salade verte."
+  ],
+  "conseil": "Pour éviter une pâte détrempée, blind-cuis la pâte 10 min à blanc (avec des billes de cuisson ou du riz) avant d’ajouter la garniture. Et surtout, égoutte bien les épinards !",
+  "anecdote": "La tarte aux épinards, ou 'spanakopita', est un classique grec. La version française utilise souvent de la pâte brisée, tandis qu’en Grèce, on privilégie la pâte filo pour un résultat croustillant.",
+  "equilibre": "Accompagne cette tarte d’une soupe froide de concombre à la menthe pour équilibrer avec des légumes frais. Ajoute des noix concassées pour un apport en oméga-3."
+}

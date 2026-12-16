@@ -1,0 +1,75 @@
+{
+  "id": "saute-de-legumes-au-tofu-et-sauce-soja",
+  "titre": "Sauté de légumes croquants au tofu et sauce soja-gingembre",
+  "categorie": "Sautés",
+  "themes": [
+    "vegan",
+    "sans gluten",
+    "rapide",
+    "asiatique"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "20 min",
+  "portions": 4,
+  "emoji": "🥬",
+  "ingredients": [
+    {
+      "nom": "tofu ferme",
+      "quantite": "300 g",
+      "allergene": true
+    },
+    {
+      "nom": "brocoli",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "carottes",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "poivrons rouges",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "sauce soja",
+      "quantite": "3 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "gingembre frais râpé",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "huile de sésame",
+      "quantite": "1 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "graines de sésame",
+      "quantite": "1 c. à café",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Coupe le tofu en dés et fais-le revenir 5 min dans une poêle avec un filet d’huile de sésame jusqu’à ce qu’il soit doré. Réserve.",
+    "Dans la même poêle, fais revenir l’ail et le gingembre 1 min.",
+    "Ajoute les légumes coupés en morceaux (brocoli, carottes en julienne, poivrons en lamelles) et fais sauter 5-7 min à feu vif.",
+    "Remets le tofu dans la poêle, verse la sauce soja et mélange bien.",
+    "Laisse cuire 2 min supplémentaires pour que les saveurs s’imprègnent.",
+    "Parsème de graines de sésame avant de servir avec du riz blanc."
+  ],
+  "conseil": "Pour un tofu plus croustillant, presse-le 10 min entre deux torchons avant de le couper pour éliminer l’excès d’eau.",
+  "anecdote": "Le tofu, originaire de Chine il y a plus de 2000 ans, était appelé 'fromage de haricot' par les Européens au XVIIIe siècle. Il est devenu un aliment de base en Asie grâce à sa polyvalence et son coût abordable.",
+  "equilibre": "Apport en protéines végétales (tofu), fibres (légumes) et oméga-6 (huile de sésame). Complète avec des céréales pour un repas équilibré."
+}

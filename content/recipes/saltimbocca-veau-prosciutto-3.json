@@ -1,0 +1,66 @@
+{
+  "id": "saltimbocca-veau-prosciutto-3",
+  "titre": "Saltimbocca alla Romana, Sauté de Veau et Jambon",
+  "categorie": "Cuisine italienne",
+  "themes": [
+    "italienne"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "30 min",
+  "portions": 4,
+  "emoji": "🥩🧀",
+  "ingredients": [
+    {
+      "nom": "escalopes de veau fines",
+      "quantite": "4 pièces (120 g chacune)",
+      "allergene": false
+    },
+    {
+      "nom": "tranches de prosciutto crudo",
+      "quantite": "4",
+      "allergene": false
+    },
+    {
+      "nom": "feuilles de sauge fraîche",
+      "quantite": "8",
+      "allergene": false
+    },
+    {
+      "nom": "beurre",
+      "quantite": "40 g",
+      "allergene": true
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "vin blanc sec",
+      "quantite": "50 ml",
+      "allergene": false
+    },
+    {
+      "nom": "farine",
+      "quantite": "2 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "sel et poivre",
+      "quantite": "au goût",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Étale les escalopes entre deux feuilles de film alimentaire et aplatis-les légèrement avec un maillet.",
+    "Dépose une tranche de prosciutto et une feuille de sauge sur chaque escalope. Roule le tout et maintient avec une pique en bois.",
+    "Fais chauffer l’huile et 20 g de beurre dans une poêle à feu moyen. Fais dorer les saltimbocca 3-4 min de chaque côté jusqu’à ce qu’ils soient bien cuits. Réserve au chaud.",
+    "Dans la même poêle, déglace avec le vin blanc et laisse réduire de moitié. Ajoute le reste de beurre et remue pour obtenir une sauce onctueuse.",
+    "Retire les piques et nappe les saltimbocca avec la sauce avant de servir."
+  ],
+  "conseil": "Ne surcuis pas le veau : il doit rester tendre et légèrement rosé à l’intérieur. Et attention à ne pas brûler la sauge, elle doit juste parfumer !",
+  "anecdote": "Le nom 'saltimbocca' signifie littéralement 'saute en bouche' en italien, une référence à la façon dont ce plat fondant se déguste avec délicatesse. Il est né à Rome au XIXe siècle, inspiré par la cuisine juive romaine.",
+  "equilibre": "Servez avec une purée de pommes de terre légère ou des légumes grillés (courgettes, poivrons) pour équilibrer l’apport en protéines. Un vin rouge léger comme un Chianti jeune s’accorde parfaitement."
+}

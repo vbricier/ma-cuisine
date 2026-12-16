@@ -1,0 +1,76 @@
+{
+  "id": "truffes-chocolat-noisette",
+  "titre": "Truffes au chocolat et noisettes torréfiées",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "fêtes",
+    "pâtisserie"
+  ],
+  "saisons": [
+    "hiver"
+  ],
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "30 min (+ 2h de repos)",
+  "portions": 20,
+  "emoji": "🍯✨",
+  "ingredients": [
+    {
+      "nom": "chocolat noir 60%",
+      "quantite": "300 g",
+      "allergene": true
+    },
+    {
+      "nom": "crème liquide entière",
+      "quantite": "200 ml",
+      "allergene": true
+    },
+    {
+      "nom": "beurre doux",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "noisettes entières",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "cacao en poudre",
+      "quantite": "50 g",
+      "allergene": false
+    },
+    {
+      "nom": "sucre glace",
+      "quantite": "20 g",
+      "allergene": false
+    },
+    {
+      "nom": "extrait de vanille",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "rhum ambré (facultatif)",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "fleur de sel",
+      "quantite": "1 pincée",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Torréfie les noisettes à sec dans une poêle à feu moyen 5 min jusqu’à ce qu’elles soient dorées. Concasse-les grossièrement.",
+    "Fais fondre le chocolat cassé en morceaux avec la crème dans une casserole à feu doux. Remue jusqu’à obtenir un mélange lisse.",
+    "Hors du feu, ajoute le beurre coupé en dés, la vanille, le rhum et la pincée de fleur de sel. Mélange bien.",
+    "Incorpore les noisettes concassées. Verse la préparation dans un plat, filmez au contact et place au frigo 2h minimum.",
+    "À la sortie du frigo, forme des boules de la taille d’une noix avec tes mains légèrement huilées (ou farinées de cacao).",
+    "Roule chaque truffe dans le cacao en poudre ou le sucre glace pour les enrober.",
+    "Conserve au frigo dans une boîte hermétique jusqu’au moment de servir."
+  ],
+  "conseil": "Évite de chauffer trop fort le chocolat et la crème, sinon le mélange peut fendre. Utilise un feu très doux et remue constamment.",
+  "anecdote": "Les truffes chocolatées tirent leur nom de leur ressemblance avec les truffes noires, ces champignons rares et très prisés. Leur invention est attribuée au pâtissier français Louis Dufour dans les années 1890.",
+  "equilibre": "Ces truffes sont riches en calories et en lipides. Pour équilibrer, savoure-les avec un fruit sec (dattes, figues) ou une compote sans sucre ajouté pour un apport en fibres."
+}

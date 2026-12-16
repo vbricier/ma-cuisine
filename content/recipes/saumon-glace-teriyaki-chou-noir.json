@@ -1,0 +1,90 @@
+{
+  "id": "saumon-glace-teriyaki-chou-noir",
+  "titre": "Saumon laqué teriyaki, chou noir croustillant et purée de patate douce",
+  "categorie": "Bistronomie",
+  "themes": [
+    "bistronomie",
+    "novatrice"
+  ],
+  "saisons": [
+    "toutes"
+  ],
+  "difficulte": 2,
+  "cout": 3,
+  "temps": "40 min",
+  "portions": 4,
+  "emoji": "🐟🥬",
+  "ingredients": [
+    {
+      "nom": "filets de saumon (avec peau)",
+      "quantite": "600 g",
+      "allergene": true
+    },
+    {
+      "nom": "sauce teriyaki",
+      "quantite": "100 ml",
+      "allergene": true
+    },
+    {
+      "nom": "miel",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "gingembre frais râpé",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "chou noir",
+      "quantite": "400 g",
+      "allergene": false
+    },
+    {
+      "nom": "patates douces",
+      "quantite": "600 g",
+      "allergene": false
+    },
+    {
+      "nom": "beurre",
+      "quantite": "40 g",
+      "allergene": true
+    },
+    {
+      "nom": "huile de sésame",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "graines de sésame",
+      "quantite": "2 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "citron vert",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "crème liquide",
+      "quantite": "50 ml",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Préchauffer le four à 200°C (th. 6-7). Dans un bol, mélanger la sauce teriyaki, le miel, le gingembre et l'ail écrasé.",
+    "Badigeonner les filets de saumon avec ce mélange et les disposer sur une plaque avec papier cuisson. Enfourner pour 12-15 min (selon l'épaisseur).",
+    "Peler et couper les patates douces en cubes. Les cuire à l'eau bouillante salée pendant 15 min, égoutter, ajouter le beurre et la crème, puis écraser en purée lisse.",
+    "Émincer finement le chou noir. Le faire revenir à feu vif dans l'huile de sésame pendant 5 min avec une pincée de sel. Ajouter les graines de sésame en fin de cuisson.",
+    "Sortir le saumon du four et le badigeonner à nouveau avec le reste de sauce teriyaki. Laisser caraméliser 2 min sous le gril.",
+    "Dresser la purée en base, poser le saumon dessus, accompagner de chou noir et arroser de jus de citron vert."
+  ],
+  "conseil": "Pour éviter que le saumon ne colle à la plaque, bien beurrer le papier cuisson ou utiliser un tapisserie silicone. Et surtout, ne pas trop cuire le saumon : il doit rester moelleux à l'intérieur !",
+  "anecdote": "Le teriyaki, mot japonais signifiant 'grillé brillant', était à l'origine une technique de conservation du poisson par marinade au sucre et à la sauce soja. Aujourd'hui, c'est un classique de la cuisine fusion.",
+  "equilibre": "Ce plat apporte des oméga-3 (saumon), des antioxydants (chou noir) et des glucides complexes (patate douce). Pour un repas équilibré, ajoutez une portion de légumes verts vapeur comme des haricots verts."
+}

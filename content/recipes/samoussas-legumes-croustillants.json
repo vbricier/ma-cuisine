@@ -1,0 +1,77 @@
+{
+  "id": "samoussas-legumes-croustillants",
+  "titre": "Samoussas aux légumes et curry, croustillants à souhait",
+  "categorie": "Cuisine asiatique",
+  "themes": [
+    "asiatique"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 1,
+  "temps": "40 min",
+  "portions": 4,
+  "emoji": "🥟✨",
+  "ingredients": [
+    {
+      "nom": "feuilles de brick",
+      "quantite": "12",
+      "allergene": true
+    },
+    {
+      "nom": "pomme de terre",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "carotte",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "petits pois",
+      "quantite": "100 g",
+      "allergene": false
+    },
+    {
+      "nom": "oignon",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "curry en poudre",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "coriandre fraîche",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "huile de friture",
+      "quantite": "500 ml",
+      "allergene": false
+    },
+    {
+      "nom": "farine",
+      "quantite": "2 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "eau",
+      "quantite": "4 c. à soupe",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Éplucher et couper les pommes de terre et carottes en petits dés. Les faire cuire à l’eau 10 min avec les petits pois. Égoutter.",
+    "Faire revenir l’oignon émincé dans une poêle avec un peu d’huile, ajouter les légumes, le curry et la coriandre. Saler et laisser refroidir.",
+    "Préparer une colle avec la farine et l’eau. Couper les feuilles de brick en deux pour former des triangles.",
+    "Déposer 1 c. à café de farce au centre, replier le triangle en samoussa et coller les bords avec la colle.",
+    "Faire chauffer l’huile à 180°C et frire les samoussas 3-4 min jusqu’à ce qu’ils soient dorés. Égoutter sur du papier absorbant.",
+    "Servir chaud avec une sauce au yaourt et à la menthe."
+  ],
+  "conseil": "Pour éviter que les samoussas ne s’ouvrent à la cuisson, bien serrer les bords en les collant généreusement. Et surtout, ne les remplis pas trop !",
+  "anecdote": "Les samoussas, originaires de Perse, ont voyagé jusqu’en Inde avec les marchands, puis en Asie du Sud-Est. En Malaisie, on les appelle 'samosa', et ils sont souvent servis avec du sambal, une sauce piquante.",
+  "equilibre": "Opte pour une cuisson au four (20 min à 200°C) avec un filet d’huile pour réduire les graisses. Ajoute une salade de concombre et de menthe pour équilibrer avec de la fraîcheur."
+}

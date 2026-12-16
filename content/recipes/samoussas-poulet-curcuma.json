@@ -1,0 +1,82 @@
+{
+  "id": "samoussas-poulet-curcuma",
+  "titre": "Samoussas croustillants au poulet et curcuma",
+  "categorie": "Cuisine asiatique",
+  "themes": [
+    "asiatique"
+  ],
+  "saisons": "toutes",
+  "difficulte": 4,
+  "cout": 1,
+  "temps": "1h (dont 30 min de repos)",
+  "portions": 4,
+  "emoji": "🥟✨",
+  "ingredients": [
+    {
+      "nom": "feuilles de brick",
+      "quantite": "12",
+      "allergene": true
+    },
+    {
+      "nom": "blanc de poulet",
+      "quantite": "400 g",
+      "allergene": false
+    },
+    {
+      "nom": "oignon",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "curcuma en poudre",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "coriandre fraîche",
+      "quantite": "1 bouquet",
+      "allergene": false
+    },
+    {
+      "nom": "pâte de curry vert",
+      "quantite": "1 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "nuoc mam (sauce poisson)",
+      "quantite": "1 c. à café",
+      "allergene": true
+    },
+    {
+      "nom": "huile de friture",
+      "quantite": "1 L",
+      "allergene": false
+    },
+    {
+      "nom": "carotte râpée",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "vermicelles de riz",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "œuf",
+      "quantite": "1",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Faire tremper les vermicelles dans l’eau chaude 5 min, puis égoutter et couper en petits morceaux.",
+    "Émincer finement le poulet, l’oignon et la coriandre. Dans une poêle, faire revenir l’oignon avec le curcuma, ajouter le poulet et cuire 5 min.",
+    "Ajouter la pâte de curry, le nuoc mam, les vermicelles et la carotte. Laisser refroidir.",
+    "Étaler une feuille de brick, badigeonner de blanc d’œuf, déposer 1 c. à soupe de farce au centre et replier en triangle. Coller les bords avec l’œuf.",
+    "Faire chauffer l’huile à 170°C (un morceau de pain doit dorer en 30 sec). Frire les samoussas 3-4 min jusqu’à ce qu’ils soient dorés.",
+    "Égoutter sur du papier absorbant et servir chaud avec une sauce au yaourt et à la menthe."
+  ],
+  "conseil": "Pour éviter que les samoussas ne s’ouvrent à la cuisson, bien serrer les bords et ne pas trop les garnir. Et surtout, ne pas surcharger la friteuse !",
+  "anecdote": "Les samoussas, originaires du Moyen-Orient, ont voyagé jusqu’en Asie du Sud-Est via les routes commerciales. En Inde, ils sont souvent servis avec du chutney à la menthe ou à la tamarinde.",
+  "equilibre": "Accompagnez de crudités (concombre, radis) pour équilibrer avec des fibres. Évitez de les consommer trop souvent à cause de la friture."
+}

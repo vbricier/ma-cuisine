@@ -1,0 +1,86 @@
+{
+  "id": "saumon-lentilles-citron-confit",
+  "titre": "Saumon rôti aux lentilles corail, sauce citron confit et crème d’aneth",
+  "categorie": "Bistronomie",
+  "themes": [
+    "bistronomie",
+    "novatrice"
+  ],
+  "saisons": [
+    "printemps",
+    "été"
+  ],
+  "difficulte": 3,
+  "cout": 3,
+  "temps": "40 min",
+  "portions": 4,
+  "emoji": "🐟🍋",
+  "ingredients": [
+    {
+      "nom": "filets de saumon frais",
+      "quantite": "4 (environ 600 g)",
+      "allergene": true
+    },
+    {
+      "nom": "lentilles corail",
+      "quantite": "250 g",
+      "allergene": false
+    },
+    {
+      "nom": "citron confit",
+      "quantite": "1 (émincé finement)",
+      "allergene": false
+    },
+    {
+      "nom": "crème liquide entière",
+      "quantite": "150 ml",
+      "allergene": true
+    },
+    {
+      "nom": "aneth frais",
+      "quantite": "1 bouquet",
+      "allergene": false
+    },
+    {
+      "nom": "échalotes",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "bouillon de légumes",
+      "quantite": "500 ml",
+      "allergene": false
+    },
+    {
+      "nom": "beurre",
+      "quantite": "20 g",
+      "allergene": true
+    },
+    {
+      "nom": "huile de colza",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "vin blanc sec",
+      "quantite": "100 ml",
+      "allergene": false
+    },
+    {
+      "nom": "sel et poivre",
+      "quantite": "au goût",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Rince les lentilles corail. Dans une casserole, fais revenir les échalotes émincées dans 10 g de beurre. Ajoute les lentilles, le bouillon et porte à ébullition. Baisse le feu et laisse cuire 12-15 min jusqu’à ce qu’elles soient tendres. Égoutte.",
+    "Dans une poêle antiadhésive, fais chauffer l’huile de colza à feu moyen. Dépose les filets de saumon (peau vers le bas), sale et poivre. Cuis 4 min de chaque côté. Réserve au chaud.",
+    "Dans la même poêle, déglace avec le vin blanc, ajoute la crème liquide, le zeste et le citron confit émincé. Laisse réduire 3 min à feu doux.",
+    "Hache finement l’aneth, ajoute-en la moitié dans la sauce avec le reste de beurre. Mixe grossièrement la sauce au mixeur plongeant pour une texture onctueuse.",
+    "Incorpore les lentilles dans la sauce, mélange délicatement et laisse chauffer 2 min.",
+    "Dresse les lentilles dans des assiettes creuses, pose le saumon dessus et nappe de sauce. Parsème du reste d’aneth."
+  ],
+  "conseil": "Ne lave pas le saumon avant cuisson : ça enlève sa protection naturelle et peut le rendre sec. Et pour des lentilles bien croquantes, stoppe la cuisson dès qu’elles sont al dente !",
+  "anecdote": "Le citron confit, spécialité marocaine, était déjà utilisé au VIIIe siècle dans la cuisine andalouse. Les croisés l’ont rapporté en Europe, où il a séduit les cuisiniers pour son équilibre sucré-salé.",
+  "equilibre": "Ce plat est riche en oméga-3 (saumon) et en fibres (lentilles). Pour compléter, servez avec des haricots verts vapeur ou une salade de mesclun à l’huile de noix."
+}

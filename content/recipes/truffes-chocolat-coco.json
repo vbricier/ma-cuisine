@@ -1,0 +1,70 @@
+{
+  "id": "truffes-chocolat-coco",
+  "titre": "Truffes au chocolat et noix de coco râpée",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "fêtes",
+    "pâtisserie"
+  ],
+  "saisons": [
+    "hiver"
+  ],
+  "difficulte": 2,
+  "cout": 1,
+  "temps": "30 min (+ 2h de repos)",
+  "portions": 20,
+  "emoji": "✨🥥",
+  "ingredients": [
+    {
+      "nom": "chocolat noir 60%",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "crème fraîche liquide",
+      "quantite": "100 ml",
+      "allergene": true
+    },
+    {
+      "nom": "beurre doux",
+      "quantite": "30 g",
+      "allergene": true
+    },
+    {
+      "nom": "noix de coco râpée",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "sucre glace",
+      "quantite": "20 g",
+      "allergene": false
+    },
+    {
+      "nom": "extrait de vanille",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "cacao en poudre",
+      "quantite": "30 g",
+      "allergene": false
+    },
+    {
+      "nom": "sel",
+      "quantite": "1 pincée",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Faites fondre le chocolat cassé en morceaux avec la crème et le beurre au bain-marie, sans bouillir. Ajoutez la vanille et mélangez bien.",
+    "Laissez refroidir la ganache à température ambiante, puis placez-la au réfrigérateur pendant 2h pour qu’elle durcisse.",
+    "À l’aide d’une cuillère à café, formez des petites boules avec la ganache. Roulez-les rapidement entre vos paumes pour les lisser (elles fondent vite !).",
+    "Roulez les truffes dans la noix de coco râpée pour les enrober uniformément. Pour varier, saupoudrez certaines de cacao en poudre.",
+    "Placez les truffes sur une assiette recouverte de papier sulfurisé et laissez-les reposer 30 min au frigo avant dégustation.",
+    "Conservez dans une boîte hermétique au réfrigérateur jusqu’à 5 jours."
+  ],
+  "conseil": "Si la ganache est trop liquide pour former les boules, remplace le frigo par 30 min au congélateur. Évite de les manipuler trop longtemps avec les mains pour ne pas les faire fondre !",
+  "anecdote": "Le nom 'truffe' vient de leur ressemblance avec les champignons du même nom, très prisés en gastronomie. Les truffes en chocolat sont apparues en France au début du XXe siècle, inspirées par les confiseries suisses.",
+  "equilibre": "Accompagnez ces truffes d’un thé vert ou d’un café noir pour limiter l’apport sucré, et d’une poignée d’amandes pour les fibres."
+}

@@ -1,0 +1,78 @@
+{
+  "id": "sauce-rapide-echalote-vin-rouge",
+  "titre": "Sauce échalote au vin rouge et champignons, express",
+  "categorie": "Bistronomie",
+  "themes": [
+    "bistronomie",
+    "novatrice"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "20 min",
+  "portions": 4,
+  "emoji": "🍷🍄",
+  "ingredients": [
+    {
+      "nom": "échalotes",
+      "quantite": "4",
+      "allergene": false
+    },
+    {
+      "nom": "vin rouge (type Bordeaux)",
+      "quantite": "200 ml",
+      "allergene": false
+    },
+    {
+      "nom": "champignons de Paris",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "bouillon de bœuf",
+      "quantite": "100 ml",
+      "allergene": false
+    },
+    {
+      "nom": "beurre",
+      "quantite": "40 g",
+      "allergene": true
+    },
+    {
+      "nom": "crème fraîche épaisse",
+      "quantite": "50 ml",
+      "allergene": true
+    },
+    {
+      "nom": "moutarde à l’ancienne",
+      "quantite": "1 c. à café",
+      "allergene": true
+    },
+    {
+      "nom": "thym frais",
+      "quantite": "2 branches",
+      "allergene": false
+    },
+    {
+      "nom": "poivre noir",
+      "quantite": "au goût",
+      "allergene": false
+    },
+    {
+      "nom": "sel",
+      "quantite": "au goût",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Émince finement les échalotes et les champignons. Dans une casserole, fais fondre 20 g de beurre à feu moyen.",
+    "Ajoute les échalotes et fais-les suer 2 min sans coloration. Ajoute les champignons et le thym, puis laisse cuire 5 min en remuant.",
+    "Déglace avec le vin rouge et laisse réduire de moitié (environ 5 min).",
+    "Ajoute le bouillon de bœuf et laisse mijoter 5 min à feu doux.",
+    "Hors du feu, incorpore la crème fraîche et la moutarde. Monte la sauce au beurre restant en fouettant pour un effet brillant.",
+    "Poivre généreusement et ajuste l’assaisonnement."
+  ],
+  "conseil": "Pour une sauce ultra-lisse, mixe rapidement les champignons avant de les ajouter. Mais garde les échalotes entières pour le croquant !",
+  "anecdote": "La sauce échalote au vin rouge est une classique de la cuisine bourgeoise française, popularisée par Auguste Escoffier au début du XXe siècle. Elle accompagnait souvent les viandes rôties des grands banquets.",
+  "equilibre": "Idéale avec un pavé de rumsteck ou une escalope de veau. Ajoute une purée de céleri-rave et des haricots verts pour un repas équilibré en glucides et légumes."
+}

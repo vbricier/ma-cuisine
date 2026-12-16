@@ -1,0 +1,66 @@
+{
+  "id": "saltimbocca-veau-prosciutto",
+  "titre": "Saltimbocca alla Romana, l'explosion de saveurs",
+  "categorie": "Cuisine italienne",
+  "themes": [
+    "italienne"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 3,
+  "temps": "25 min",
+  "portions": 4,
+  "emoji": "🥩🧀",
+  "ingredients": [
+    {
+      "nom": "escalopes de veau fines",
+      "quantite": "8 pièces (environ 600 g)",
+      "allergene": false
+    },
+    {
+      "nom": "prosciutto crudo",
+      "quantite": "8 tranches",
+      "allergene": false
+    },
+    {
+      "nom": "feuilles de sauge fraîche",
+      "quantite": "16 pièces",
+      "allergene": false
+    },
+    {
+      "nom": "beurre",
+      "quantite": "60 g",
+      "allergene": true
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "3 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "vin blanc sec",
+      "quantite": "50 ml",
+      "allergene": false
+    },
+    {
+      "nom": "farine",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "sel et poivre",
+      "quantite": "au goût",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Étale les escalopes entre deux feuilles de film alimentaire et batte-les légèrement pour les amincir.",
+    "Dépose une feuille de sauge et une tranche de prosciutto sur chaque escalope. Roule et fixe avec une pique en bois.",
+    "Fais chauffer l’huile et 20 g de beurre dans une poêle à feu moyen. Fait dorer les saltimbocca 3-4 min de chaque côté. Réserve au chaud.",
+    "Dans la même poêle, verse le vin blanc et gratte les sucs. Ajoute le reste de beurre pour lier la sauce.",
+    "Retire les piques et nappe les saltimbocca avec la sauce avant de servir."
+  ],
+  "conseil": "Ne surcharge pas la poêle : cuisiner en plusieurs fois évitera que les escalopes ne rendent leur jus et ne cuisent à la vapeur.",
+  "anecdote": "Son nom signifie 'saute en bouche' en italien, car à l’origine, ces bouchées se dégustaient d’un seul coup… comme un bonbon ! Une spécialité romaine du début du XXe siècle.",
+  "equilibre": "Servez avec une purée de pommes de terre légère (lait écrémé) et des haricots verts pour un apport en glucides complexes et fibres."
+}

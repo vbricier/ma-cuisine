@@ -1,0 +1,72 @@
+{
+  "id": "soupe-minute-marmelade-orange",
+  "titre": "Soupe minute carotte-coco à la marmelade d’orange",
+  "categorie": "Entrée",
+  "themes": [
+    "francaise",
+    "confitures"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 1,
+  "cout": 1,
+  "temps": "20 min",
+  "portions": 4,
+  "emoji": "🥕🍊",
+  "ingredients": [
+    {
+      "nom": "carottes",
+      "quantite": "500 g",
+      "allergene": false
+    },
+    {
+      "nom": "oignon",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "lait de coco",
+      "quantite": "200 ml",
+      "allergene": false
+    },
+    {
+      "nom": "marmelade d’orange",
+      "quantite": "20 g",
+      "allergene": false
+    },
+    {
+      "nom": "bouillon de légumes",
+      "quantite": "500 ml",
+      "allergene": false
+    },
+    {
+      "nom": "huile d’olive",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "curcuma",
+      "quantite": "1 pincée",
+      "allergene": false
+    },
+    {
+      "nom": "sel et poivre",
+      "quantite": "au goût",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Épluche et coupe les carottes en rondelles. Émince l’oignon.",
+    "Dans une casserole, fais revenir l’oignon dans l’huile d’olive à feu doux 2 min.",
+    "Ajoute les carottes, le curcuma, sale et poivre. Mélange 1 min.",
+    "Verse le bouillon de légumes et porte à ébullition. Laisse cuire 12-15 min à feu moyen.",
+    "Mix la soupe jusqu’à obtenir une texture lisse.",
+    "Incorpore le lait de coco et la marmelade d’orange. Mélange bien.",
+    "Réchauffe 2 min à feu doux et sers chaud."
+  ],
+  "conseil": "Goûte avant de mixer : si les carottes sont encore croquantes, prolonge la cuisson. Une soupe trop liquide ? Ajoute une pomme de terre pour l’épaissir.",
+  "anecdote": "La marmelade d’orange, inventée au XVIIIe siècle en Écosse, était à l’origine un moyen de conserver les agrumes importés. Aujourd’hui, elle sublimé même nos soupes !",
+  "equilibre": "Accompagne d’une tranche de pain complet pour un apport en fibres et en glucides lents."
+}

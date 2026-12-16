@@ -1,0 +1,83 @@
+{
+  "id": "saute-de-porc-aux-pommes-et-cidre",
+  "titre": "Sauté de porc aux pommes et cidre, façon normande",
+  "categorie": "viandes",
+  "themes": [
+    "rapide",
+    "automne",
+    "hiver",
+    "plat complet"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "30 min",
+  "portions": 4,
+  "emoji": "🍎",
+  "ingredients": [
+    {
+      "nom": "escalopes de porc",
+      "quantite": "600 g",
+      "allergene": false
+    },
+    {
+      "nom": "pommes (type Golden)",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "cidre brut",
+      "quantite": "20 cl",
+      "allergene": false
+    },
+    {
+      "nom": "crème fraîche",
+      "quantite": "10 cl",
+      "allergene": true
+    },
+    {
+      "nom": "oignon",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "beurre",
+      "quantite": "30 g",
+      "allergene": true
+    },
+    {
+      "nom": "huile d’olive",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "thym",
+      "quantite": "1 branche",
+      "allergene": false
+    },
+    {
+      "nom": "sel",
+      "quantite": "à goût",
+      "allergene": false
+    },
+    {
+      "nom": "poivre",
+      "quantite": "à goût",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Épluche et coupe l’oignon en lamelles. Épluche et coupe les pommes en quartiers (sans retirer le cœur).",
+    "Dans une sauteuse, fais chauffer l’huile et 20 g de beurre. Fais revenir les escalopes 3 min de chaque côté à feu vif. Réserve.",
+    "Dans la même sauteuse, fais fondre le reste de beurre et ajoute l’oignon. Laisse suer 2 min.",
+    "Ajoute les pommes et le thym, puis déglace avec le cidre. Laisse réduire de moitié à feu moyen.",
+    "Remets les escalopes dans la sauteuse, ajoute la crème, sale et poivre. Laisse mijoter 5 min à feu doux.",
+    "Rectifie l’assaisonnement si besoin et sers chaud, accompagné de pommes de terre vapeur ou de riz basmati."
+  ],
+  "conseil": "Choisis un cidre sec pour éviter un goût trop sucré. Si la sauce est trop liquide, laisse réduire à feu doux sans couvrir. Évite de trop cuire les pommes pour qu’elles restent légèrement croquantes.",
+  "anecdote": "En Normandie, ce type de plat était traditionnellement préparé avec des pommes à cidre (comme la Bedan ou la Douce Moën) pour un goût plus acidulé. Les paysans utilisaient souvent du lard à la place du porc, plus accessible.",
+  "equilibre": "Le porc apporte des protéines et du fer, tandis que les pommes fournissent des fibres et des antioxydants. La crème et le cidre ajoutent des lipides et des glucides. Pour un repas équilibré, accompagne de légumes verts (haricots, épinards)."
+}

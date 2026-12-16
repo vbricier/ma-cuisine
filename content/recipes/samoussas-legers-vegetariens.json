@@ -1,0 +1,77 @@
+{
+  "id": "samoussas-legers-vegetariens",
+  "titre": "Samoussas croustillants aux légumes et curry",
+  "categorie": "Cuisine asiatique",
+  "themes": [
+    "asiatique"
+  ],
+  "saisons": "toutes",
+  "difficulte": 4,
+  "cout": 1,
+  "temps": "1h",
+  "portions": 4,
+  "emoji": "🥟✨",
+  "ingredients": [
+    {
+      "nom": "feuilles de brick",
+      "quantite": "12",
+      "allergene": true
+    },
+    {
+      "nom": "carottes",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "chou chinois",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "champignons de Paris",
+      "quantite": "150 g",
+      "allergene": false
+    },
+    {
+      "nom": "oignon nouveau",
+      "quantite": "3",
+      "allergene": false
+    },
+    {
+      "nom": "curry en poudre",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "sauce soja",
+      "quantite": "2 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "huile de tournesol",
+      "quantite": "500 ml (pour friture)",
+      "allergene": false
+    },
+    {
+      "nom": "coriandre fraîche",
+      "quantite": "10 g",
+      "allergene": false
+    },
+    {
+      "nom": "pâte de piment",
+      "quantite": "1 c. à café (optionnel)",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Émince finement les carottes, le chou, les champignons et les oignons. Hache la coriandre.",
+    "Dans une poêle, fais revenir les légumes avec un filet d’huile à feu moyen pendant 5-7 min. Ajoute le curry, la sauce soja et la pâte de piment. Laisse refroidir.",
+    "Étale une feuille de brick en forme de losange. Dépose 1 c. à soupe de farce au centre.",
+    "Replie la feuille en triangle en humectant les bords avec de l’eau pour les coller. Répète pour tous les samoussas.",
+    "Fais chauffer l’huile à 170°C (un morceau de pain doit dorer en 30 sec). Fais frire les samoussas par petites quantités 3-4 min jusqu’à ce qu’ils soient dorés.",
+    "Égoutte sur du papier absorbant et sers chaud avec une sauce au yaourt et à la menthe."
+  ],
+  "conseil": "Pour éviter que les feuilles de brick ne sèchent, couvre-les d’un torchon humide pendant que tu travailles. Et surtout, ne les remplis pas trop, sinon ils vont éclater à la friture !",
+  "anecdote": "Les samoussas viennent d’Asie centrale (Persie) et ont été popularisés en Inde avant de gagner toute l’Asie du Sud-Est. En Thaïlande, on les appelle 'samsa' et on les farcit souvent de viande et de noix de cajou.",
+  "equilibre": "Serre avec une salade de concombre et de tomates pour apporter de la fraîcheur et des vitamines. Les samoussas apportent des glucides (feuilles de brick) et des fibres (légumes)."
+}

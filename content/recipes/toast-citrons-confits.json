@@ -1,0 +1,63 @@
+{
+  "id": "toast-citrons-confits",
+  "titre": "Toasts apéritifs au fromage et citrons confits",
+  "categorie": "Apéritif",
+  "themes": [
+    "française",
+    "confitures"
+  ],
+  "saisons": "toutes",
+  "difficulte": 1,
+  "cout": 2,
+  "temps": "15 min",
+  "portions": 6,
+  "emoji": "🍋🧀",
+  "ingredients": [
+    {
+      "nom": "pain de campagne",
+      "quantite": "12 tranches fines",
+      "allergene": true
+    },
+    {
+      "nom": "citrons confits",
+      "quantite": "2 c. à soupe (hachés)",
+      "allergene": false
+    },
+    {
+      "nom": "comté râpé",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "beurre",
+      "quantite": "30 g",
+      "allergene": true
+    },
+    {
+      "nom": "miel",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "thym séché",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "poivre noir",
+      "quantite": "au goût",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffe le four à 180°C (thermostat 6).",
+    "Étale un peu de beurre sur chaque tranche de pain.",
+    "Saupoudre de comté râpé, puis ajoute quelques morceaux de citrons confits hachés.",
+    "Arrose d'un filet de miel et parsème de thym et de poivre.",
+    "Enfourne pour 8-10 min jusqu'à ce que le fromage soit fondu et légèrement doré.",
+    "Sors du four et laisse tiédir 2 min avant de servir."
+  ],
+  "conseil": "Évite de trop charger les toasts en fromage, sinon ils seront lourds à digérer. Une fine couche suffit pour un résultat gourmand !",
+  "anecdote": "Les citrons confits, spécialité marocaine, sont arrivés en France au XIXe siècle avec les échanges coloniaux. Ils sont aujourd'hui un ingrédient phare de la cuisine fusion méditerranéenne.",
+  "equilibre": "Ces toasts sont riches en calcium (comté) et en vitamine C (citrons confits). Pour équilibrer, propose des bâtonnets de légumes croquants (carottes, concombres) à côté."
+}
