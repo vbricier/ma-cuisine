@@ -391,6 +391,54 @@ function deSaison(r, s) {
 }
 
 // Carnet personnel : recettes sauvegardées + notes de l'utilisateur
+// ---------- Pedagogie : produits en jeu, idees de plats, pour la suite ----------
+function nomIngredient(i) { return typeof i === "string" ? i : (i && i.nom) || ""; }
+function normaliserTxt(s) {
+  return String(s || "").toLowerCase()
+    .replace(/[éèê]/g, "e").replace(/[àâ]/g, "a")
+    .replace(/[ô]/g, "o").replace(/[îï]/g, "i")
+    .replace(/[ûù]/g, "u").replace(/[ç]/g, "c");
+}
+function tousProduits() {
+  return CATEGORIES_PRODUIT.map(function (c) {
+    return (PRODUITS[c.id] || []).map(function (p) { return Object.assign({}, p, { cat: c }); });
+  }).reduce(function (a, b) { return a.concat(b); }, []).filter(function (p) { return p && p.nom; });
+}
+function produitsEnJeu(r) {
+  const texte = normaliserTxt((r.ingredients || []).map(nomIngredient).join(" | "));
+  return tousProduits().filter(function (p) {
+    return (p.mots || []).some(function (m) { return texte.indexOf(normaliserTxt(m)) !== -1; });
+  });
+}
+function recettesAvecProduit(p) {
+  const mots = (p.mots || []).map(normaliserTxt);
+  if (!mots.length) return [];
+  return RECETTES.filter(function (r) {
+    return (r.ingredients || []).some(function (i) {
+      return mots.some(function (m) { return normaliserTxt(nomIngredient(i)).indexOf(m) !== -1; });
+    });
+  });
+}
+function pourLaSuite(r) {
+  const prem = normaliserTxt(r.titre).split(" ")[0].replace(/[^a-z0-9]/g, "");
+  const connus = {};
+  (r.ingredients || []).forEach(function (i) {
+    connus[normaliserTxt(nomIngredient(i)).split("(")[0].trim()] = true;
+  });
+  return RECETTES
+    .filter(function (x) { return x.id !== r.id && !(prem.length >= 4 && normaliserTxt(x.titre).indexOf(prem) !== -1); })
+    .map(function (x) {
+      const partages = (x.ingredients || []).filter(function (i) { return connus[normaliserTxt(nomIngredient(i)).split("(")[0].trim()]; });
+      let s = partages.length * 3;
+      s += (x.themes || []).filter(function (th) { return (r.themes || []).indexOf(th) !== -1; }).length * 2;
+      if (x.difficulte === r.difficulte || x.difficulte === r.difficulte + 1) s += 1;
+      return { x: x, s: s, partages: partages.length };
+    })
+    .filter(function (o) { return o.s >= 2; })
+    .sort(function (a, b) { return b.s - a.s; })
+    .slice(0, 3);
+}
+
 function saveFavoris(f) {
   try { localStorage.setItem("ma-cuisine-favoris", JSON.stringify(f)); } catch (e) {}
 }
@@ -926,7 +974,7 @@ function Quiz({ cours, onRetour }) {
 }
 
 // ---------- Marché : carte produit swipable ----------
-function CarteProduit({ produit, onSuivant, onPrecedent }) {
+function CarteProduit({ produit, onSuivant, onPrecedent, recettes, onOuvrirRecette }) {
   const [dx, setDx] = React.useState(0);
   const [suivi, setSuivi] = React.useState(false);
   const debut = React.useRef(0);
@@ -955,6 +1003,20 @@ function CarteProduit({ produit, onSuivant, onPrecedent }) {
             </div>
           </div>
         ))}
+        {recettes && recettes.length > 0 && (
+          <div className="pt-3 border-t border-stone-100">
+            <div className="text-[10px] uppercase tracking-wide text-stone-400 font-semibold mb-2 mt-2">🍝 Idées de plats avec ce produit</div>
+            <div className="space-y-2">
+              {recettes.map(rc => (
+                <button key={rc.id} onClick={() => onOuvrirRecette(rc.id)}
+                  className="w-full text-left px-3 py-2.5 rounded-xl bg-amber-50 border border-amber-100 text-sm font-medium text-amber-900 active:scale-[0.98] transition">
+                  {(rc.emoji || "🍳")} {rc.titre}
+                  <span className="block text-xs font-normal text-amber-700">{rc.temps} · {rc.categorie}</span>
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
       </div>
     </div>
   );
@@ -1397,6 +1459,42 @@ function App() {
               ))}
             </div>
           </div>
+          {produitsEnJeu(r).length > 0 && (
+            <div className="bg-white rounded-2xl p-4 shadow-sm border border-stone-100">
+              <h3 className="font-semibold text-stone-800 mb-1">🧠 Les produits en jeu</h3>
+              <p className="text-xs text-stone-400 mb-3">D'où vient ce que tu cuisines, et avec quoi le marier</p>
+              <div className="space-y-3">
+                {produitsEnJeu(r).map(p => (
+                  <div key={p.nom} className="flex gap-3 text-sm">
+                    <span className="text-2xl shrink-0">{p.emoji}</span>
+                    <div>
+                      <div className="font-medium text-stone-800">{p.nom}</div>
+                      <p className="text-stone-600 leading-snug">🌍 {p.provenance}</p>
+                      <p className="text-stone-500 leading-snug text-xs mt-0.5">🍂 {p.saison} · 🤝 S'accorde avec : {p.accords}</p>
+                      <p className="text-stone-500 leading-snug text-xs mt-0.5">💡 {p.info}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+          {pourLaSuite(r).length > 0 && (
+            <div className="bg-white rounded-2xl p-4 shadow-sm border border-stone-100" style={{ borderLeft: "4px solid #f59e0b" }}>
+              <h3 className="font-semibold text-amber-800 mb-1">🎓 Pour la suite : entraîne-toi</h3>
+              <p className="text-xs text-stone-400 mb-3">Un ingrédient familier + une nouvelle difficulté = tu progresses sans t'en rendre compte</p>
+              <div className="space-y-2">
+                {pourLaSuite(r).map(o => (
+                  <button key={o.x.id} onClick={() => { setRecetteOuverte(o.x); setPasAPas(null); window.scrollTo(0, 0); }}
+                    className="w-full text-left px-3 py-2.5 rounded-xl bg-stone-50 border border-stone-100 text-sm active:scale-[0.98] transition">
+                    <span className="font-medium text-stone-800">{(o.x.emoji || "🍳")} {o.x.titre}</span>
+                    <span className="block text-xs text-stone-500">
+                      {o.partages > 0 ? "Réutilise " + o.partages + " ingrédient" + (o.partages > 1 ? "s" : "") + " que tu connais déjà" : "Même univers de goûts"} · {o.x.temps}
+                    </span>
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
           <div className="bg-white rounded-2xl p-4 shadow-sm border border-emerald-100" style={{ borderLeft: "4px solid #10b981" }}>
             <h3 className="font-semibold text-emerald-800 mb-3">📝 J'ai testé cette recette</h3>
             <div className="flex items-center gap-1.5 mb-4">
@@ -1691,6 +1789,8 @@ function App() {
             </p>
             <CarteProduit
               produit={produitsJour[idxProduit % produitsJour.length]}
+              recettes={recettesAvecProduit(produitsJour[idxProduit % produitsJour.length]).slice(0, 3)}
+              onOuvrirRecette={id => setRecetteOuverte(RECETTES.find(r => r.id === id))}
               onSuivant={() => setIdxProduit(i => (i + 1) % produitsJour.length)}
               onPrecedent={() => setIdxProduit(i => (i + produitsJour.length - 1) % produitsJour.length)}
             />
