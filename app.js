@@ -1,3 +1,5 @@
+window.__etat = "code de l app execute";
+
 // ============================================================
 // Données de démonstration (à terme : content/recipes/ en JSON)
 // ============================================================
@@ -1070,6 +1072,7 @@ function App() {
 
   React.useEffect(() => {
     (async () => {
+      window.__etat = "effet demarrage, chargement des recettes";
       const p = loadProfil();
       if (p) setProfil({ ...p, themes: p.themes || [], budget: p.budget || 1 });
       setFavoris(loadFavoris());
@@ -1105,6 +1108,7 @@ function App() {
       window.__appDemarree = true;
       setCharge(true);
       setRafraichir(r => r + 1);
+      window.__etat = "recettes pretes (" + RECETTES.length + ")";
       // Cours et produits en arrière-plan, sans bloquer l'affichage
       try {
         const coursCharges = await avecDelai(chargerCours(), 12000);
@@ -1839,4 +1843,5 @@ function App() {
 }
 
 
+window.__etat = "rendu lance";
 ReactDOM.createRoot(document.getElementById("root")).render(<App />);
