@@ -7,5 +7,8 @@
   "saison": "Toute l'année (fraîche de mai à septembre)",
   "cuisson": "Toujours fondue doucement 3 min, jamais colorée : elle devient amère",
   "accords": "Les sauces (béarnaise, bordelaise), les vinaigrettes, la viande blanche, les œufs",
-  "info": "L'échalote est un hybride entre l'oignon et l'ail, apparu en Asie centrale. Sa saveur plus fine que l'oignon lui a valu d'être réservée aux grandes cuisines."
+  "info": "L'échalote est un hybride entre l'oignon et l'ail, apparu en Asie centrale. Sa saveur plus fine que l'oignon lui a valu d'être réservée aux grandes cuisines.",
+  "mots": [
+    "echalote"
+  ]
 }

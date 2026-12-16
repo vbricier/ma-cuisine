@@ -7,5 +7,8 @@
   "saison": "Toute l'année (feuilles séchées au sommet de leur parfum après 2 semaines)",
   "cuisson": "Toujours en cuisson longue : braisé, mijoté, dans le bouillon",
   "accords": "Le pot-au-feu, la daube, les légumes racines, le bouquet garni",
-  "info": "Le laurier est le seul aromate qui gagne à être séché : ses feuilles fraîches contiennent des composés amers qui disparaissent en quelques semaines de séchage."
+  "info": "Le laurier est le seul aromate qui gagne à être séché : ses feuilles fraîches contiennent des composés amers qui disparaissent en quelques semaines de séchage.",
+  "mots": [
+    "laurier"
+  ]
 }

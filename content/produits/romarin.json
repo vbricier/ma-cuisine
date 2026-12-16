@@ -7,5 +7,8 @@
   "saison": "Toute l'année",
   "cuisson": "Supporte la cuisson longue : une branche dans la cocotte, au four ou sur la braise",
   "accords": "L'agneau, le porc, les pommes de terre rôties, la pizza maison",
-  "info": "Le romarin brûle dans la cheminée un parfum méditerranéen : c'est aussi un conservateur naturel, utilisé depuis l'Antiquité pour embaumer les viandes."
+  "info": "Le romarin brûle dans la cheminée un parfum méditerranéen : c'est aussi un conservateur naturel, utilisé depuis l'Antiquité pour embaumer les viandes.",
+  "mots": [
+    "romarin"
+  ]
 }

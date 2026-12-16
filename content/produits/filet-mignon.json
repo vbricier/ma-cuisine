@@ -7,5 +7,9 @@
   "saison": "Toute l'année",
   "cuisson": "Saisir 3 min sur toutes les faces puis 12 min à 180 °C au four : rosé à 60 °C",
   "accords": "La moutarde à l'ancienne, le miel, les champignons, le cidre",
-  "info": "Le filet mignon est le muscle le plus tendre du porc car il ne travaille pas. Chaque animal n'en offre que 600 g : c'est pour ça que la pièce est plus chère que le rôti."
+  "info": "Le filet mignon est le muscle le plus tendre du porc car il ne travaille pas. Chaque animal n'en offre que 600 g : c'est pour ça que la pièce est plus chère que le rôti.",
+  "mots": [
+    "filet mignon",
+    "filet-mignon"
+  ]
 }

@@ -7,5 +7,9 @@
   "saison": "Printemps (agneau de Pâques) et toute l'année pour les races rustiques",
   "cuisson": "Four à 180 °C, 20 min par 500 g, rosé à 55 °C à cœur. Repos 15 min obligatoire",
   "accords": "L'ail, le romarin, les flageolets, le jus de cuisson déglacé",
-  "info": "L'agneau des prés-salés du Mont-Saint-Michel broute l'herbe recouverte de sel par la marée : sa viande naturellement iodée a un goût unique, recherché depuis le Moyen Âge."
+  "info": "L'agneau des prés-salés du Mont-Saint-Michel broute l'herbe recouverte de sel par la marée : sa viande naturellement iodée a un goût unique, recherché depuis le Moyen Âge.",
+  "mots": [
+    "gigot",
+    "agneau"
+  ]
 }
