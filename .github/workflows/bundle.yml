@@ -25,7 +25,7 @@ jobs:
           for (const d of ['recipes', 'lessons', 'produits']) {
             const dir = 'content/' + d;
             if (!fs.existsSync(dir)) continue;
-            for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json'))) {
+            for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json') && !f.startsWith('_'))) {
               try { bundle[d][f.replace(/.json$/, '')] = JSON.parse(fs.readFileSync(dir + '/' + f, 'utf8')); } catch (e) { console.log('SKIP', f, e.message); }
             }
           }
