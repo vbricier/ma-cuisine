@@ -1,0 +1,71 @@
+{
+  "id": "cours-poissons",
+  "titre": "Poissons & fruits de mer : le guide ultime",
+  "emoji": "🐟",
+  "duree": "4 min",
+  "contenu": [
+    "Pour choisir un poisson frais, regarde ses yeux : ils doivent être brillants, bombés et transparents, comme s’il était encore en vie ! Des yeux ternes ou enfoncés ? Fuis !",
+    "L’odeur est ton allié : un bon poisson sent l’iode, la mer ou rien du tout. Une odeur d’ammoniaque ou trop forte ? C’est le signe qu’il commence à se dégrader.",
+    "Les branchies (ou ouïes) doivent être roses ou rouge vif, bien humides. Si elles sont grises, brunes ou sèches, le poisson n’est plus à son apogée.",
+    "La cuisson unilatérale (à la poêle) est parfaite pour les filets : peau croustillante côté poêle, moelleux à l’intérieur. Astuce : commence par la peau côté feu, sans toucher pendant 3-4 min !",
+    "La vapeur préserve tous les arômes et la texture délicate des poissons blancs (comme la dorade). 8-10 min dans un panier au-dessus d’eau bouillante, et hop, un repas sain et gourmand.",
+    "Pour les fruits de mer : les huîtres doivent être fermées (ou se refermer si tu les tapotes) et sentent bon l’océan. Les moules ? Jette celles qui restent ouvertes après cuisson ou qui ont une coquille cassée."
+  ],
+  "quiz": [
+    {
+      "question": "Quelle couleur doivent avoir les branchies d’un poisson frais ?",
+      "choix": [
+        "Grisâtre et sèche",
+        "Rose ou rouge vif",
+        "Jaune pâle",
+        "Noire"
+      ],
+      "reponse": 1,
+      "explication": "Des branchies roses ou rouge vif indiquent un poisson très frais, encore bien oxygéné."
+    },
+    {
+      "question": "Comment reconnaître une huître impropre à la consommation ?",
+      "choix": [
+        "Elle est ouverte et reste ouverte après un léger coup",
+        "Elle est fermée et sent l’iode",
+        "Sa coquille est lisse et brillante",
+        "Elle est lourde et froide"
+      ],
+      "reponse": 0,
+      "explication": "Une huître morte (ouverte et qui ne se referme pas) ou avec une odeur suspecte doit être jetée."
+    },
+    {
+      "question": "Quelle technique de cuisson préserve le mieux les nutriments du poisson ?",
+      "choix": [
+        "Friture",
+        "Grillade au charbon",
+        "Vapeur",
+        "Bouilli dans l’eau"
+      ],
+      "reponse": 2,
+      "explication": "La cuisson vapeur conserve les vitamines et minéraux, sans ajouter de matière grasse."
+    },
+    {
+      "question": "Pourquoi faut-il éviter un poisson aux yeux ternes ?",
+      "choix": [
+        "C’est un signe de congélation",
+        "Il a séché au soleil",
+        "Il n’est plus frais",
+        "Il a été pêché la nuit"
+      ],
+      "reponse": 2,
+      "explication": "Des yeux ternes ou enfoncés trahissent une perte de fraîcheur, souvent liée à un stockage trop long."
+    },
+    {
+      "question": "Que faire des moules qui restent ouvertes après cuisson ?",
+      "choix": [
+        "Les manger rapidement",
+        "Les refermer à la main",
+        "Les jeter",
+        "Les cuire plus longtemps"
+      ],
+      "reponse": 2,
+      "explication": "Une moule ouverte après cuisson est probablement morte avant la préparation : risque d’intoxication !"
+    }
+  ]
+}

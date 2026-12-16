@@ -1,0 +1,71 @@
+{
+  "id": "cours-epices",
+  "titre": "Le monde des épices : l'art de les dompter",
+  "emoji": "🌶️",
+  "duree": "4 min",
+  "contenu": [
+    "Les épices, c’est comme des super-héros en cuisine : elles transforment un plat basique en explosion de saveurs ! Voici celles à toujours avoir sous la main : **cannelle** (douceur chaude), **cumin** (terreux et noisetté), **coriandre** (fraîche et citronnée), **cardamome** (parfum floral et mentholé), **piment** (pour le piquant) et **curcuma** (couleur dorée et note légèrement amère).",
+    "Quand les ajouter ? **En début de cuisson** pour les épices entières (graines, bâtonnets) : elles libèrent leurs arômes lentement dans l’huile ou le liquide. **En fin de cuisson** pour les épices moulues (sauf curcuma et cumin, qui supportent la chaleur) : elles gardent leur fraîcheur et leur puissance. Exemple : le curry en poudre se met au début, mais le paprika fumé, on le saupoudre à la fin pour ne pas le brûler.",
+    "Torréfier, c’est magique ! Faire griller à sec (sans huile) des graines comme le cumin, la coriandre ou la moutarde dans une poêle **2-3 min à feu moyen** jusqu’à ce qu’elles sentent bon. ça réveille leurs huiles essentielles et donne plus de profondeur. Astuce : remue sans arrêt pour éviter qu’elles ne noircissent !",
+    "Moudre soi-même, c’est 1000 fois mieux que les épices en poudre du commerce (qui perdent leur goût au bout de 6 mois). Utilise un mortier, un moulin à café dédié ou un mixeur. **À faire juste avant utilisation** pour préserver les arômes. Pour les mélanges, torréfie d’abord les graines, puis broie-les ensemble.",
+    "Crée tes mélanges maison ! Voici 2 recettes express : **Ras el-hanout** (1 c.à.c de cumin + coriandre + cannelle + gingembre + cardamome + poivre) ou **Garam masala** (1 c.à.s de cardamome + clou de girofle + cannelle + poivre noir + noix de muscade). Conserve-les dans un bocal hermétique à l’abri de la lumière.",
+    "Petit bonus : pour tester la fraîcheur d’une épice, frotte-la entre tes doigts. Si ça sent fort, elle est bonne ! Sinon, direction la poubelle. Et n’oublie pas : les épices, c’est comme le parfum, **mieux vaut en mettre moins et goûter** que de gâcher un plat."
+  ],
+  "quiz": [
+    {
+      "question": "Quand faut-il ajouter le paprika fumé dans une recette ?",
+      "choix": [
+        "Au début de la cuisson pour qu’il infuse bien",
+        "À la fin de la cuisson pour préserver son arôme",
+        "Pendant la cuisson, mais seulement dans l’eau",
+        "On peut l’ajouter à n’importe quel moment"
+      ],
+      "reponse": 1,
+      "explication": "Le paprika fumé est sensible à la chaleur. Ajouté en fin de cuisson, il garde toute sa saveur et sa couleur."
+    },
+    {
+      "question": "Quelle épice parmi ces propositions se torréfie généralement avant d’être moulue ?",
+      "choix": [
+        "Le curcuma en poudre",
+        "Les graines de coriandre",
+        "Le piment de Cayenne",
+        "La cannelle en bâton"
+      ],
+      "reponse": 1,
+      "explication": "Les graines entières comme la coriandre ou le cumin se torréfient pour libérer leurs arômes avant d’être broyées."
+    },
+    {
+      "question": "Pourquoi faut-il moudre ses épices soi-même ?",
+      "choix": [
+        "Parce que c’est plus joli dans les photos",
+        "Pour éviter les additifs des épices industrielles",
+        "Car les épices moulues perdent leur puissance avec le temps",
+        "Parce que c’est une tradition ancestrale"
+      ],
+      "reponse": 2,
+      "explication": "Les épices moulues s’oxydent rapidement et perdent leurs arômes. Les moudre au dernier moment garantit une saveur optimale."
+    },
+    {
+      "question": "Quel mélange d’épices contient généralement de la cannelle, du cumin et de la coriandre ?",
+      "choix": [
+        "Le garam masala",
+        "Le ras el-hanout",
+        "Le mélange 4 épices",
+        "Le mélange mexicain"
+      ],
+      "reponse": 1,
+      "explication": "Le ras el-hanout est un mélange marocain complexe qui inclut souvent ces épices, parmi beaucoup d’autres."
+    },
+    {
+      "question": "Comment conserver tes mélanges d’épices maison ?",
+      "choix": [
+        "Dans un bocal transparent au soleil",
+        "Dans un sachet en plastique au frigo",
+        "Dans un bocal hermétique à l’abri de la lumière",
+        "Dans un saladier ouvert sur le plan de travail"
+      ],
+      "reponse": 2,
+      "explication": "La lumière, l’air et l’humidité sont les ennemis des épices. Un bocal hermétique dans un endroit sombre (comme un placard) les préserve."
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "cours-noel",
+  "titre": "Réussir ses fêtes : l'art d'organiser un repas mémorable",
+  "emoji": "🎄",
+  "duree": "4 min",
+  "contenu": [
+    "1️⃣ **Planifie ton menu à l'avance** : Choisis des plats qui se complètent (ex : entrée légère, plat riche, dessert fruité). Pense aux régimes spéciaux de tes invités et note tout sur une liste.",
+    "2️⃣ **Prépare ce qui peut l'être** : Les desserts (comme les tartes ou les mousses), les marinades ou les légumes épluchés peuvent être faits la veille. Ça te libère du temps le jour J !",
+    "3️⃣ **Ordre des plats : logique et rythme** : Commence par des entrées froides ou chaudes légères, enchaîne avec le plat principal (viande/poisson + accompagnements), puis fromages, et termine par un dessert. Prévois 20-30 min entre chaque service pour digérer.",
+    "4️⃣ **Dressage : soigne la présentation** : Utilise des assiettes adaptées, joue avec les couleurs (ex : vert des herbes, rouge des tomates) et ajoute des touches finales (sauces en zigzag, feuilles de basilic) au dernier moment.",
+    "5️⃣ **Gère le stress du jour J** : Sors les plats qui doivent être servis chauds au bon moment (four à 150°C pour garder au chaud), et désigne un·e ami·e pour t’aider à servir ou à remplir les verres.",
+    "6️⃣ **Les restes ? Transforme-les !** : Un rôti devient un hachis Parmentier, les légumes un velouté, et le fromage une quiche. Prépare des boîtes pour que tes invités repartent avec des doggy bags gourmands."
+  ],
+  "quiz": [
+    {
+      "question": "Quel est le premier plat à servir lors d’un repas de fête bien organisé ?",
+      "choix": [
+        "Le plat principal",
+        "L’entrée",
+        "Le dessert",
+        "Le fromage"
+      ],
+      "reponse": 1,
+      "explication": "L’entrée ouvre le repas et stimule l’appétit. Elle est souvent légère pour ne pas écraser les convives avant le plat principal."
+    },
+    {
+      "question": "Quelle astuce permet de gagner du temps le jour du repas ?",
+      "choix": [
+        "Préparer les desserts la veille",
+        "Cuire tout au dernier moment",
+        "Servir uniquement des plats froids",
+        "Faire livrer les plats"
+      ],
+      "reponse": 0,
+      "explication": "Les desserts (comme les tartes ou crèmes) se conservent bien au frigo et peuvent être faits à l’avance."
+    },
+    {
+      "question": "Pourquoi faut-il espacer les services de 20-30 min ?",
+      "choix": [
+        "Pour laisser le temps de discuter",
+        "Pour que les invités aient faim pour le dessert",
+        "Pour digérer et apprécier chaque plat",
+        "Pour éviter que la nourriture ne refroidisse"
+      ],
+      "reponse": 2,
+      "explication": "Cela permet aux convives de savourer chaque plat sans se presser et d’éviter la sensation de lourdeur."
+    },
+    {
+      "question": "Que faire des restes de viande du repas de fête ?",
+      "choix": [
+        "Les jeter",
+        "Les congeler tels quels",
+        "Les transformer en hachis Parmentier",
+        "Les donner aux animaux"
+      ],
+      "reponse": 2,
+      "explication": "Revisiter les restes en un nouveau plat (ex : hachis, sandwichs, salades) évite le gaspillage et ravit pour le lendemain !"
+    },
+    {
+      "question": "Quel détail de dressage peut sublimer une assiette ?",
+      "choix": [
+        "Utiliser des couleurs contrastées",
+        "Empiler tous les aliments au centre",
+        "Servir dans des bols en plastique",
+        "Ne pas mettre de sauce"
+      ],
+      "reponse": 0,
+      "explication": "Les contrastes de couleurs (ex : carottes orange + persil vert) rendent l’assiette plus appétissante et professionnelle."
+    }
+  ]
+}

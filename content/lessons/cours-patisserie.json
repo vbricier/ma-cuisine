@@ -1,0 +1,71 @@
+{
+  "id": "cours-patisserie",
+  "titre": "Les bases de la pâtisserie : pâtes, crèmes et précision",
+  "emoji": "🥖",
+  "duree": "4 min",
+  "contenu": [
+    "Pour réussir tes pâtes, commence par la **pâte sablée** : mélange farine, beurre froid coupé en dés et sucre glace. Le secret ? Ne pas trop travailler la pâte pour éviter qu’elle ne devienne élastique. Une fois prête, filmez-la et laisse-la reposer 1h au frigo.",
+    "La **pâte feuilletée** demande de la patience ! Étale ta détrempe (farine, eau, sel), enveloppe ton beurre dans un carré et réalise 6 tours simples (3 plis en 3). Entre chaque tour, repose 30 min au frigo. La température des ingrédients (beurre à 15-18°C) est cruciale pour éviter que le beurre ne fonde.",
+    "La **pâte à choux** se travaille à chaud : fais bouillir eau, beurre, sel et sucre, ajoute la farine d’un coup, puis dessèche la pâte à feu doux. Incorpore les œufs un à un jusqu’à obtenir une texture lisse et brillante. La cuisson à 180°C (four préchauffé) donne des choux bien gonflés !",
+    "Pour la **crème pâtissière**, porte ton lait à ébullition, verse-le sur tes œufs + sucre fouettés, puis remets le tout à cuire à feu moyen sans cesse de remuer. La température idéale pour les œufs ? À température ambiante pour éviter la coagulation brutale. Ajoute la maïzena ou la fécule en fin de cuisson pour un résultat onctueux.",
+    "La **crème au beurre** se monte au batteur : beurre pommade (20°C, mou mais pas fondu) + crème pâtissière refroidie. Fouette énergiquement pour incorporer de l’air. Astuce : si ta crème est trop liquide, place-la 10 min au frigo avant de reprendre le fouet.",
+    "Peser précisément, c’est la clé ! Utilise une balance de précision (au gramme près) et des ingrédients à température contrôlée. Par exemple, des œufs froids pèsent plus lourd que des œufs à température ambiante. Note aussi que 100g de farine tamisée ≠ 100g de farine non tamisée : tamise toujours pour éviter les grumeaux et doser juste."
+  ],
+  "quiz": [
+    {
+      "question": "Pourquoi faut-il utiliser du beurre froid pour la pâte sablée ?",
+      "choix": [
+        "Pour accélérer la cuisson",
+        "Pour éviter que la pâte ne devienne élastique",
+        "Pour donner une couleur dorée",
+        "Pour remplacer le sucre"
+      ],
+      "reponse": 1,
+      "explication": "Le beurre froid, coupé en dés, permet de limiter le développement du gluten (responsable de l'élasticité) et donne une texture friable à la pâte."
+    },
+    {
+      "question": "Combien de tours simples sont nécessaires pour un feuilletage classique ?",
+      "choix": [
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "reponse": 3,
+      "explication": "6 tours simples (3 plis en 3) créent 72 couches de pâte et beurre, essentiels pour un feuilletage aéré et croustillant."
+    },
+    {
+      "question": "À quelle température doit être le beurre pour une crème au beurre réussie ?",
+      "choix": [
+        "Sorti du frigo (5°C)",
+        "Pommade (20°C)",
+        "Fondu (30°C)",
+        "Congelé (-18°C)"
+      ],
+      "reponse": 1,
+      "explication": "Le beurre doit être à température pommade (20°C) pour incorporer parfaitement l’air et obtenir une crème légère et homogène."
+    },
+    {
+      "question": "Que se passe-t-il si tu utilises des œufs froids pour une crème pâtissière ?",
+      "choix": [
+        "La crème sera plus lisse",
+        "Risque de coagulation brutale",
+        "La cuisson sera plus rapide",
+        "La crème sera plus sucrée"
+      ],
+      "reponse": 1,
+      "explication": "Les œufs froids peuvent provoquer une coagulation brutale au contact du lait chaud, donnant une crème grumeleuse. Il faut les utiliser à température ambiante."
+    },
+    {
+      "question": "Pourquoi tamiser la farine avant de la peser ?",
+      "choix": [
+        "Pour la colorer",
+        "Pour éviter les grumeaux et doser précisément",
+        "Pour la rendre plus légère à la cuisson",
+        "Pour remplacer la levure"
+      ],
+      "reponse": 1,
+      "explication": "Tamiser aère la farine et élimine les grumeaux, ce qui permet un dosage plus précis et une texture homogène dans tes préparations."
+    }
+  ]
+}
