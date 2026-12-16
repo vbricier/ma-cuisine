@@ -391,6 +391,43 @@ function adapterQuantite(ing, facteur) {
   return val + (m[2] ? " " + m[2] : "");
 }
 
+// ---------- Parcours vers le plat de rêve ----------
+// Les mots du plat de rêve (ex : "soufflé au chocolat") orientent les recommandations
+// vers les recettes qui partagent ses techniques et ses ingrédients.
+function motsDuReve(platReve) {
+  const motsVides = ["avec", "pour", "dans", "une", "des", "mon", "ma", "au", "aux", "the", "and"];
+  return (platReve || "").toLowerCase()
+    .split(/[^a-zà-ÿ0-9]+/)
+    .filter(w => w.length > 3 && !motsVides.includes(w));
+}
+function scoreObjectif(r, platReve) {
+  const mots = motsDuReve(platReve);
+  if (!mots.length) return 0;
+  const texte = (r.titre + " " + r.ingredients.join(" ") + " " + r.etapes.join(" ") + " " + (r.conseil || "")).toLowerCase();
+  let s = 0;
+  mots.forEach(m => { if (texte.includes(m)) s += 2; });
+  return s;
+}
+
+// ---------- Pimp ta recette : des twists pour la rendre unique ----------
+function pimpRecette(r) {
+  const idees = [];
+  const ing = r.ingredients.join(" ").toLowerCase();
+  const ajoute = (titre, texte) => idees.push({ titre, texte });
+  if (ing.includes("chocolat")) ajoute("Pointe de fleur de sel", "Une pincée de fleur de sel sur le dessus juste avant de déguster : le sel amplifie les arômes du chocolat, c'est magique.");
+  if (ing.includes("pâtes") || ing.includes("spaghetti") || ing.includes("riz") || ing.includes("nouilles")) ajoute("Finition fromagère", "Un voile de parmesan ou pecorino fraîchement râpé + un tour de moulin à poivre, à table, jamais en cuisine.");
+  if (ing.includes("tomate")) ajoute("Herbes fraîches", "Quelques feuilles de basilic ciselées à la dernière minute : le parfum est décuplé, jamais cuit.");
+  if (ing.includes("poulet") || ing.includes("veau") || ing.includes("bœuf") || ing.includes("boeuf") || ing.includes("porc") || ing.includes("agneau")) ajoute("Zeste qui réveille", "Un zeste de citron non traité râpé en finition : l'acidité soulage les viandes rôties et braisées.");
+  if (ing.includes("poisson") || ing.includes("saumon") || ing.includes("cabillaud") || ing.includes("dorade") || ing.includes("sardine")) ajoute("Beurre noisette", "Une cuillère de beurre noisette (beurre cuit jusqu'à ce qu'il sente la noisette) + aneth, nappé sur le poisson au moment de servir.");
+  if (ing.includes("crème") || ing.includes("lait")) ajoute("Extrait de vanille", "Une goutte d'extrait de vanille dans la préparation lactée : personne ne saura dire pourquoi c'est si bon.");
+  if (ing.includes("œufs") || ing.includes("oeufs")) ajoute("Contraste croquant", "Ajoute des noisettes torréfiées concassées ou des graines de sésame : le contraste de texture transforme une texture uniforme en plat mémorable.");
+  if (ing.includes("champignons")) ajoute("Profondeur umami", "Une pointe de sauce soja ou une cuillère de parmesan en fin de cuisson : les champignons adorent le cinquième goût.");
+  if (ing.includes("courgette") || ing.includes("potimarron") || ing.includes("potiron") || ing.includes("légumes")) ajoute("Épice fumée", "Une pincée de paprika fumé ou de cumin en fin de cuisson : la note fumée donne de la personnalité aux légumes.");
+  ajoute("Ton twist signature", "Choisis TOI une touche signature : une cuillère de moutarde à l'ancienne, de miel, de vinaigre de Xères ou d'épice fumée. Un chef, c'est d'abord une signature : fais de cette recette la tienne.");
+  if (idees.length < 3) ajoute("Finition agrumes", "Un filet de jus de citron frais en toute dernière minute illumine presque tous les plats : c'est le secret des chefs.");
+  return idees.slice(0, 4);
+}
+
 function CarteRecette({ r, onOuvrir, exclu, saison, budget }) {
   const bloque = exclu && r.ingredients.some(i => exclu.some(a => i.toLowerCase().includes(a.toLowerCase())));
   const cher = budget !== undefined && r.cout > budget + 1;
@@ -929,6 +966,7 @@ function App() {
     if (r.cout <= (profil.budget ?? 1) + 1) s += 2;
     if (!(profil.exclusions || []).some(a => r.ingredients.some(i => i.toLowerCase().includes(a.toLowerCase())))) s += 1;
     if (r.difficulte <= (profil.niveau ?? 1) + 2) s += 1;
+    s += Math.min(scoreObjectif(r, profil.platReve || ""), 4);
     return s;
   };
   const saisonnieres = RECETTES
@@ -936,6 +974,13 @@ function App() {
     .sort((a, b) => scoreRecette(b) - scoreRecette(a));
   const poolJour = saisonnieres.slice(0, Math.min(3, saisonnieres.length));
   const recetteJour = poolJour[new Date().getDate() % poolJour.length];
+  const versObjectif = profil.platReve
+    ? RECETTES
+        .map(r => ({ r, s: scoreObjectif(r, profil.platReve) }))
+        .filter(x => x.s > 0 && x.r.id !== recetteJour?.id)
+        .sort((a, b) => b.s - a.s)
+        .slice(0, 3)
+    : [];
   const scoreCours = COURS.map(c => ({ c, s: loadQuizScore(c.id) }));
   const nbQuizFaits = scoreCours.filter(x => x.s !== null).length;
 
@@ -988,6 +1033,17 @@ function App() {
           <div className="bg-amber-50 rounded-2xl p-4 border border-amber-100">
             <h3 className="font-semibold text-amber-800 mb-2">🎯 Le conseil technique du chef</h3>
             <p className="text-sm text-stone-700">{r.conseil}</p>
+          </div>
+          <div className="bg-white rounded-2xl p-4 shadow-sm border border-fuchsia-100" style={{ borderLeft: "4px solid #d946ef" }}>
+            <h3 className="font-semibold text-fuchsia-700 mb-3">✨ Pimp ta recette : rends-la unique</h3>
+            <div className="space-y-3">
+              {pimpRecette(r).map((idee, i) => (
+                <div key={i} className="text-sm">
+                  <div className="font-medium text-fuchsia-800">{idee.titre}</div>
+                  <p className="text-stone-600 leading-snug">{idee.texte}</p>
+                </div>
+              ))}
+            </div>
           </div>
           <div className="bg-white rounded-2xl p-4 shadow-sm border border-stone-100">
             <h3 className="font-semibold text-stone-800 mb-2">📖 Le savais-tu ?</h3>
@@ -1075,6 +1131,26 @@ function App() {
                 </div>
               </div>
             </section>
+
+            {/* Parcours vers le plat de rêve */}
+            {profil.platReve && versObjectif.length > 0 && (
+              <section>
+                <h2 className="font-semibold text-stone-800 mb-1">🎯 Des étapes vers « {profil.platReve} »</h2>
+                <p className="text-xs text-stone-400 mb-3">
+                  Ces recettes partagent techniques et ingrédients avec ton objectif : chaque réussite te rapproche du grand jour.
+                </p>
+                <div className="space-y-3">
+                  {versObjectif.map(({ r, s }, i) => (
+                    <div key={r.id} className="relative">
+                      <CarteRecette r={r} onOuvrir={setRecetteOuverte} exclu={profil.exclusions} saison={saison} budget={profil.budget} />
+                      <span className="absolute top-2 right-2 px-2 py-0.5 rounded-full bg-fuchsia-500 text-white text-[10px] font-bold">
+                        {i === 0 ? "★ LE PLUS PROCHE" : `Étape ${i + 1}`}
+                      </span>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            )}
 
             {/* J'ai dans mon frigo */}
             <FrigoSection frigo={frigo} setFrigo={setFrigo} onOuvrir={setRecetteOuverte} saison={saison} budget={profil.budget} />
