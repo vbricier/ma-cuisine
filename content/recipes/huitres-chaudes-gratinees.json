@@ -1,0 +1,75 @@
+{
+  "id": "huitres-chaudes-gratinees",
+  "titre": "Huîtres chaudes gratinées au sabayon de champagne",
+  "categorie": "Fêtes",
+  "themes": [
+    "fêtes",
+    "française"
+  ],
+  "saisons": [
+    "hiver"
+  ],
+  "difficulte": 3,
+  "cout": 3,
+  "temps": "30 min",
+  "portions": 4,
+  "emoji": "🦪",
+  "ingredients": [
+    {
+      "nom": "huîtres creuses (n°3 ou 4)",
+      "quantite": "12",
+      "allergene": true
+    },
+    {
+      "nom": "champagne brut",
+      "quantite": "10 cl",
+      "allergene": false
+    },
+    {
+      "nom": "jaunes d’œufs",
+      "quantite": "2",
+      "allergene": true
+    },
+    {
+      "nom": "beurre doux",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "crème fraîche épaisse",
+      "quantite": "10 cl",
+      "allergene": true
+    },
+    {
+      "nom": "échalotes",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "persil plat",
+      "quantite": "1 bouquet",
+      "allergene": false
+    },
+    {
+      "nom": "pain de mie",
+      "quantite": "4 tranches",
+      "allergene": true
+    },
+    {
+      "nom": "sel et poivre",
+      "quantite": "au goût",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Ouvrir les huîtres et les détacher de leur coquille. Réserver le jus dans un bol. Préchauffer le four à 200°C (th.6-7).",
+    "Faire revenir l’échalote émincée dans 20 g de beurre sans coloration. Ajouter le jus d’huîtres et réduire de moitié.",
+    "Hors du feu, incorporer le champagne, les jaunes d’œufs et la crème. Monter le sabayon au bain-marie en fouettant jusqu’à ce qu’il blanchisse et épaississe.",
+    "Incorporer le reste de beurre en morceaux pour lier la sauce. Saler et poivrer légèrement.",
+    "Disposer les huîtres dans leurs coquilles sur un lit de gros sel. Verser le sabayon et saupoudrer de chapelure de pain de mie.",
+    "Enfourner 5-7 min jusqu’à ce que le dessus soit doré. Parsemer de persil ciselé avant de servir."
+  ],
+  "conseil": "Ne fais pas cuire les huîtres trop longtemps, sinon elles deviennent caoutchouteuses. Et surtout, utilise un couteau à huîtres bien aiguisé pour éviter les accidents !",
+  "anecdote": "Les Romains étaient déjà friands d’huîtres, qu’ils consommaient crues avec du vinaigre et du poivre. En France, c’est sous Louis XIV que leur consommation s’est démocratisée, notamment à Cancale, où elles étaient servies aux rois.",
+  "equilibre": "Accompagnez de blinis légers (version complète) et d’une salade de pamplemousse pour apporter de la vitamine C et limiter l’acidité. Évitez les excès : 3 huîtres par personne suffisent pour un apéritif équilibré."
+}

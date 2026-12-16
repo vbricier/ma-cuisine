@@ -1,0 +1,80 @@
+{
+  "id": "katsu-curry-maison",
+  "titre": "Katsu Curry maison réconfortant",
+  "categorie": "plat principal",
+  "themes": [
+    "japonaise"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 4,
+  "cout": 3,
+  "temps": "1h15",
+  "portions": 4,
+  "emoji": "🍛🍗",
+  "ingredients": [
+    {
+      "nom": "escalopes de porc",
+      "quantite": "4",
+      "allergene": false
+    },
+    {
+      "nom": "farine",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "œufs",
+      "quantite": "2",
+      "allergene": true
+    },
+    {
+      "nom": "chapure de panko",
+      "quantite": "150 g",
+      "allergene": true
+    },
+    {
+      "nom": "oignons",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "carottes",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "pommes de terre",
+      "quantite": "300 g",
+      "allergene": false
+    },
+    {
+      "nom": "pâte de curry japonais",
+      "quantite": "100 g",
+      "allergene": false
+    },
+    {
+      "nom": "bouillon de légumes",
+      "quantite": "500 ml",
+      "allergene": false
+    },
+    {
+      "nom": "huile de friture",
+      "quantite": "500 ml",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Prépare le curry : fais revenir les oignons émincés dans une casserole avec un peu d’huile. Ajoute les carottes et pommes de terre coupées en dés, puis le bouillon. Porte à ébullition.",
+    "Ajoute la pâte de curry, mélange bien et laisse mijoter 20 min à feu doux en remuant de temps en temps.",
+    "Prépare le katsu : farine les escalopes, trempe-les dans l’œuf battu, puis roule-les dans la chapelure de panko en appuyant bien.",
+    "Fais chauffer l’huile à 180°C et fais frire les escalopes 4-5 min jusqu’à ce qu’elles soient dorées. Égoutte sur du papier absorbant.",
+    "Mixez légèrement le curry pour une texture plus lisse (optionnel).",
+    "Sers le curry dans des bols, pose une escalope panée dessus et découpe-la en morceaux avant de mélanger."
+  ],
+  "conseil": "Pour un katsu bien croustillant, laisse reposer les escalopes panées 10 min au frigo avant la friture. Et surtout, ne les entasse pas dans l’huile, sinon la température baisse et elles absorbent trop de gras !",
+  "anecdote": "Le katsu curry est une invention japonaise du 20ème siècle, inspirée des plats européens comme la cotellette et le curry indien. Il est devenu un classique des 'kissaten' (cafés japonais) dans les années 1930.",
+  "equilibre": "Accompagne de riz complet pour des fibres supplémentaires et d’une portion de chou rouge mariné pour des probiotiques. Un thé vert ou un mugicha (thé d’orge) pour digérer."
+}

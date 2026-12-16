@@ -1,0 +1,88 @@
+{
+  "id": "okonomiyaki-facile",
+  "titre": "Okonomiyaki croustillant aux crevettes et chou",
+  "categorie": "plat principal",
+  "themes": [
+    "japonaise"
+  ],
+  "saisons": "toutes",
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "40 min",
+  "portions": 4,
+  "emoji": "🥬🍤",
+  "ingredients": [
+    {
+      "nom": "farine de blé",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "chou blanc",
+      "quantite": "300 g",
+      "allergene": false
+    },
+    {
+      "nom": "crevettes décortiquées",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "œufs",
+      "quantite": "2",
+      "allergene": true
+    },
+    {
+      "nom": "dashi (bouillon japonais)",
+      "quantite": "100 ml",
+      "allergene": true
+    },
+    {
+      "nom": "sauce okonomiyaki",
+      "quantite": "100 ml",
+      "allergene": false
+    },
+    {
+      "nom": "mayonnaise",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "bonite séchée (katsuobushi)",
+      "quantite": "10 g",
+      "allergene": true
+    },
+    {
+      "nom": "huile végétale",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "gingembre râpé",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "ciboulette",
+      "quantite": "20 g",
+      "allergene": false
+    },
+    {
+      "nom": "piment en poudre (optionnel)",
+      "quantite": "1 pincée",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Dans un saladier, mélange la farine, le dashi et les œufs jusqu’à obtenir une pâte lisse.",
+    "Ajoute le chou émincé finement, les crevettes coupées en morceaux et le gingembre. Mélange bien.",
+    "Fais chauffer l’huile dans une poêle à feu moyen. Verse un quart du mélange et étale-le en forme de galette de 2 cm d’épaisseur.",
+    "Laisse cuire 5 min à couvert, puis retourne l’okonomiyaki à l’aide d’une assiette. Cuis encore 5 min.",
+    "Répète l’opération pour les 3 autres galettes.",
+    "Nappe de sauce okonomiyaki, de mayonnaise en zigzag, saupoudre de bonite et de ciboulette ciselée.",
+    "Sers immédiatement avec une pincée de piment si tu aimes les saveurs relevées."
+  ],
+  "conseil": "Ne pas trop presser la galette dans la poêle pour garder du moelleux à l’intérieur. Et surtout, ne pas oublier de retourner délicatement pour éviter que ça ne se casse !",
+  "anecdote": "L’okonomiyaki, littéralement 'grillé comme tu l’aimes', est né à Osaka au 16ème siècle sous forme de bouillie de sarrasin. Aujourd’hui, chaque région du Japon a sa version, avec des ingrédients locaux comme le fromage ou le porc !",
+  "equilibre": "Accompagne ce plat riche en glucides et protéines d’une salade de concombre et de carottes râpées pour un apport en fibres et en vitamines. Un thé vert complétera parfaitement le repas."
+}

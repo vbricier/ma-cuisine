@@ -1,0 +1,60 @@
+{
+  "id": "omelette-espagnole-pommes-de-terre-poivrons",
+  "titre": "Omelette espagnole aux pommes de terre et poivrons",
+  "categorie": "omelettes",
+  "themes": [
+    "rapide",
+    "familial",
+    "vegetarien"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 1,
+  "temps": "25 min",
+  "portions": 4,
+  "emoji": "🍳",
+  "ingredients": [
+    {
+      "nom": "œufs",
+      "quantite": "6",
+      "allergene": true
+    },
+    {
+      "nom": "pommes de terre",
+      "quantite": "4 moyennes",
+      "allergene": false
+    },
+    {
+      "nom": "poivrons (rouge et vert)",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "oignon",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "3 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "sel et poivre",
+      "quantite": "au goût",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Épluche et coupe les pommes de terre en petits dés.",
+    "Fais revenir l’oignon émincé et les poivrons en lamelles dans une poêle avec l’huile d’olive à feu moyen pendant 5 min.",
+    "Ajoute les pommes de terre, couvre et laisse cuire 10 min en remuant de temps en temps.",
+    "Bats les œufs en omelette avec sel et poivre.",
+    "Verse les œufs sur les légumes dans la poêle, mélange légèrement et laisse cuire à feu doux 5-7 min sans toucher.",
+    "Retourne l’omelette à l’aide d’une assiette ou d’un couvercle pour cuire l’autre côté 2-3 min.",
+    "Serve chaud, coupé en parts."
+  ],
+  "conseil": "Ne cuis pas les pommes de terre à feu trop fort, sinon elles vont brûler avant d’être tendres. Et n’oublie pas de bien saler l’omelette avant de la retourner !",
+  "anecdote": "L’omelette espagnole, ou 'tortilla de patatas', est un plat emblématique de l’Espagne. Elle serait née au XVIIIe siècle dans la région de Navarre, où les paysans l’auraient inventée pour utiliser les restes de pommes de terre et d’œufs.",
+  "equilibre": "Riche en protéines (œufs) et en fibres (légumes), cette omelette est un repas complet. Ajoute une salade verte pour plus de fraîcheur et d’équilibre."
+}

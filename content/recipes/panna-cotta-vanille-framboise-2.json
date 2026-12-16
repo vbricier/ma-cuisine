@@ -1,0 +1,69 @@
+{
+  "id": "panna-cotta-vanille-framboise-2",
+  "titre": "Panna Cotta Vanillée et Coulis de Framboise",
+  "categorie": "Cuisine italienne",
+  "themes": [
+    "italienne"
+  ],
+  "saisons": [
+    "printemps",
+    "été"
+  ],
+  "difficulte": 1,
+  "cout": 1,
+  "temps": "20 min (+ 4h de réfrigération)",
+  "portions": 4,
+  "emoji": "🍮🍓",
+  "ingredients": [
+    {
+      "nom": "crème fraîche épaisse",
+      "quantite": "400 ml",
+      "allergene": true
+    },
+    {
+      "nom": "lait entier",
+      "quantite": "100 ml",
+      "allergene": true
+    },
+    {
+      "nom": "sucre en poudre",
+      "quantite": "80 g",
+      "allergene": false
+    },
+    {
+      "nom": "gousse de vanille",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "feuilles de gélatine",
+      "quantite": "6 g (3 feuilles)",
+      "allergene": false
+    },
+    {
+      "nom": "framboises fraîches ou surgelées",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "jus de citron",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "sucre glace",
+      "quantite": "20 g",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Fais tremper la gélatine dans un bol d’eau froide pendant 10 min.",
+    "Dans une casserole, porte la crème, le lait, le sucre et les graines de vanille à ébullition. Hors du feu, ajoute la gélatine essorée et mélange jusqu’à dissolution complète.",
+    "Répartis la préparation dans 4 verrines ou moules à panna cotta. Laisse refroidir puis place au réfrigérateur pendant au moins 4h (idéalement une nuit).",
+    "Pour le coulis, mixe les framboises avec le sucre glace et le jus de citron. Passe au tamis pour éliminer les graines et réserve au frais.",
+    "Au moment de servir, démoule la panna cotta en passant le bord des verrines sous l’eau chaude si nécessaire. Nappe de coulis de framboise."
+  ],
+  "conseil": "Si tu utilises de la gélatine en poudre, respecte bien le dosage (2 g = 1 feuille). Et pour un démoulage parfait, huile légèrement les moules avant de verser la crème.",
+  "anecdote": "La panna cotta, dont le nom signifie 'crème cuite', est originaire du Piémont. Contrairement aux idées reçues, ce dessert n’est pas traditionnel en Italie avant les années 1960, où il a été popularisé par les restaurants milanais.",
+  "equilibre": "Ce dessert onctueux peut être allégé en remplaçant la crème par du fromage blanc 0%. Pour un apport en vitamines, ajoute des fruits frais (myrtilles, fraises) en plus du coulis."
+}

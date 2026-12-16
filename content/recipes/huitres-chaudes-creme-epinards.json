@@ -1,0 +1,81 @@
+{
+  "id": "huitres-chaudes-creme-epinards",
+  "titre": "Huîtres chaudes à la crème d’épinards et lardons",
+  "categorie": "Fetes",
+  "themes": [
+    "fetes",
+    "francaise"
+  ],
+  "saisons": [
+    "hiver"
+  ],
+  "difficulte": 2,
+  "cout": 3,
+  "temps": "25 min",
+  "portions": 4,
+  "emoji": "🦪🧈",
+  "ingredients": [
+    {
+      "nom": "huîtres fraîches (n°3 ou 4)",
+      "quantite": "12",
+      "allergene": true
+    },
+    {
+      "nom": "épinards frais",
+      "quantite": "300 g",
+      "allergene": false
+    },
+    {
+      "nom": "lardons fumés",
+      "quantite": "150 g",
+      "allergene": false
+    },
+    {
+      "nom": "crème fraîche liquide",
+      "quantite": "20 cl",
+      "allergene": true
+    },
+    {
+      "nom": "échalote",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "beurre",
+      "quantite": "30 g",
+      "allergene": true
+    },
+    {
+      "nom": "muscade râpée",
+      "quantite": "1 pincée",
+      "allergene": false
+    },
+    {
+      "nom": "citron",
+      "quantite": "1/2",
+      "allergene": false
+    },
+    {
+      "nom": "persil frais",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "sel et poivre",
+      "quantite": "au goût",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Ouvre les huîtres en récupérant leur eau dans un bol. Filtre l’eau à travers un linge pour éliminer les impuretés. Réserve.",
+    "Dans une poêle, fais revenir l’échalote émincée dans 20 g de beurre. Ajoute les lardons et fais-les dorer.",
+    "Ajoute les épinards lavés et égouttés. Laisse cuire 5 min à feu moyen jusqu’à ce qu’ils réduisent. Sale légèrement, poivre et ajoute la muscade.",
+    "Incorpore la crème fraîche et laisse mijoter 3 min. Hors du feu, ajoute le jus des huîtres filtré.",
+    "Préchauffe le four à 200°C (th.7). Dépose une cuillère à café de la préparation dans chaque huître.",
+    "Ajoute un peu de beurre fondu sur chaque huître et enfourne 8-10 min jusqu’à ce que les bords frémissent.",
+    "Parsème de persil ciselé et serve immédiatement avec un quart de citron."
+  ],
+  "conseil": "Ne surcharge pas les huîtres : la garniture doit juste les napper. Et attention à ne pas les cuire trop longtemps, sinon elles deviennent caoutchouteuses !",
+  "anecdote": "Sous Louis XIV, les huîtres étaient déjà servies chaudes à la cour de Versailles, souvent nappées de sauce au vin blanc et aux échalotes. À l’époque, on les appelait les « perles de la mer ».",
+  "equilibre": "Accompagne d’une salade de mesclun avec une vinaigrette citronnée pour couper le gras. Un vin blanc sec comme un Muscadet sera parfait."
+}

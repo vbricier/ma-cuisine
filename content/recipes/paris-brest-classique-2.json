@@ -1,0 +1,67 @@
+{
+  "id": "paris-brest-classique-2",
+  "titre": "Paris-Brest revisité, la couronne croustillante",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "patisserie"
+  ],
+  "saisons": "toutes",
+  "difficulte": 4,
+  "cout": 2,
+  "temps": "2h30",
+  "portions": 6,
+  "emoji": "🥖🍯",
+  "ingredients": [
+    {
+      "nom": "pâte à choux",
+      "quantite": "250 g (farine, beurre, œufs, eau)",
+      "allergene": true
+    },
+    {
+      "nom": "beurre doux",
+      "quantite": "150 g",
+      "allergene": true
+    },
+    {
+      "nom": "sucre glace",
+      "quantite": "100 g",
+      "allergene": false
+    },
+    {
+      "nom": "praliné noisette",
+      "quantite": "120 g",
+      "allergene": true
+    },
+    {
+      "nom": "crème pâtissière",
+      "quantite": "300 g (lait, œufs, sucre, maïzena)",
+      "allergene": true
+    },
+    {
+      "nom": "amandes effilées",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "sel",
+      "quantite": "1 pincée",
+      "allergene": false
+    },
+    {
+      "nom": "vanille en gousse",
+      "quantite": "1",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffe ton four à 180°C (th.6). Étale la pâte à choux en couronne de 20 cm de diamètre sur une plaque avec papier cuisson. Enfourne 30-35 min jusqu’à ce qu’elle soit dorée et creuse à l’intérieur.",
+    "Laisse refroidir la couronne, puis coupe-la en deux horizontalement avec un couteau à scie.",
+    "Prépare la crème pâtissière : fais chauffer 250 ml de lait avec la vanille. Fouette 3 jaunes d’œufs + 50 g de sucre + 20 g de maïzena, verse le lait chaud dessus, puis remets à feu doux jusqu’à épaississement. Ajoute 50 g de beurre et le praliné. Laisse refroidir.",
+    "Monte la crème au batteur avec 50 g de beurre mou pour une texture onctueuse.",
+    "Garnis la base de la couronne avec la crème, replace le dessus. Saupoudre de sucre glace.",
+    "Dore les amandes effilées à sec dans une poêle, puis parsème-en le dessus. Réfrigère 1h avant dégustation."
+  ],
+  "conseil": "Ne perfore pas la pâte à choux pendant la cuisson, sinon elle ne gonflera pas ! Et pour éviter les grumeaux dans la crème, verse le lait chaud en filet tout en fouettant.",
+  "anecdote": "Créé en 1910 par le pâtissier Louis Durand pour la course cycliste Paris-Brest-Paris, ce gâteau en forme de roue de vélo rend hommage aux coureurs.",
+  "equilibre": "Accompagne ce dessert riche d’un thé vert ou d’un café noir pour équilibrer le sucre. Ajoute des fraises fraîches pour un apport en vitamine C."
+}

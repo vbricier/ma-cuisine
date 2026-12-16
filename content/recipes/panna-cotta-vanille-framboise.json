@@ -1,0 +1,70 @@
+{
+  "id": "panna-cotta-vanille-framboise",
+  "titre": "Panna Cotta à la vanille, douceur piémontaise",
+  "categorie": "Cuisine italienne",
+  "themes": [
+    "italienne"
+  ],
+  "saisons": [
+    "printemps",
+    "été"
+  ],
+  "difficulte": 1,
+  "cout": 2,
+  "temps": "20 min (+ 4h de réfrigération)",
+  "portions": 4,
+  "emoji": "🍮🍓",
+  "ingredients": [
+    {
+      "nom": "crème fraîche épaisse",
+      "quantite": "500 ml",
+      "allergene": true
+    },
+    {
+      "nom": "lait entier",
+      "quantite": "100 ml",
+      "allergene": true
+    },
+    {
+      "nom": "sucre en poudre",
+      "quantite": "80 g",
+      "allergene": false
+    },
+    {
+      "nom": "gousse de vanille",
+      "quantite": "1 pièce",
+      "allergene": false
+    },
+    {
+      "nom": "feuilles de gélatine",
+      "quantite": "6 g (3 feuilles)",
+      "allergene": false
+    },
+    {
+      "nom": "framboises fraîches",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "jus de citron",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "sirop de framboise (optionnel)",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Fais tremper la gélatine dans de l’eau froide pendant 10 min.",
+    "Dans une casserole, porte à ébullition la crème, le lait, le sucre et les graines de vanille (grattées de la gousse). Hors du feu, ajoute la gélatine essorée et remue jusqu’à dissolution.",
+    "Verse la préparation dans 4 moules à panna cotta (ou petits bols) et place au réfrigérateur pendant au moins 4h.",
+    "Prépare une compotée de framboises : écrase 150 g de framboises avec le jus de citron et le sirop. Passe au tamis pour enlever les graines.",
+    "Au moment de servir, démoule la panna cotta en passant un couteau autour des bords et en plongeant le moule 2 sec dans de l’eau chaude.",
+    "Nappe de compotée de framboises et décore avec les framboises entières restantes."
+  ],
+  "conseil": "Pour un démoulage parfait, huile légèrement les moules avant de verser la crème. Et surtout, ne bouge pas les desserts pendant la prise au frigo !",
+  "anecdote": "Inventée au Piémont au XIXe siècle, la panna cotta ('crème cuite') était à l’origine un dessert paysan, préparé avec les restes de crème après la fabrication du beurre.",
+  "equilibre": "Ce dessert riche en laitages peut être équilibré par une portion de fruits rouges frais en accompagnement, pour un apport en vitamine C et antioxydants."
+}

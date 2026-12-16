@@ -1,0 +1,73 @@
+{
+  "id": "okonomiyaki-legumes",
+  "titre": "Okonomiyaki végétarien gourmand",
+  "categorie": "plat principal",
+  "themes": [
+    "japonaise"
+  ],
+  "saisons": "toutes",
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "50 min",
+  "portions": 4,
+  "emoji": "🥬🍳",
+  "ingredients": [
+    {
+      "nom": "farine",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "chou blanc",
+      "quantite": "300 g",
+      "allergene": false
+    },
+    {
+      "nom": "carottes",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "œufs",
+      "quantite": "3",
+      "allergene": true
+    },
+    {
+      "nom": "sauce okonomiyaki",
+      "quantite": "100 ml",
+      "allergene": false
+    },
+    {
+      "nom": "mayonnaise japonaise",
+      "quantite": "4 cuillères à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "bonite séchée (katsuobushi)",
+      "quantite": "10 g",
+      "allergene": true
+    },
+    {
+      "nom": "algues séchées (nori)",
+      "quantite": "2 feuilles",
+      "allergene": false
+    },
+    {
+      "nom": "huile végétale",
+      "quantite": "3 cuillères à soupe",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Dans un saladier, mélange la farine avec 150 ml d’eau pour obtenir une pâte lisse.",
+    "Ajoute le chou émincé, les carottes râpées et les œufs battus. Mélange bien.",
+    "Fais chauffer l’huile dans une poêle à feu moyen et verse un quart de la préparation. Étale en forme de galette de 2 cm d’épaisseur.",
+    "Laisse cuire 5 min à feu moyen, puis retourne délicatement avec une spatule. Cuis 5 min de l’autre côté.",
+    "Badigeonne de sauce okonomiyaki, ajoute un filet de mayonnaise, parsème de bonite et d’algues nori coupées en lamelles.",
+    "Répète pour les 3 autres okonomiyaki.",
+    "Sers chaud avec des baguettes."
+  ],
+  "conseil": "Ne pas trop presser la galette pendant la cuisson, sinon elle sera dense ! Laisse la pâte reposer 2 min avant de retourner pour éviter qu’elle ne casse.",
+  "anecdote": "L’okonomiyaki, littéralement 'grillade à ta guise', est né dans la région d’Osaka au 16ème siècle comme plat des pauvres. Aujourd’hui, c’est un symbole de convivialité au Japon, souvent préparé à table.",
+  "equilibre": "Accompagne de une salade de chou cru et de concombre pour ajouter du croquant et des fibres. Un thé vert complétera avec des antioxydants."
+}

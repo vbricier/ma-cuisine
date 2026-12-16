@@ -1,0 +1,63 @@
+{
+  "id": "kouign-amann-breton",
+  "titre": "Kouign-amann, le trésor caramélisé de Bretagne",
+  "categorie": "Patisserie",
+  "themes": [
+    "patisserie"
+  ],
+  "saisons": "toutes",
+  "difficulte": 5,
+  "cout": 2,
+  "temps": "4h (dont 3h de repos)",
+  "portions": 8,
+  "emoji": "🧈🔥",
+  "ingredients": [
+    {
+      "nom": "farine T45",
+      "quantite": "250 g",
+      "allergene": true
+    },
+    {
+      "nom": "beurre doux AOP",
+      "quantite": "250 g",
+      "allergene": true
+    },
+    {
+      "nom": "sucre en poudre",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "sel",
+      "quantite": "10 g",
+      "allergene": false
+    },
+    {
+      "nom": "levure boulangère",
+      "quantite": "5 g",
+      "allergene": false
+    },
+    {
+      "nom": "eau tiède",
+      "quantite": "150 ml",
+      "allergene": false
+    },
+    {
+      "nom": "sucre glace",
+      "quantite": "50 g (pour saupoudrer)",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Dans un saladier, mélange farine, levure et 100 ml d’eau tiède. Pétris 5 min, couvre et laisse reposer 1h à température ambiante.",
+    "Étale la pâte en rectangle, place 50 g de beurre ramolli au centre et replie en enveloppe. Saupoudre de 50 g de sucre et de 2 g de sel. Laisse reposer 30 min au frigo.",
+    "Répète l’opération 3 fois (tournage) en incorporant à chaque fois 50 g de beurre, 50 g de sucre et 2 g de sel. Entre chaque tour, repose 30 min au frigo.",
+    "Étale la pâte en carré de 20 cm, saupoudre de 50 g de sucre et découpe en 8 carrés. Dépose-les dans un moule à manqué beurré et sucré.",
+    "Laisse lever 1h à température ambiante jusqu’à ce que les carrés doublent de volume.",
+    "Préchauffe le four à 180°C (th. 6). Enfourne 30-40 min jusqu’à ce que les kouigns soient dorés et caramélisés. Démoule tiède et laisse refroidir sur une grille.",
+    "Saupoudre de sucre glace avant de déguster."
+  ],
+  "conseil": "Le beurre doit être à la même température que la pâte (18-20°C) pour éviter qu’il ne perce la pâte pendant le tournage. Et surtout, ne pas hésiter sur le sucre : c’est lui qui crée la croûte caramel !",
+  "anecdote": "Originaire de Douarnenez en 1860, ce gâteau ('kouign' = gâteau, 'amann' = beurre en breton) était à l’origine une spécialité des boulangers qui utilisaient les restes de pâte à pain enrichie de beurre et de sucre.",
+  "equilibre": "Accompagnez d’un bol de fromage blanc 0% et de noix pour apporter des protéines et des oméga-3."
+}

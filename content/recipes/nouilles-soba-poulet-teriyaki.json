@@ -1,0 +1,81 @@
+{
+  "id": "nouilles-soba-poulet-teriyaki",
+  "titre": "Nouilles soba au poulet teriyaki et légumes croquants",
+  "categorie": "Cuisine asiatique",
+  "themes": [
+    "asiatique"
+  ],
+  "saisons": [
+    "printemps",
+    "été"
+  ],
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "25 min",
+  "portions": 4,
+  "emoji": "🍜🐔",
+  "ingredients": [
+    {
+      "nom": "nouilles soba",
+      "quantite": "300 g",
+      "allergene": true
+    },
+    {
+      "nom": "blanc de poulet",
+      "quantite": "400 g",
+      "allergene": false
+    },
+    {
+      "nom": "sauce teriyaki",
+      "quantite": "4 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "poivron rouge",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "brocoli",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "gingembre frais",
+      "quantite": "1 c. à café râpé",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "1 gousse",
+      "allergene": false
+    },
+    {
+      "nom": "huile de sésame",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "graines de sésame",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "ciboulette",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Faire cuire les nouilles soba dans l’eau bouillante salée 4-5 min selon les instructions. Égoutter et rincer à l’eau froide.",
+    "Couper le poulet en lamelles et les faire mariner avec 2 c. à soupe de sauce teriyaki, le gingembre et l’ail pendant 10 min.",
+    "Faire chauffer l’huile de sésame dans un wok à feu moyen, ajouter le poulet et le faire dorer 5-6 min.",
+    "Ajouter le poivron coupé en lamelles et le brocoli en fleurettes. Faire sauter 3 min.",
+    "Verser le reste de sauce teriyaki et bien enrober. Laisser cuire 2 min de plus.",
+    "Ajouter les nouilles soba et mélanger délicatement. Parsemer de graines de sésame et de ciboulette.",
+    "Servir immédiatement, éventuellement avec des baguettes."
+  ],
+  "conseil": "Ne fais pas trop cuire les soba : elles doivent rester al dente. Si tu les rince à l’eau froide après cuisson, ça stoppe la cuisson et elles gardent leur texture.",
+  "anecdote": "Les nouilles soba, à base de sarrasin, sont originaires du Japon. Le sarrasin, importé de Chine au VIIe siècle, était à l’origine cultivé pour ses graines avant de devenir un ingrédient phare de la pâte à nouilles.",
+  "equilibre": "Le poulet apporte des protéines maigres, les légumes des fibres et vitamines. Pour un repas complet, ajoute une soupe miso en entrée pour l’apport en probiotiques."
+}

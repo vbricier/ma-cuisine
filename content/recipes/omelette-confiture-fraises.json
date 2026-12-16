@@ -1,0 +1,63 @@
+{
+  "id": "omelette-confiture-fraises",
+  "titre": "Omelette baveuse à la confiture de fraises",
+  "categorie": "Plat principal",
+  "themes": [
+    "francaise",
+    "confitures"
+  ],
+  "saisons": "toutes",
+  "difficulte": 1,
+  "cout": 1,
+  "temps": "20 min",
+  "portions": 2,
+  "emoji": "🍳🍓",
+  "ingredients": [
+    {
+      "nom": "œufs",
+      "quantite": "4",
+      "allergene": true
+    },
+    {
+      "nom": "confiture de fraises",
+      "quantite": "30 g",
+      "allergene": false
+    },
+    {
+      "nom": "beurre",
+      "quantite": "20 g",
+      "allergene": true
+    },
+    {
+      "nom": "lait",
+      "quantite": "1 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "sel",
+      "quantite": "1 pincée",
+      "allergene": false
+    },
+    {
+      "nom": "poivre",
+      "quantite": "1 pincée",
+      "allergene": false
+    },
+    {
+      "nom": "pain de campagne",
+      "quantite": "2 tranches",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Bats les œufs en omelette avec le lait, le sel et le poivre.",
+    "Fais chauffer le beurre dans une poêle à feu moyen.",
+    "Verse les œufs battus et laisse cuire 2 min sans toucher.",
+    "Ajoute des petits points de confiture de fraises sur l’omelette.",
+    "Plie l’omelette en deux et laisse cuire 1 min de plus.",
+    "Sers immédiatement avec le pain grillé."
+  ],
+  "conseil": "Ne fais pas cuire trop fort, sinon l’omelette sera sèche. Garde le feu doux pour un cœur crémeux !",
+  "anecdote": "La confiture de fraises était déjà utilisée au Moyen Âge pour sucrer les plats salés, comme les viandes. Une touche d’originalité qui traverse les siècles !",
+  "equilibre": "Ajoute une salade verte avec une vinaigrette légère pour équilibrer avec des fibres."
+}

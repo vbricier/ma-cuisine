@@ -1,0 +1,71 @@
+{
+  "id": "omelette-aux-fines-herbes-et-fromage-de-chevre",
+  "titre": "Omelette moelleuse aux fines herbes et fromage de chèvre",
+  "categorie": "œufs",
+  "themes": [
+    "rapide",
+    "vegetarien",
+    "dejeuner",
+    "diner"
+  ],
+  "saisons": "toutes",
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "15 min",
+  "portions": 4,
+  "emoji": "🍳",
+  "ingredients": [
+    {
+      "nom": "œufs",
+      "quantite": "8",
+      "allergene": true
+    },
+    {
+      "nom": "fromage de chèvre frais",
+      "quantite": "150 g",
+      "allergene": true
+    },
+    {
+      "nom": "ciboulette",
+      "quantite": "1 c. à soupe hachée",
+      "allergene": false
+    },
+    {
+      "nom": "persil plat",
+      "quantite": "1 c. à soupe haché",
+      "allergene": false
+    },
+    {
+      "nom": "beurre",
+      "quantite": "30 g",
+      "allergene": true
+    },
+    {
+      "nom": "sel",
+      "quantite": "à goût",
+      "allergene": false
+    },
+    {
+      "nom": "poivre",
+      "quantite": "à goût",
+      "allergene": false
+    },
+    {
+      "nom": "lait",
+      "quantite": "2 c. à soupe",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Bats les œufs en omelette avec le lait, le sel et le poivre dans un saladier.",
+    "Ajoute la ciboulette et le persil hachés, puis mélange bien.",
+    "Fais fondre le beurre dans une poêle antiadhésive à feu moyen.",
+    "Verse la moitié du mélange d’œufs dans la poêle et laisse cuire 2 min sans toucher.",
+    "Émiette le fromage de chèvre sur une moitié de l’omelette, puis replie-la délicatement.",
+    "Répète l’opération avec le reste de mélange pour obtenir 2 omelettes.",
+    "Sers immédiatement, bien chaude, avec une salade verte."
+  ],
+  "conseil": "Ne fais pas cuire l’omelette à feu trop fort, sinon elle sera sèche. Utilise une poêle bien chaude mais pas brûlante pour un résultat moelleux.",
+  "anecdote": "En France, l’omelette est un classique des bistrots parisiens. La légende raconte que le général Napoléon, de passage dans une auberge, aurait exigé une omelette préparée avec tous les œufs disponibles… ce qui aurait donné naissance à l’omelette « aux fines herbes » pour masquer le goût des œufs moins frais !",
+  "equilibre": "Riche en protéines (œufs, fromage), cette omelette se marie parfaitement avec une salade verte pour un apport en fibres. Pense à varier les herbes pour des apports en vitamines (persil = vitamine C)."
+}

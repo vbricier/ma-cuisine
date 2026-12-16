@@ -1,0 +1,59 @@
+{
+  "id": "kouign-amann-tradition",
+  "titre": "Kouign-amann, le trésor beurré de Bretagne",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "patisserie"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 5,
+  "cout": 1,
+  "temps": "3h (dont repos)",
+  "portions": 4,
+  "emoji": "🧈🔥",
+  "ingredients": [
+    {
+      "nom": "farine T45",
+      "quantite": "250 g",
+      "allergene": true
+    },
+    {
+      "nom": "beurre doux AOP",
+      "quantite": "250 g",
+      "allergene": true
+    },
+    {
+      "nom": "sucre blanc",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "sel",
+      "quantite": "10 g",
+      "allergene": false
+    },
+    {
+      "nom": "levure boulangère fraîche",
+      "quantite": "10 g",
+      "allergene": false
+    },
+    {
+      "nom": "eau tiède",
+      "quantite": "150 ml",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Délaye la levure dans l’eau tiède avec 1 c. à soupe de sucre. Dans un saladier, mélange la farine, 100 g de sucre et le sel. Ajoute le mélange levure/eau et pétris 5 min jusqu’à obtenir une boule lisse. Couvre d’un torchon et laisse reposer 1h à température ambiante.",
+    "Étale la pâte en rectangle de 20x40 cm. Place 125 g de beurre mou au centre, replie les bords pour l’envelopper. Saupoudre de 50 g de sucre. Étale à nouveau en rectangle, plie en 3 (comme une lettre), tour de 90° et répète l’opération 2 fois (tours simples). Place au frigo 30 min.",
+    "Répète l’étape du tourage (étalage + pliage) avec le reste de beurre et de sucre, en faisant 2 tours supplémentaires. Réfrigère 1h.",
+    "Préchauffe le four à 180°C (th.6). Étale la pâte en carré de 20x20 cm, saupoudre généreusement de sucre (50 g) et découpe en 4 carrés. Dépose-les dans un moule à manqué beurré, en les espaçant (ils gonflent !).",
+    "Enfourne 30-40 min jusqu’à ce que les kouigns soient dorés et caramélisés. Sors-les dès qu’ils sont cuits pour éviter qu’ils ne durcissent."
+  ],
+  "conseil": "Ne lésine pas sur le beurre : c’est lui qui donne ce moelleux légendaire ! Et pour éviter que le sucre ne brûle, surveille la cuisson à partir de 25 min. Si tu n’as pas de levure fraîche, utilise 5 g de levure sèche.",
+  "anecdote": "Originaire de Douarnenez en Bretagne, le kouign-amann (qui signifie 'gâteau au beurre' en breton) est né en 1860. À l’époque, le beurre était si cher qu’il était réservé aux fêtes. Aujourd’hui, c’est un symbole de la région !",
+  "equilibre": "Déguste-le tiède avec un bol de compote de pommes sans sucre pour adoucir le côté sucré. Un yaourt nature en accompagnement apporte des protéines."
+}

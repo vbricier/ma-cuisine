@@ -1,0 +1,75 @@
+{
+  "id": "gratin-dauphinois-traditionnel",
+  "titre": "Gratin dauphinois : le réconfort en couche",
+  "categorie": "gratins",
+  "themes": [
+    "familial",
+    "hiver",
+    "accompagnement",
+    "plat unique"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "1h30 (dont 1h de cuisson)",
+  "portions": 4,
+  "emoji": "🧀",
+  "ingredients": [
+    {
+      "nom": "pommes de terre (type Charlotte)",
+      "quantite": "1,2 kg",
+      "allergene": false
+    },
+    {
+      "nom": "crème fraîche épaisse",
+      "quantite": "40 cl",
+      "allergene": true
+    },
+    {
+      "nom": "lait entier",
+      "quantite": "20 cl",
+      "allergene": true
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "muscade râpée",
+      "quantite": "1 pincée",
+      "allergene": false
+    },
+    {
+      "nom": "fromage râpé (gruyère ou comté)",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "beurre",
+      "quantite": "20 g",
+      "allergene": true
+    },
+    {
+      "nom": "sel",
+      "quantite": "à goût",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffe le four à 180°C (th.6). Beurre généreusement un plat à gratin.",
+    "Épluche et coupe les pommes de terre en fines rondelles (3-4 mm) sans les rincer pour conserver l’amidon.",
+    "Frotte le plat avec les gousses d’ail coupées en deux, puis dispose une couche de pommes de terre en rosace.",
+    "Dans un saladier, mélange la crème, le lait, la muscade, du sel et un peu de poivre. Verse-en une partie sur les pommes de terre.",
+    "Répète les couches de pommes de terre et de mélange crème/lait jusqu’à épuisement, en terminant par une couche de pommes de terre.",
+    "Parsème de fromage râpé et de petits morceaux de beurre. Couvre de papier aluminium.",
+    "Enfourne pour 45 min, puis retire le papier et laisse dorer 20-25 min à 200°C.",
+    "Laisse reposer 10 min avant de servir pour que le gratin se tienne."
+  ],
+  "conseil": "Évite de superposer les pommes de terre à l’avance : elles noircissent à l’air libre. Pour un gratin encore plus onctueux, ajoute une noire de muscade supplémentaire dans la crème.",
+  "anecdote": "Originaire du Dauphiné (région alpine française), ce gratin était à l’origine préparé avec du sérum de lait caillé, un sous-produit de la fabrication du fromage. Aujourd’hui, la recette a évolué, mais son nom reste un hommage à ses racines montagnardes.",
+  "equilibre": "Riche en glucides (pommes de terre) et en lipides (crème, fromage), ce plat est énergétique. Associe-le à une salade de crudités (carottes râpées, endives) pour équilibrer avec des fibres et des vitamines."
+}

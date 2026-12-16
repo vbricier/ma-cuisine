@@ -1,0 +1,78 @@
+{
+  "id": "gratin-dauphinois-revisite-aux-cepes",
+  "titre": "Gratin dauphinois revisité aux cèpes et crème à l’ail",
+  "categorie": "Gratins",
+  "themes": [
+    "confort food",
+    "hiver",
+    "vegetarien",
+    "festif"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "1h15 (dont 1h de cuisson)",
+  "portions": 4,
+  "emoji": "🧀",
+  "ingredients": [
+    {
+      "nom": "pommes de terre",
+      "quantite": "1 kg (type Charlotte)",
+      "allergene": false
+    },
+    {
+      "nom": "cèpes frais ou séchés",
+      "quantite": "150 g",
+      "allergene": false
+    },
+    {
+      "nom": "crème fraîche épaisse",
+      "quantite": "40 cl",
+      "allergene": true
+    },
+    {
+      "nom": "lait entier",
+      "quantite": "20 cl",
+      "allergene": true
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "gruyère râpé",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "noix de muscade",
+      "quantite": "1 pincée",
+      "allergene": false
+    },
+    {
+      "nom": "beurre",
+      "quantite": "20 g",
+      "allergene": true
+    },
+    {
+      "nom": "sel & poivre",
+      "quantite": "au goût",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffe le four à 180°C. Beurre un plat à gratin.",
+    "Épluche et coupe les pommes de terre en fines rondelles. Fais revenir les cèpes émincés dans une poêle avec un peu de beurre et l’ail haché pendant 5 min.",
+    "Dans une casserole, fais chauffer la crème et le lait avec la muscade, le sel et le poivre. Hors du feu, ajoute les cèpes.",
+    "Dispose une couche de pommes de terre au fond du plat, verse un peu de crème aux cèpes, et répète jusqu’à épuisement en terminant par une couche de pommes de terre.",
+    "Recouvre de gruyère râpé et de quelques noix de beurre. Enfourne pour 1h à 180°C jusqu’à ce que le dessus soit bien doré.",
+    "Laisse reposer 10 min avant de servir pour que le gratin se tienne."
+  ],
+  "conseil": "Pour éviter que le gratin ne brûle, recouvre-le de papier aluminium les 30 premières minutes. Utilise des pommes de terre à chair ferme pour qu’elles ne se désagrègent pas.",
+  "anecdote": "Le gratin dauphinois, originaire de la région du Dauphiné, était à l’origine préparé sans fromage. La version avec du gruyère est une adaptation plus récente, inspirée des gratins savoyards.",
+  "equilibre": "Riche en glucides (pommes de terre) et en lipides (crème, fromage). À accompagner d’une salade verte pour équilibrer avec des fibres."
+}

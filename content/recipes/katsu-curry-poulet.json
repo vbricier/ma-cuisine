@@ -1,0 +1,86 @@
+{
+  "id": "katsu-curry-poulet",
+  "titre": "Katsu Curry au poulet croustillant",
+  "categorie": "plat principal",
+  "themes": [
+    "japonaise"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 4,
+  "cout": 2,
+  "temps": "1h15",
+  "portions": 4,
+  "emoji": "🍗🍛",
+  "ingredients": [
+    {
+      "nom": "blancs de poulet",
+      "quantite": "4",
+      "allergene": false
+    },
+    {
+      "nom": "farine",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "œufs",
+      "quantite": "2",
+      "allergene": true
+    },
+    {
+      "nom": "chapure de panko",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "oignon",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "carotte",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "pomme de terre",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "pâte de curry japonaise",
+      "quantite": "100 g",
+      "allergene": false
+    },
+    {
+      "nom": "bouillon de légumes",
+      "quantite": "500 ml",
+      "allergene": false
+    },
+    {
+      "nom": "huile végétale",
+      "quantite": "1 L (pour friture)",
+      "allergene": false
+    },
+    {
+      "nom": "miel",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Coupe les blancs de poulet en escalopes de 1,5 cm d’épaisseur. Assaisonne-les de sel et de poivre.",
+    "Passe chaque escalope dans la farine, puis dans l’œuf battu, et enfin dans la chapelure de panko en appuyant bien pour qu’elle adhère.",
+    "Fais chauffer l’huile à 170°C dans une casserole. Fais frire les escalopes 4-5 min jusqu’à ce qu’elles soient dorées. Égoutte sur du papier absorbant.",
+    "Dans une autre casserole, fais revenir l’oignon émincé, la carotte et la pomme de terre coupées en dés dans un peu d’huile pendant 5 min.",
+    "Ajoute la pâte de curry, mélange bien, puis verse le bouillon. Laisse mijoter 15 min à feu doux jusqu’à ce que les légumes soient tendres.",
+    "Ajoute le miel pour équilibrer les saveurs, puis mixe rapidement la sauce au mixeur plongeant pour une texture lisse.",
+    "Sers les escalopes de poulet panées avec la sauce curry bien chaude, accompagné de riz blanc."
+  ],
+  "conseil": "Ne surcharge pas la friteuse : pour un panko bien croustillant, fais frire les escalopes par petites quantités et maintiens la température de l’huile stable.",
+  "anecdote": "Le katsu curry est né au Japon à l’époque Meiji (fin 19e siècle), inspiré par les colons britanniques qui avaient apporté le curry indien. Les Japonais l’ont adapté avec leur technique de panure et des épices plus douces.",
+  "equilibre": "Pour allégé le repas, accompagne d’une salade de chou vert avec une vinaigrette au sésame. Le croustillant du poulet contraste parfaitement avec le moelleux des légumes dans la sauce."
+}

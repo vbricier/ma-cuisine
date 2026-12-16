@@ -1,0 +1,78 @@
+{
+  "id": "okonomiyaki-legumes-2",
+  "titre": "Okonomiyaki aux légumes et sauce umami",
+  "categorie": "plat principal",
+  "themes": [
+    "japonaise"
+  ],
+  "saisons": "toutes",
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "50 min",
+  "portions": 4,
+  "emoji": "🥬🍳",
+  "ingredients": [
+    {
+      "nom": "farine",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "chou blanc",
+      "quantite": "300 g",
+      "allergene": false
+    },
+    {
+      "nom": "carotte",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "oeufs",
+      "quantite": "2",
+      "allergene": true
+    },
+    {
+      "nom": "pousses de bambou (menma)",
+      "quantite": "100 g",
+      "allergene": false
+    },
+    {
+      "nom": "sauce okonomiyaki",
+      "quantite": "100 ml",
+      "allergene": false
+    },
+    {
+      "nom": "mayonnaise japonaise",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "bonite séchée (katsuobushi)",
+      "quantite": "10 g",
+      "allergene": true
+    },
+    {
+      "nom": "algues nori",
+      "quantite": "2 feuilles",
+      "allergene": false
+    },
+    {
+      "nom": "huile végétale",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Émince finement le chou et râpe la carotte. Mélange-les dans un saladier avec la farine, les œufs et les pousses de bambou égouttées.",
+    "Fais chauffer l’huile dans une poêle à feu moyen. Verse la moitié de la pâte et étale-la en forme de crêpe. Cuis 5 min sans toucher.",
+    "Retourne l’okonomiyaki à l’aide d’une spatule et cuis encore 5 min jusqu’à ce qu’il soit doré.",
+    "Répète avec le reste de pâte.",
+    "Nappe chaque okonomiyaki de sauce okonomiyaki, puis de mayonnaise en zigzag.",
+    "Parsème de bonite séchée et de lamelles d’algues nori coupées aux ciseaux.",
+    "Sers immédiatement, bien chaud."
+  ],
+  "conseil": "Ne surcharge pas la poêle : l’okonomiyaki doit cuire à cœur sans brûler. Et surtout, ne le retourne pas trop tôt, attends qu’il soit bien pris !",
+  "anecdote": "L’okonomiyaki, dont le nom signifie 'ce que tu aimes, grillé', est né à Osaka au 16e siècle comme plat pauvre à base de farine et de légumes. Aujourd’hui, chaque région du Japon a sa version !",
+  "equilibre": "Accompagne ce plat riche en glucides d’une salade de concombre et de radis marinés (sunomono) pour un apport en fibres et en fraîcheur."
+}
