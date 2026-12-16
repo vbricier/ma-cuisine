@@ -11,6 +11,27 @@
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <script>
+    // Diagnostic : remonter le vrai message d'erreur à l'écran
+    function montrerErreur(t) {
+      try {
+        var d = document.getElementById("debug-erreurs");
+        if (!d) return;
+        d.style.display = "block";
+        d.style.background = "#fef3c7";
+        d.style.color = "#92400e";
+        d.style.whiteSpace = "pre-wrap";
+        d.textContent = t;
+      } catch (x) {}
+    }
+    window.addEventListener("error", function (e) {
+      var f = e.target && e.target.src ? " (script " + String(e.target.src).split("/").pop() + " non charge)" : "";
+      montrerErreur("Erreur : " + (e.message || "inconnue") + (e.filename ? " (" + String(e.filename).split("/").pop() + ":" + e.lineno + ")" : "") + f);
+    });
+    window.addEventListener("unhandledrejection", function (e) {
+      montrerErreur("Promesse rejetee : " + ((e.reason && e.reason.message) || String(e.reason)));
+    });
+  </script>
+  <script>
     // Chargement des librairies avec repli CDN : jsDelivr puis unpkg
     (function () {
       var LIBS = [
@@ -103,7 +124,7 @@
       }
     }, 15000);
   </script>
-  <script type="text/babel" data-presets="react">
+  <script type="text/babel" data-presets="env,react">
 // ============================================================
 // Données de démonstration (à terme : content/recipes/ en JSON)
 // ============================================================
