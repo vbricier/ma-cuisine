@@ -35,8 +35,8 @@ const EMOJIS = {
 };
 
 // Listes intégrées : plus besoin de l'API GitHub (fiable même hors ligne du CDN d'API)
-const RECETTES_IDS = ["blanquette-veau","bo-bun-boeuf","boeuf-bourguignon","boeuf-gingembre","brioche-maison","burger-vegetarien","cacio-e-pepe","carbonara","cassoulet","cheeseburger-bistro","chili-vegetarien","chouquette-creme-patisserie","choux-creme","clafoutis-cerises","creme-brulee","croque-monsieur-bistro","curry-coco-poulet","curry-lentilles-corail","falafels-maison","far-breton","financiers-amande","fish-chips-maison","fondant-chocolat","galette-complete","gigot-agneau-romarin","gnocchi-sauce-tomate","gratin-dauphinois","gyoza-poulet","hachis-parmentier","houmous-maison","lasagnes-bolognaise","lasagnes-legumes","makis-saumon","moules-marinières","mousse-chocolat","nouilles-sautees-vegetables","oeufs-brouilles-cremeux","oeufs-mimosa","osso-buco-milanais","pad-thai","pain-campagne","panzanella","pates-pesto","pates-ricotta-courgette","pizza-margherita","poke-bowl-saumon","pot-au-feu","poulet-basquaise","poulet-karaage","quiche-lorraine","raclette-four","ratatouille","riz-cantonais","salade-chevre-chaud","salade-nicoise","saumon-unilaterale","souffle-fromage","soupe-a-loignon","steak-poivre","tarte-citron-meringuee","tarte-fine-tomate-chevre","tarte-pommes","tarte-salee-tomate-moutarde","tarte-tatin","tartiflette","tempura-legumes","tiramisu","veloute-potimarron","vitello-tonnato"];
-const COURS_IDS = ["cours-couteaux","cours-cuissons","cours-fromages","cours-oeufs","cours-riz-pates","cours-sucre","cours-vinaigrettes"];
+const RECETTES_IDS = ["aligot-aubrac-lozere","aligot-aveyronnais","aligot-aveyronnais-2","banh-mi-porc-grille","bibimbap-correen-equilibre","bibimbap-royal","blanquette-veau","bo-bun-boeuf","boeuf-bourguignon","boeuf-gingembre","boeuf-loc-lac-epice","boeuf-loc-lac-rapide","boeuf-loc-lac-rapide-2","brioche-maison","buche-noel-chocolat-noisette","buche-noel-chocolat-noisette-2","buche-noel-classique","buche-noel-classique-2","burger-vegetarien","cacio-e-pepe","carbonara","carottes-glacees-miel-sesame","cassoulet","chapon-roti-herbes-fines","cheeseburger-bistro","chili-vegetarien","chouquette-creme-patisserie","choux-creme","clafoutis-cerises","confit-canard-pommes-sarladaises","confit-de-canard-crispy","confit-de-canard-croustillant","coq-au-vin-rouge","coq-au-vin-tradition","coq-au-vin-traditionnel","creme-brulee","croque-monsieur-bistro","curry-coco-poulet","curry-lentilles-corail","curry-pois-chiches-coco","curry-pois-chiches-coco-2","curry-pois-chiches-epinards","dahl-cremeux-lentilles","dahl-cremeux-lentilles-coco","dahl-cremeux-lentilles-corail","dinde-aux-marrons","dinde-aux-marrons-festive","dinde-aux-marrons-reveillon","eclairs-chocolat-parfaits","eclairs-chocolat-parfaits-2","eclairs-chocolat-parfaits-3","falafels-maison","far-breton","financiers-amande","fish-chips-maison","focaccia-genovese-herbes","foie-gras-mi-cuit","foie-gras-mi-cuit-mais-facile","foie-gras-mi-cuit-maison","foie-gras-mi-cuit-maison-2","fondant-chocolat","galette-complete","galette-rois-framboise","galette-rois-frangipane-maison","gigot-agneau-romarin","gnocchi-sauce-tomate","gratin-dauphinois","gratin-dauphinois-revisite-aux-cepes","gratin-dauphinois-traditionnel","gyoza-poulet","hachis-parmentier","houmous-maison","huitres-chaudes-creme-epinards","huitres-chaudes-gratinees","katsu-curry-maison","katsu-curry-maisone","katsu-curry-poulet","kouign-amann-breton","kouign-amann-tradition","lasagnes-bolognaise","lasagnes-legumes","makis-saumon","moules-marinières","mousse-chocolat","nouilles-sautees-vegetables","nouilles-soba-poulet-teriyaki","oeufs-brouilles-cremeux","oeufs-mimosa","okonomiyaki-facile","okonomiyaki-legumes","okonomiyaki-legumes-2","okonomiyaki-maison","omelette-aux-fines-herbes-et-fromage-de-chevre","omelette-confiture-fraises","omelette-espagnole-pommes-de-terre-poivrons","osso-buco-milanais","pad-thai","pain-campagne","panna-cotta-vanille-framboise","panna-cotta-vanille-framboise-2","panzanella","paris-brest-classique","paris-brest-classique-2","paris-brest-classique-3","paris-brest-maison","pates-pesto","pates-ricotta-courgette","pizza-margherita","poke-bowl-saumon","pot-au-feu","poulet-basquaise","poulet-karaage","poulet-mijote-cidre-creme","poulet-mijote-cidre-epices","poulet-mijote-citron-confit","poulet-rotis-miel-citron-glaces","quesadilla-3-fromages","quesadilla-poulet-fromage","quiche-lorraine","raclette-four","ratatouille","risotto-champignons-creme-truffee","risotto-champignons-truffe-express","risotto-milanais-safran","risotto-milanais-safran-2","risotto-milanais-safran-3","risotto-milanais-safran-4","risotto-potimarron-cremeux","risotto-potimarron-noisette","riz-cantonais","riz-saute-thai-legumes","salade-chevre-chaud","salade-chutney-tomate","salade-escalope-chutney-tomate","salade-escalope-chutney-tomate-2","salade-nicoise","saltimbocca-veau-prosciutto","saltimbocca-veau-prosciutto-2","saltimbocca-veau-prosciutto-3","samoussas-legers-vegetariens","samoussas-legumes-croustillants","samoussas-poulet-curcuma","sauce-rapide-echalote-vin-rouge","saumon-glace-teriyaki-chou-noir","saumon-lentilles-citron-confit","saumon-unilaterale","saute-de-legumes-au-tofu-et-sauce-soja","saute-de-porc-aux-pommes-et-cidre","souffle-fromage","soupe-a-loignon","soupe-minute-marmelade-orange","steak-poivre","tarte-citron-meringuee","tarte-epinards-feta-pate-brisee","tarte-epinards-feta-pate-brisee-2","tarte-fine-tomate-chevre","tarte-pommes","tarte-salee-tomate-moutarde","tarte-tatin","tartiflette","tempura-legumes","tiramisu","toast-citrons-confits","toast-citrons-confits-marmelade","truffes-chocolat-coco","truffes-chocolat-noisette","truffes-chocolat-noix-coco","veloute-potimarron","vitello-tonnato"];
+const COURS_IDS = ["cours-couteaux","cours-cuissons","cours-epices","cours-fromages","cours-noel","cours-oeufs","cours-patisserie","cours-poissons","cours-riz-pates","cours-sucre","cours-vinaigrettes"];
 const PRODUITS_IDS = ["basilic","betterave","cabillaud","camembert","cantal","ciboulette","echalote","filet-mignon","gigot-agneau","laurier","menthe","poireau","romarin","sardine"];
 
 const RAW = "https://raw.githubusercontent.com/vbricier/ma-cuisine/main/content/";
@@ -58,7 +58,7 @@ async function chargerRecettes() {
   if (!ok.length) throw new Error("aucune recette chargee");
   return ok.map(r => ({
     ...r,
-    image: EMOJIS[r.id] || "🍽️",
+    image: EMOJIS[r.id] || r.emoji || "🍽️",
     ingredients: (r.ingredients || []).map(i => (typeof i === "string" ? i : i.quantite + " de " + i.nom)),
   }));
 }
@@ -353,6 +353,7 @@ const THEMES = [
   { id: "vegetarien", label: "🌱 Végétarien" },
   { id: "confitures", label: "🍯 Conserves & confitures" },
   { id: "streetfood", label: "🥙 Street food" },
+  { id: "fetes", label: "🎄 Fêtes de fin d'année" },
 ];
 const BUDGETS = ["Petit budget (€)", "Budget moyen (€€)", "Confort (€€€)"];
 const SAISONS = { printemps: "🌸", ete: "☀️", automne: "🍂", hiver: "❄️" };
@@ -495,7 +496,7 @@ function idsMenu(recettes, profil, saison, sem, tentative) {
 }
 const NIVEAUX = ["Grand débutant", "Quelques plats", "Intermédiaire", "Confirmé"];
 const ALIMENTS = ["Coriandre", "Poivron", "Aneth", "Aubergine", "Fruits de mer", "Lentilles", "Épinards", "Foie", "Chèvre", "Bleu", "Champignons", "Oignon cru", "Céleri", "Chou-fleur", "Betterave", "Sardines", "Maquereau", "Moutarde", "Curry", "Gingembre", "Café", "Chocolat noir", "Banane", "Poire", "Laurier", "Saucisse", "Agneau", "Veau", "Crevettes", "Tofu", "Noix de coco", "Miel", "Vinaigre", "Œufs à la coque"];
-const RYTHMES = ["Une recette par jour", "Un menu par semaine"];
+const RYTHMES = ["2 fois par jour", "Chaque jour", "5 fois par semaine", "2-3 fois par semaine", "Une fois par semaine"];
 
 // ============================================================
 // Sous-composants
@@ -1191,6 +1192,9 @@ function App() {
     ? Math.round((avisEtoiles.reduce((s, a) => s + a.etoiles, 0) / avisEtoiles.length) * 10) / 10
     : 0;
   const flamme = flammeActive();
+  const recettesFetes = RECETTES
+    .filter(r => (r.themes || []).includes("fetes"))
+    .sort((a, b) => scoreRecette(b) - scoreRecette(a));
 
   // ---------- Écran recette ----------
   if (recetteOuverte) {
@@ -1410,7 +1414,7 @@ function App() {
             {/* Recette du jour */}
             <section>
               <h2 className="font-semibold text-stone-800 mb-3 flex items-center gap-2">
-                🍳 {profil.rythme === 0 ? "Recette du jour" : "Recette de la semaine"} <span className="text-sm font-normal text-stone-400">{SAISONS[saison]} sélection de saison</span>
+                🍳 Ta recette du jour <span className="text-sm font-normal text-stone-400">{SAISONS[saison]} de saison · ton rythme : {RYTHMES[profil.rythme]}</span>
               </h2>
               <CarteRecette r={recetteJour} onOuvrir={setRecetteOuverte} exclu={profil.exclusions} saison={saison} budget={profil.budget} />
               <div className="grid grid-cols-3 gap-3 mt-3 text-center">
@@ -1512,6 +1516,21 @@ function App() {
                 </div>
               )}
             </section>
+
+            {/* Spécial fêtes */}
+            {recettesFetes.length > 0 && (
+              <section>
+                <h2 className="font-semibold text-stone-800 mb-1">🎄 Spécial fêtes</h2>
+                <p className="text-xs text-stone-400 mb-3">
+                  Réveillons, invités de dernière minute ou envies de gala : ces recettes font toujours leur effet.
+                </p>
+                <div className="space-y-3">
+                  {recettesFetes.slice(0, 6).map(r => (
+                    <CarteRecette key={r.id} r={r} onOuvrir={setRecetteOuverte} exclu={profil.exclusions} saison={saison} budget={profil.budget} />
+                  ))}
+                </div>
+              </section>
+            )}
 
             {/* J'ai dans mon frigo */}
             <FrigoSection frigo={frigo} setFrigo={setFrigo} onOuvrir={setRecetteOuverte} saison={saison} budget={profil.budget} />
