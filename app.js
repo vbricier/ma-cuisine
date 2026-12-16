@@ -764,7 +764,7 @@ function Quiz({ cours, onRetour }) {
   return (
     <div className="p-5 max-w-md mx-auto pb-24">
       <div className="flex items-center justify-between mb-4">
-        <button onClick={onRetour} className="text-stone-400 text-sm">← Quitter</button>
+        <button onClick={onRetour} className="text-stone-500 text-base font-medium px-3 -ml-3 py-2 active:opacity-60 transition">← Quitter</button>
         <span className="text-sm text-stone-400">Question {idx + 1} / {cours.quiz.length}</span>
       </div>
       <div className="flex gap-1.5 mb-6">
@@ -1138,7 +1138,7 @@ function App() {
     return (
       <div className="min-h-screen bg-stone-50 pb-28">
         <div className="bg-amber-500 text-white p-6 pb-8 rounded-b-3xl">
-          <button onClick={() => setRecetteOuverte(null)} className="text-white/80 text-sm mb-3">← Retour</button>
+          <button onClick={() => setRecetteOuverte(null)} className="text-white/90 text-base font-medium px-3 -ml-3 py-2 -mt-2 mb-2 active:opacity-60 transition">← Retour</button>
           <div className="text-5xl mb-2">{r.image}</div>
           <h1 className="text-2xl font-bold">{r.titre}</h1>
           <div className="flex items-center gap-3 mt-2 text-sm text-white/90">
@@ -1258,7 +1258,7 @@ function App() {
     return (
       <div className="min-h-screen bg-stone-50 pb-28">
         <div className="bg-amber-500 text-white p-6 pb-8 rounded-b-3xl">
-          <button onClick={() => setCoursOuvert(null)} className="text-white/80 text-sm mb-3">← Retour</button>
+          <button onClick={() => setCoursOuvert(null)} className="text-white/90 text-base font-medium px-3 -ml-3 py-2 -mt-2 mb-2 active:opacity-60 transition">← Retour</button>
           <div className="text-5xl mb-2">{c.image}</div>
           <h1 className="text-2xl font-bold">{c.titre}</h1>
           <p className="text-sm text-white/90 mt-1">Cours · {c.duree}</p>
