@@ -1100,3 +1100,373 @@ function App() {
   recettesMenu.forEach(r => (r.ingredients || []).forEach(i => {
     const cle = i.toLowerCase();
     const existant = listeCourses.find(x => x.texte.toLowerCase() === cle);
+    if (existant) existant.plats.push(r.titre);
+    else { vusCourses.add(cle); listeCourses.push({ texte: i, plats: [r.titre] }); }
+  }));
+  const nbCoche = listeCourses.filter(x => coches[x.texte]).length;
+
+  // ---------- Stats des recettes testées ----------
+  const avisListe = Object.values(AVIS).filter(Boolean);
+  const nbTestees = avisListe.length;
+  const nbReussies = avisListe.filter(a => a.statut === 0).length;
+  const avisEtoiles = avisListe.filter(a => a.etoiles);
+  const moyEtoiles = avisEtoiles.length
+    ? Math.round((avisEtoiles.reduce((s, a) => s + a.etoiles, 0) / avisEtoiles.length) * 10) / 10
+    : 0;
+  const flamme = flammeActive();
+  const recettesFetes = RECETTES
+    .filter(r => (r.themes || []).includes("fetes"))
+    .sort((a, b) => scoreRecette(b) - scoreRecette(a));
+
+  // ---------- Écran recette ----------
+  if (recetteOuverte) {
+    const r = recetteOuverte;
+    const avancerPas = () => {
+      if (pasAPas === null) return;
+      if (pasAPas >= r.etapes.length - 1) setPasAPas(null);
+      else setPasAPas(p => p + 1);
+    };
+    return (
+      React.createElement("div", { "className": "min-h-screen bg-stone-50 pb-28" },
+    React.createElement("div", { "className": "bg-amber-500 text-white p-6 pb-8 rounded-b-3xl" },
+    React.createElement("button", { "onClick": () => setRecetteOuverte(null), "className": "text-white/90 text-base font-medium px-3 -ml-3 py-2 -mt-2 mb-2 active:opacity-60 transition" },
+    "← Retour"), React.createElement("div", { "className": "text-5xl mb-2" },
+    r.image), React.createElement("h1", { "className": "text-2xl font-bold" },
+    r.titre), React.createElement("div", { "className": "flex items-center gap-3 mt-2 text-sm text-white/90" },
+    React.createElement("span", null,
+    r.temps), React.createElement("span", null,
+    "·"), React.createElement("span", { "className": "text-white" },
+    r.categorie)), React.createElement("div", { "className": "mt-1 flex items-center gap-3" },
+    React.createElement(Etoiles, { "n": r.difficulte }, null), React.createElement(Prix, { "n": r.cout }, null))), React.createElement("div", { "className": "p-5 max-w-md mx-auto space-y-5" },
+    React.createElement("div", { "className": "bg-white rounded-2xl p-4 shadow-sm border border-stone-100" },
+    React.createElement("div", { "className": "flex items-center justify-between mb-3 gap-2" },
+    React.createElement("h3", { "className": "font-semibold text-stone-800" },
+    "🛒 Ingrédients"), React.createElement("div", { "className": "flex gap-1" },
+    React.createElement("span", { "className": "text-xs text-stone-400 self-center mr-1" },
+    "Pour"), [1, 2, 4, 6, 8].map(p => (
+                  React.createElement("button", { "key": p, "onClick": () => setPortions(p), "className": `w-7 h-7 rounded-full text-xs font-semibold transition ${portions === p ? "bg-amber-500 text-white" : "bg-stone-100 text-stone-500"}` },
+    p)
+                )))), React.createElement("ul", { "className": "space-y-1.5 text-sm text-stone-600" },
+    r.ingredients.map(i => React.createElement("li", { "key": i },
+    "• ", adapterQuantite(i, portions / (r.portions || 4)))))), React.createElement("div", { "className": "bg-white rounded-2xl p-4 shadow-sm border border-stone-100" },
+    React.createElement("div", { "className": "flex items-center justify-between mb-3 gap-2" },
+    React.createElement("h3", { "className": "font-semibold text-stone-800" },
+    "👨‍🍳 Préparation"), React.createElement("button", { "onClick": () => setPasAPas(0), "className": "shrink-0 text-xs px-3 py-1.5 rounded-full bg-stone-800 text-white font-medium active:scale-95 transition" },
+    "▶ Pas-à-pas")), React.createElement("ol", { "className": "space-y-3" },
+    r.etapes.map((e, i) => (
+                React.createElement("li", { "key": i, "className": "flex gap-3 text-sm text-stone-600" },
+    React.createElement("span", { "className": "shrink-0 w-6 h-6 rounded-full bg-amber-100 text-amber-700 text-xs font-bold flex items-center justify-center" },
+    i + 1), React.createElement("span", null,
+    e))
+              )))), React.createElement("div", { "className": "bg-amber-50 rounded-2xl p-4 border border-amber-100" },
+    React.createElement("h3", { "className": "font-semibold text-amber-800 mb-2" },
+    "🎯 Le conseil technique du chef"), React.createElement("p", { "className": "text-sm text-stone-700" },
+    r.conseil)), React.createElement("div", { "className": "bg-white rounded-2xl p-4 shadow-sm border border-fuchsia-100", "style": { borderLeft: "4px solid #d946ef" } },
+    React.createElement("h3", { "className": "font-semibold text-fuchsia-700 mb-3" },
+    "✨ Pimp ta recette : rends-la unique"), React.createElement("div", { "className": "space-y-3" },
+    pimpRecette(r).map((idee, i) => (
+                React.createElement("div", { "key": i, "className": "text-sm" },
+    React.createElement("div", { "className": "font-medium text-fuchsia-800" },
+    idee.titre), React.createElement("p", { "className": "text-stone-600 leading-snug" },
+    idee.texte))
+              )))), React.createElement("div", { "className": "bg-white rounded-2xl p-4 shadow-sm border border-stone-100" },
+    React.createElement("h3", { "className": "font-semibold text-stone-800 mb-2" },
+    "📖 Le savais-tu ?"), React.createElement("p", { "className": "text-sm text-stone-600" },
+    r.anecdote)), React.createElement("div", { "className": "bg-emerald-50 rounded-2xl p-4 border border-emerald-100" },
+    React.createElement("h3", { "className": "font-semibold text-emerald-800 mb-2" },
+    "🥗 L'équilibre de l'assiette"), React.createElement("p", { "className": "text-sm text-stone-700" },
+    r.equilibre)), React.createElement("div", { "className": "bg-white rounded-2xl p-4 shadow-sm border border-stone-100", "style": { borderLeft: "4px solid #7c3aed" } },
+    React.createElement("h3", { "className": "font-semibold text-violet-700 mb-3" },
+    "🥂 L'accord du chef"), React.createElement("div", { "className": "space-y-3" },
+    accordsRecette(r).map((ac, i) => (
+                React.createElement("div", { "key": i, "className": "text-sm" },
+    React.createElement("div", { "className": "font-medium text-violet-800" },
+    ac.titre), React.createElement("p", { "className": "text-stone-600 leading-snug" },
+    ac.texte))
+              )))), React.createElement("div", { "className": "bg-white rounded-2xl p-4 shadow-sm border border-emerald-100", "style": { borderLeft: "4px solid #10b981" } },
+    React.createElement("h3", { "className": "font-semibold text-emerald-800 mb-3" },
+    "📝 J'ai testé cette recette"), React.createElement("div", { "className": "flex items-center gap-1.5 mb-4" },
+    React.createElement("span", { "className": "text-xs text-stone-400 mr-1" },
+    "Ma note :"), [1, 2, 3, 4, 5].map(n => (
+                React.createElement("button", { "key": n, "onClick": () => enregistrerAvis(r.id, () => ({ etoiles: n })), "className": "text-2xl leading-none active:scale-90 transition" },
+    ((AVIS[r.id] && AVIS[r.id].etoiles) || 0) >= n ? "⭐" : React.createElement("span", { "className": "text-stone-300" },
+    "☆"))
+              ))), React.createElement("div", { "className": "flex gap-2" },
+    STATUTS_TEST.map((s, i) => (
+                React.createElement("button", { "key": s, "onClick": () => enregistrerAvis(r.id, a => ({ statut: i, date: new Date().toLocaleDateString("fr-FR") })), "className": `flex-1 py-2 rounded-xl border text-sm font-medium active:scale-[0.97] transition ${(AVIS[r.id] ? AVIS[r.id].statut : null) === i ? "bg-emerald-500 text-white border-emerald-500" : "bg-white border-stone-200 text-stone-600"}` },
+    s)
+              ))), AVIS[r.id] && (
+              React.createElement("p", { "className": "text-xs text-emerald-600 mt-3" },
+    "✓ Enregistré", AVIS[r.id].date ? " le " + AVIS[r.id].date : "", " · ", libelleAvis(AVIS[r.id]))
+            ), !AVIS[r.id] && (
+              React.createElement("p", { "className": "text-xs text-stone-400 mt-3" },
+    "Note cette recette après l'avoir cuisinée : elle influencera tes futurs menus.")
+            )), React.createElement("div", { "className": "bg-white rounded-2xl p-4 shadow-sm border border-stone-100" },
+    React.createElement("h3", { "className": "font-semibold text-stone-800 mb-2" },
+    "📖 Mon carnet"), React.createElement("button", { "onClick": () => basculerFavori(r.id), "className": `w-full py-2.5 rounded-xl font-medium text-sm mb-3 transition ${favoris.includes(r.id) ? "bg-amber-500 text-white" : "border border-amber-300 text-amber-700"}` },
+    favoris.includes(r.id) ? "★ Sauvegardée dans mon carnet" : "☆ Sauvegarder dans mon carnet"), React.createElement("textarea", { "className": "w-full rounded-xl border border-stone-200 px-4 py-3 text-sm focus:outline-none focus:border-amber-400 min-h-[90px]", "placeholder": "Tes commentaires : ce que tu as appris, modifié, raté ou réussi, une idée pour la prochaine fois...", "value": notes[r.id] || "", "onChange": e => majNote(r.id, e.target.value) }, null), notes[r.id] && React.createElement("p", { "className": "text-xs text-emerald-600 mt-2" },
+    "✓ Commentaire enregistré")), pasAPas !== null && (
+            React.createElement("div", { "className": "fixed inset-0 z-50 flex flex-col", "style": { background: "#292520" } },
+    React.createElement("div", { "className": "flex items-center justify-between px-5 pt-6 text-stone-300" },
+    React.createElement("span", { "className": "text-sm font-medium" },
+    "Étape ", pasAPas + 1, " / ", r.etapes.length), React.createElement("button", { "onClick": () => setPasAPas(null), "className": "text-2xl px-3 py-1 -mr-2 active:opacity-60" },
+    "✕")), React.createElement("div", { "className": "flex gap-1.5 px-5 mt-3" },
+    r.etapes.map((_, i) => (
+                  React.createElement("div", { "key": i, "className": `h-1.5 flex-1 rounded-full ${i <= pasAPas ? "bg-amber-500" : "bg-stone-700"}` }, null)
+                ))), React.createElement("div", { "className": "flex-1 flex items-center px-6 py-8 cursor-pointer", "onClick": () => { if (pasAPas < r.etapes.length - 1) setPasAPas(p => p + 1); } },
+    React.createElement("p", { "className": "text-stone-50 text-2xl leading-relaxed font-medium" },
+    r.etapes[pasAPas])), React.createElement("div", { "className": "px-6 pb-10 pt-2" },
+    React.createElement("button", { "onClick": avancerPas, "className": "w-full py-4 rounded-2xl bg-amber-500 text-white text-lg font-bold active:scale-[0.98] transition" },
+    pasAPas === r.etapes.length - 1 ? "Terminer 🎉" : "Étape suivante"), pasAPas > 0 && (
+                  React.createElement("button", { "onClick": () => setPasAPas(p => p - 1), "className": "w-full py-3 text-stone-400 text-sm font-medium active:opacity-60" },
+    "← Revoir l'étape précédente")
+                ), React.createElement("p", { "className": "text-center text-[10px] text-stone-500 mt-2" },
+    "Touche le texte pour avancer · l'écran reste allumé")))
+          )))
+    );
+  }
+
+  // ---------- Écran cours / quiz ----------
+  if (coursOuvert) {
+    if (modeQuiz) return React.createElement(Quiz, { "cours": modeQuiz, "onRetour": () => setModeQuiz(null) }, null);
+    const c = coursOuvert;
+    return (
+      React.createElement("div", { "className": "min-h-screen bg-stone-50 pb-28" },
+    React.createElement("div", { "className": "bg-amber-500 text-white p-6 pb-8 rounded-b-3xl" },
+    React.createElement("button", { "onClick": () => setCoursOuvert(null), "className": "text-white/90 text-base font-medium px-3 -ml-3 py-2 -mt-2 mb-2 active:opacity-60 transition" },
+    "← Retour"), React.createElement("div", { "className": "text-5xl mb-2" },
+    c.image), React.createElement("h1", { "className": "text-2xl font-bold" },
+    c.titre), React.createElement("p", { "className": "text-sm text-white/90 mt-1" },
+    "Cours · ", c.duree)), React.createElement("div", { "className": "p-5 max-w-md mx-auto space-y-4" },
+    c.contenu.map((p, i) => (
+            React.createElement("p", { "key": i, "className": "text-sm text-stone-700 leading-relaxed" },
+    p)
+          )), React.createElement("button", { "onClick": () => setModeQuiz(c), "className": "w-full py-3 rounded-xl bg-stone-800 text-white font-semibold active:scale-[0.98] transition mt-2" },
+    "🧠 Tester mes connaissances")))
+    );
+  }
+
+  // ---------- Application ----------
+  return (
+    React.createElement("div", { "className": "min-h-screen bg-stone-50 pb-24", "style": { fontFamily: "system-ui, -apple-system, sans-serif" } },
+    React.createElement("div", { "className": "marche-awning sticky top-0 z-20 bg-amber-500 text-white px-5 pt-6 pb-4 rounded-b-2xl shadow-sm" },
+    React.createElement("p", { "className": "text-white/80 text-sm" },
+    "Salut ", profil.nom, " 👋"), React.createElement("h1", { "className": "text-2xl font-bold" },
+    "Ma Cuisine"), profil.platReve && (
+          React.createElement("p", { "className": "text-sm text-white/85 mt-0.5" },
+    "Objectif du moment : réussir « ", profil.platReve, " »")
+        )), React.createElement("div", { "className": "p-5 max-w-md mx-auto space-y-8" },
+    onglet === "accueil" && (
+          React.createElement(React.Fragment, null,
+    React.createElement("section", null,
+    React.createElement("h2", { "className": "font-semibold text-stone-800 mb-3 flex items-center gap-2" },
+    "🍳 Ta recette du jour", React.createElement("span", { "className": "text-sm font-normal text-stone-400" },
+    SAISONS[saison], " de saison · ton rythme : ", RYTHMES[profil.rythme])), React.createElement(CarteRecette, { "r": recetteJour, "onOuvrir": setRecetteOuverte, "exclu": profil.exclusions, "saison": saison, "budget": profil.budget }, null), React.createElement("div", { "className": "grid grid-cols-3 gap-3 mt-3 text-center" },
+    React.createElement("div", { "className": "bg-white rounded-2xl p-3 shadow-sm border border-stone-100" },
+    React.createElement("div", { "className": "text-xl font-bold text-stone-800" },
+    profil.niveau + 1, "/4"), React.createElement("div", { "className": "text-xs text-stone-500" },
+    "Niveau")), React.createElement("div", { "className": "bg-white rounded-2xl p-3 shadow-sm border border-stone-100" },
+    React.createElement("div", { "className": "text-xl font-bold text-stone-800" },
+    nbQuizFaits, "/", COURS.length), React.createElement("div", { "className": "text-xs text-stone-500" },
+    "Quiz réussis")), React.createElement("div", { "className": "bg-white rounded-2xl p-3 shadow-sm border border-stone-100" },
+    React.createElement("div", { "className": "text-xl font-bold text-orange-500" },
+    flamme ? "🔥 " + flamme : "—"), React.createElement("div", { "className": "text-xs text-stone-500" },
+    "Série (jours)")))), profil.platReve && versObjectif.length > 0 && (
+              React.createElement("section", null,
+    React.createElement("h2", { "className": "font-semibold text-stone-800 mb-1" },
+    "🎯 Des étapes vers « ", profil.platReve, " »"), React.createElement("p", { "className": "text-xs text-stone-400 mb-3" },
+    "Ces recettes partagent techniques et ingrédients avec ton objectif : chaque réussite te rapproche du grand jour."), React.createElement("div", { "className": "space-y-3" },
+    versObjectif.map(({ r, s }, i) => (
+                    React.createElement("div", { "key": r.id, "className": "relative" },
+    React.createElement(CarteRecette, { "r": r, "onOuvrir": setRecetteOuverte, "exclu": profil.exclusions, "saison": saison, "budget": profil.budget }, null), React.createElement("span", { "className": "absolute top-2 right-2 px-2 py-0.5 rounded-full bg-fuchsia-500 text-white text-[10px] font-bold" },
+    i === 0 ? "★ LE PLUS PROCHE" : `Étape ${i + 1}`))
+                  ))))
+            ), React.createElement("section", null,
+    React.createElement("div", { "className": "flex items-center justify-between gap-3 mb-3" },
+    React.createElement("h2", { "className": "font-semibold text-stone-800" },
+    "🗓️ Mon menu de la semaine"), React.createElement("button", { "onClick": changerMenu, "className": "shrink-0 text-xs px-3 py-1.5 rounded-full border border-amber-300 text-amber-700 bg-white font-medium active:scale-95 transition" },
+    "🔀 Un autre menu")), React.createElement("div", { "className": "bg-white rounded-2xl border border-stone-100 shadow-sm divide-y divide-stone-100 overflow-hidden" },
+    recettesMenu.map((r, i) => (
+                  React.createElement("button", { "key": r.id + "-" + i, "onClick": () => setRecetteOuverte(r), "className": "w-full text-left px-4 py-3 flex items-center gap-3 active:bg-stone-50 transition" },
+    React.createElement("span", { "className": "text-[10px] uppercase tracking-wide text-stone-400 font-semibold w-16 shrink-0" },
+    JOURS[i]), React.createElement("span", { "className": "text-xl shrink-0" },
+    r.image), React.createElement("span", { "className": "flex-1 min-w-0 text-sm font-medium text-stone-800 truncate" },
+    r.titre), React.createElement(Etoiles, { "n": r.difficulte }, null))
+                ))), React.createElement("button", { "onClick": () => setListeOuverte(o => !o), "className": "mt-3 w-full py-3 rounded-xl bg-emerald-600 text-white font-semibold active:scale-[0.98] transition" },
+    "🛒", listeOuverte ? "Masquer la liste de courses" : "Voir la liste de courses"), listeOuverte && (
+                React.createElement("div", { "className": "mt-3 bg-white rounded-2xl border border-stone-100 shadow-sm p-4" },
+    React.createElement("div", { "className": "flex items-center justify-between mb-3" },
+    React.createElement("span", { "className": "text-sm font-semibold text-stone-800" },
+    nbCoche, " / ", listeCourses.length, "articles"), nbCoche > 0 && (
+                      React.createElement("button", { "onClick": () => { setCoches({}); saveCoches({}); }, "className": "text-xs text-stone-400 underline" },
+    "Tout décocher")
+                    )), React.createElement("div", { "className": "space-y-0.5" },
+    listeCourses.map(x => (
+                      React.createElement("button", { "key": x.texte, "onClick": () => basculerCourse(x.texte), "className": "w-full flex items-start gap-3 px-2 py-2 rounded-xl text-left active:bg-stone-50 transition" },
+    React.createElement("span", { "className": `shrink-0 w-5 h-5 mt-0.5 rounded-md border flex items-center justify-center text-xs font-bold ${coches[x.texte] ? "bg-emerald-500 border-emerald-500 text-white" : "border-stone-300"}` },
+    coches[x.texte] ? "✓" : ""), React.createElement("span", { "className": "min-w-0 flex-1" },
+    React.createElement("span", { "className": `block text-sm leading-snug ${coches[x.texte] ? "line-through text-stone-400" : "text-stone-700"}` },
+    x.texte), React.createElement("span", { "className": "block text-[10px] text-stone-400 leading-snug" },
+    x.plats.join(" · "))))
+                    ))), React.createElement("p", { "className": "text-[10px] text-stone-400 mt-3 leading-snug" },
+    "Les quantités sont celles des recettes (environ 4 personnes). Ton panier est enregistré automatiquement, même si tu fermes l'app."))
+              )), recettesFetes.length > 0 && (
+              React.createElement("section", null,
+    React.createElement("h2", { "className": "font-semibold text-stone-800 mb-1" },
+    "🎄 Spécial fêtes"), React.createElement("p", { "className": "text-xs text-stone-400 mb-3" },
+    "Réveillons, invités de dernière minute ou envies de gala : ces recettes font toujours leur effet."), React.createElement("div", { "className": "space-y-3" },
+    recettesFetes.slice(0, 6).map(r => (
+                    React.createElement(CarteRecette, { "key": r.id, "r": r, "onOuvrir": setRecetteOuverte, "exclu": profil.exclusions, "saison": saison, "budget": profil.budget }, null)
+                  ))))
+            ), React.createElement(FrigoSection, { "frigo": frigo, "setFrigo": setFrigo, "onOuvrir": setRecetteOuverte, "saison": saison, "budget": profil.budget }, null), React.createElement("section", null,
+    React.createElement("h2", { "className": "font-semibold text-stone-800 mb-3" },
+    "📚 Toutes les recettes"), React.createElement("div", { "className": "flex gap-2 overflow-x-auto pb-2 -mx-1 px-1" },
+    React.createElement("button", { "onClick": () => setFiltreTheme("tous"), "className": `shrink-0 px-3 py-1.5 rounded-full border text-xs font-medium ${filtreTheme === "tous" ? "bg-stone-800 text-white border-stone-800" : "bg-white border-stone-200"}` },
+    "Toutes"), THEMES.map(t => (
+                  React.createElement("button", { "key": t.id, "onClick": () => setFiltreTheme(t.id), "className": `shrink-0 px-3 py-1.5 rounded-full border text-xs font-medium ${filtreTheme === t.id ? "bg-stone-800 text-white border-stone-800" : "bg-white border-stone-200"}` },
+    t.label)
+                ))), React.createElement("div", { "className": "space-y-3" },
+    RECETTES
+                  .filter(r => filtreTheme === "tous" || (r.themes || []).includes(filtreTheme))
+                  .map(r => React.createElement(CarteRecette, { "key": r.id, "r": r, "onOuvrir": setRecetteOuverte, "exclu": profil.exclusions, "saison": saison, "budget": profil.budget }, null)))))
+        ), onglet === "marche" && (
+          React.createElement("section", null,
+    React.createElement("h2", { "className": "font-semibold text-stone-800 mb-1" },
+    "🛒 Le marché du jour"), React.createElement("p", { "className": "text-xs text-stone-400 mb-4" },
+    "5 produits à découvrir · carte", Math.min(idxProduit + 1, produitsJour.length), " / ", produitsJour.length), React.createElement(CarteProduit, { "produit": produitsJour[idxProduit % produitsJour.length], "onSuivant": () => setIdxProduit(i => (i + 1) % produitsJour.length), "onPrecedent": () => setIdxProduit(i => (i + produitsJour.length - 1) % produitsJour.length) }, null))
+        ), onglet === "cours" && (
+          React.createElement("section", null,
+    React.createElement("h2", { "className": "font-semibold text-stone-800 mb-3" },
+    "🎓 Cours de gastronomie"), React.createElement("div", { "className": "space-y-3" },
+    scoreCours.map(({ c, s }) => (
+                React.createElement("button", { "key": c.id, "onClick": () => setCoursOuvert(c), "className": "w-full text-left bg-white rounded-2xl shadow-sm border border-stone-100 p-4 hover:shadow-md transition active:scale-[0.98] flex items-center gap-4" },
+    React.createElement("div", { "className": "text-4xl w-14 h-14 rounded-xl bg-amber-50 flex items-center justify-center shrink-0" },
+    c.image), React.createElement("div", { "className": "flex-1 min-w-0" },
+    React.createElement("div", { "className": "font-semibold text-stone-800" },
+    c.titre), React.createElement("div", { "className": "text-xs text-stone-500 mt-0.5" },
+    c.duree, " · ", c.quiz.length, " questions")), s !== null && (
+                    React.createElement("span", { "className": "px-2 py-1 rounded-full bg-emerald-100 text-emerald-700 text-xs font-medium" },
+    s, "/", c.quiz.length)
+                  ))
+              ))))
+        ), onglet === "carnet" && (
+          React.createElement("section", null,
+    React.createElement("h2", { "className": "font-semibold text-stone-800 mb-3" },
+    "📖 Mon carnet"), favoris.length === 0 ? (
+              React.createElement("div", { "className": "bg-white rounded-2xl p-6 shadow-sm border border-stone-100 text-center" },
+    React.createElement("div", { "className": "text-4xl mb-2" },
+    "📖"), React.createElement("p", { "className": "text-sm text-stone-500" },
+    "Ton carnet est vide. Sauvegarde des recettes depuis leur page (☆ Sauvegarder) et note tes impressions après les avoir testées !"))
+            ) : (
+              React.createElement("div", { "className": "space-y-3" },
+    RECETTES.filter(r => favoris.includes(r.id)).map(r => (
+                  React.createElement("div", { "key": r.id },
+    React.createElement(CarteRecette, { "r": r, "onOuvrir": setRecetteOuverte, "exclu": profil.exclusions, "saison": saison, "budget": profil.budget }, null), notes[r.id] && (
+                      React.createElement("p", { "className": "text-xs text-stone-500 bg-amber-50 rounded-xl px-3 py-2 mt-1.5 border border-amber-100" },
+    "💬", notes[r.id])
+                    ))
+                )))
+            ))
+        ), onglet === "profil" && (
+          React.createElement("section", { "className": "space-y-4" },
+    React.createElement("div", { "className": "bg-white rounded-2xl shadow-sm border border-stone-100 p-5 space-y-5" },
+    React.createElement("div", null,
+    React.createElement("h2", { "className": "font-semibold text-stone-800 text-lg" },
+    profil.nom), React.createElement("p", { "className": "text-xs text-stone-400" },
+    "Modifie tout ce que tu veux, c'est enregistré automatiquement ✓")), React.createElement("div", null,
+    React.createElement("div", { "className": "text-xs uppercase tracking-wide text-stone-400 font-medium mb-2" },
+    "Niveau"), React.createElement("div", { "className": "flex flex-wrap gap-2" },
+    NIVEAUX.map((n, i) => (
+                    React.createElement("button", { "key": n, "onClick": () => setProfilAndSave(p => ({ ...p, niveau: i })), "className": `px-3 py-1.5 rounded-full border text-sm ${profil.niveau === i ? "bg-amber-500 text-white border-amber-500" : "bg-white border-stone-200"}` },
+    n)
+                  )))), React.createElement("div", null,
+    React.createElement("div", { "className": "text-xs uppercase tracking-wide text-stone-400 font-medium mb-2" },
+    "Mes univers de cuisine"), React.createElement("div", { "className": "flex flex-wrap gap-2" },
+    THEMES.map(t => (
+                    React.createElement("button", { "key": t.id, "onClick": () => setProfilAndSave(p => ({
+                      ...p,
+                      themes: p.themes.includes(t.id) ? p.themes.filter(x => x !== t.id) : [...p.themes, t.id],
+                    })), "className": `px-3 py-1.5 rounded-full border text-sm ${profil.themes.includes(t.id) ? "bg-amber-500 text-white border-amber-500" : "bg-white border-stone-200"}` },
+    t.label)
+                  )))), React.createElement("div", null,
+    React.createElement("div", { "className": "text-xs uppercase tracking-wide text-stone-400 font-medium mb-2" },
+    "Budget par plat"), React.createElement("div", { "className": "flex gap-2" },
+    BUDGETS.map((b, i) => (
+                    React.createElement("button", { "key": b, "onClick": () => setProfilAndSave(p => ({ ...p, budget: i })), "className": `flex-1 px-2 py-2 rounded-xl border text-sm ${profil.budget === i ? "bg-emerald-600 text-white border-emerald-600" : "bg-white border-stone-200"}` },
+    b)
+                  )))), React.createElement("div", null,
+    React.createElement("div", { "className": "text-xs uppercase tracking-wide text-stone-400 font-medium mb-2" },
+    "Aliments exclus"), React.createElement("div", { "className": "flex gap-2 mb-3" },
+    React.createElement("input", { "className": "flex-1 rounded-xl border border-stone-200 px-3 py-2 text-sm focus:outline-none focus:border-amber-400", "placeholder": "Ajouter un aliment...", "value": profil.saisieExclusion || "", "onChange": e => setProfil(p => ({ ...p, saisieExclusion: e.target.value })) }, null), React.createElement("button", { "onClick": () => {
+                      const v = (profil.saisieExclusion || "").trim();
+                      if (v) setProfilAndSave(p => ({ ...p, exclusions: [...p.exclusions, v], saisieExclusion: "" }));
+                    }, "className": "px-3 rounded-xl bg-rose-500 text-white text-sm font-medium" },
+    "+ Ajouter")), profil.exclusions.length ? (
+                  React.createElement("div", { "className": "flex flex-wrap gap-1.5" },
+    profil.exclusions.map(a => (
+                      React.createElement("button", { "key": a, "onClick": () => setProfilAndSave(p => ({ ...p, exclusions: p.exclusions.filter(x => x !== a) })), "className": "px-2 py-1 rounded-full bg-rose-100 text-rose-700 text-xs font-medium" },
+    a, "✕")
+                    )))
+                ) : React.createElement("p", { "className": "text-stone-400 text-sm" },
+    "Aucun, tu es omnivore !")), React.createElement("div", null,
+    React.createElement("div", { "className": "text-xs uppercase tracking-wide text-stone-400 font-medium mb-2" },
+    "Rythme"), React.createElement("div", { "className": "flex gap-2" },
+    RYTHMES.map((r, i) => (
+                    React.createElement("button", { "key": r, "onClick": () => setProfilAndSave(p => ({ ...p, rythme: i })), "className": `flex-1 px-2 py-2 rounded-xl border text-sm ${profil.rythme === i ? "bg-amber-500 text-white border-amber-500" : "bg-white border-stone-200"}` },
+    r)
+                  )))), React.createElement("div", null,
+    React.createElement("div", { "className": "text-xs uppercase tracking-wide text-stone-400 font-medium mb-2" },
+    "Plat de rêve"), React.createElement("input", { "className": "w-full rounded-xl border border-stone-200 px-3 py-2 text-sm focus:outline-none focus:border-amber-400", "value": profil.platReve || "", "onChange": e => setProfilAndSave(p => ({ ...p, platReve: e.target.value })), "placeholder": "Ex : un soufflé au chocolat..." }, null))), React.createElement("div", { "className": "bg-white rounded-2xl shadow-sm border border-stone-100 p-5" },
+    React.createElement("div", { "className": "text-xs uppercase tracking-wide text-stone-400 font-medium mb-3" },
+    "📊 Mes recettes testées"), nbTestees === 0 ? (
+                React.createElement("p", { "className": "text-sm text-stone-500 leading-snug" },
+    "Aucune recette testée pour l'instant. Ouvre une recette, cuisine-la, puis note-la dans « J'ai testé cette recette » !")
+              ) : (
+                React.createElement("div", { "className": "grid grid-cols-3 gap-2 text-center" },
+    React.createElement("div", { "className": "bg-stone-50 rounded-xl py-3" },
+    React.createElement("div", { "className": "text-xl font-bold text-stone-800" },
+    nbTestees), React.createElement("div", { "className": "text-xs text-stone-500" },
+    "Testées")), React.createElement("div", { "className": "bg-emerald-50 rounded-xl py-3" },
+    React.createElement("div", { "className": "text-xl font-bold text-emerald-600" },
+    nbReussies), React.createElement("div", { "className": "text-xs text-stone-500" },
+    "Réussies")), React.createElement("div", { "className": "bg-amber-50 rounded-xl py-3" },
+    React.createElement("div", { "className": "text-xl font-bold text-amber-500" },
+    moyEtoiles ? "⭐ " + String(moyEtoiles).replace(".", ",") : "—"), React.createElement("div", { "className": "text-xs text-stone-500" },
+    "Note moyenne")))
+              )), React.createElement("div", { "className": "bg-white rounded-2xl shadow-sm border border-stone-100 p-5" },
+    React.createElement("div", { "className": "text-xs uppercase tracking-wide text-stone-400 font-medium mb-2" },
+    "🎓 Mes quiz gastronomiques"), React.createElement("div", { "className": "space-y-2" },
+    COURS.map(c => {
+                  const s = loadQuizScore(c.id);
+                  return (
+                    React.createElement("div", { "key": c.id, "className": "flex items-center gap-3 text-sm" },
+    React.createElement("span", { "className": "text-lg" },
+    c.image), React.createElement("span", { "className": "flex-1 text-stone-700" },
+    c.titre), s === null ? (
+                        React.createElement("span", { "className": "text-stone-400 text-xs" },
+    "Pas encore tenté")
+                      ) : (
+                        React.createElement("span", { "className": `px-2 py-0.5 rounded-full text-xs font-semibold ${s === c.quiz.length ? "bg-emerald-100 text-emerald-700" : s >= c.quiz.length / 2 ? "bg-amber-100 text-amber-700" : "bg-rose-100 text-rose-700"}` },
+    s, "/", c.quiz.length)
+                      ))
+                  );
+                }))))
+        )), React.createElement("nav", { "className": "fixed bottom-0 left-0 right-0 bg-white border-t border-stone-100 flex py-2 pb-[env(safe-area-inset-bottom)] max-w-md mx-auto" },
+    [
+          { id: "accueil", icone: "🍳", label: "Cuisiner" },
+          { id: "marche", icone: "🛒", label: "Marché" },
+          { id: "cours", icone: "🎓", label: "Apprendre" },
+          { id: "carnet", icone: "📖", label: "Carnet" },
+          { id: "profil", icone: "👤", label: "Profil" },
+        ].map(t => (
+          React.createElement("button", { "key": t.id, "onClick": () => setOnglet(t.id), "className": "flex-1 flex flex-col items-center gap-0.5 py-1 min-w-0" },
+    React.createElement("span", { "className": `text-xl transition-transform ${onglet === t.id ? "scale-110" : "opacity-50 grayscale"}` },
+    t.icone), React.createElement("span", { "className": `text-[10px] truncate ${onglet === t.id ? "text-amber-600 font-semibold" : "text-stone-400"}` },
+    t.label))
+        ))))
+  );
+}
+
+
+window.__etat = "rendu lance";
+ReactDOM.createRoot(document.getElementById("root")).render(React.createElement(App, null, null));
