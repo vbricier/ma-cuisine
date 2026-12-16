@@ -48,6 +48,9 @@ Innovation 💡 → (validation utilisateur) → Product Owner 🎯 → dévelop
 - **« J'ai dans mon frigo »** 🧊 : recettes réalisables selon les ingrédients cochés — livrée
 - **Menu hebdomadaire automatique** 🗓️ : 7 dîners selon profil, saison, budget — livré
 - **Boucle feedback** 📝 : notation des recettes testées (étoiles + statut), badge « Testée », recommandations adaptées, stats dans le profil — livrée
+- **Mode pas-à-pas mains libres** 👐 : étapes une par une en plein écran, avance au tap, écran maintenu allumé — livré
+- **Série de cuisine (flamme)** 🔥 : jours consécutifs de cuisine affichés sur l'accueil — livré
+- **Accords mets & boissons** 🍷 : l'accord du chef expliqué sur chaque recette (avec option sans alcool) — livré
 
 ## Archives (propositions refusées)
 
