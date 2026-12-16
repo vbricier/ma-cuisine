@@ -1,0 +1,80 @@
+{
+  "id": "riz-saute-ananas-crevettes",
+  "titre": "Riz sauté ananas-crevettes",
+  "categorie": "Cuisine asiatique",
+  "themes": [
+    "asiatique"
+  ],
+  "saisons": [
+    "ete",
+    "printemps"
+  ],
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "25 min",
+  "portions": 4,
+  "emoji": "🍍",
+  "ingredients": [
+    {
+      "nom": "riz cuit (de la veille)",
+      "quantite": "400 g",
+      "allergene": false
+    },
+    {
+      "nom": "crevettes décortiquées",
+      "quantite": "300 g",
+      "allergene": true
+    },
+    {
+      "nom": "ananas frais",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "petits pois surgelés",
+      "quantite": "100 g",
+      "allergene": false
+    },
+    {
+      "nom": "œufs",
+      "quantite": "2 unités",
+      "allergene": true
+    },
+    {
+      "nom": "sauce soja",
+      "quantite": "2 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "oignon",
+      "quantite": "1 petit",
+      "allergene": false
+    },
+    {
+      "nom": "huile de sésame",
+      "quantite": "1 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "ciboulette",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Dans un wok, fais chauffer 1 c. à soupe d’huile neutre à feu vif. Fais revenir l’ail et l’oignon émincés 1 min.",
+    "Ajoute les crevettes et fais-les sauter 2-3 min jusqu’à ce qu’elles rosissent. Réserve.",
+    "Dans le même wok, fais cuire les œufs brouillés 1 min, puis ajoute l’ananas coupé en dés et les petits pois. Fais sauter 2 min.",
+    "Incorpore le riz et mélange bien pour séparer les grains. Ajoute la sauce soja et l’huile de sésame.",
+    "Remets les crevettes dans le wok, mélange le tout et fais sauter 2 min à feu vif.",
+    "Parsème de ciboulette ciselée avant de servir."
+  ],
+  "conseil": "Utilise du riz de la veille : il est moins humide et sautera mieux sans devenir pâteux. Si tu n’en as pas, étale du riz cuit sur une plaque et place-le 10 min au frigo avant de l’utiliser.",
+  "anecdote": "Ce plat est une spécialité de la cuisine cantonese, où l’ananas symbolise la prospérité. À l’origine, il était préparé avec du porc, mais les crevettes ont pris le relais pour une version plus légère.",
+  "equilibre": "Complète avec une soupe claire comme une soupe miso ou une salade de chou asiatique pour un repas complet. Ajoute des graines de sésame pour un apport en calcium."
+}

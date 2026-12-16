@@ -1,0 +1,72 @@
+{
+  "id": "tamago-sando",
+  "titre": "Tamago sando, sandwich à l'omelette japonaise",
+  "categorie": "Cuisine japonaise",
+  "themes": [
+    "japonaise",
+    "streetfood"
+  ],
+  "saisons": [
+    "toutes"
+  ],
+  "difficulte": 1,
+  "cout": 1,
+  "temps": "20 min",
+  "portions": 2,
+  "emoji": "🥪",
+  "ingredients": [
+    {
+      "nom": "œufs",
+      "quantite": "4",
+      "allergene": true
+    },
+    {
+      "nom": "sucre",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "sauce soja",
+      "quantite": "1 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "mirin",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "pain de mie blanc",
+      "quantite": "4 tranches",
+      "allergene": true
+    },
+    {
+      "nom": "beurre",
+      "quantite": "20 g",
+      "allergene": true
+    },
+    {
+      "nom": "mayonnaise japonaise (optionnelle)",
+      "quantite": "2 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "ciboulette",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Dans un bol, bats les œufs avec le sucre, la sauce soja et le mirin jusqu’à obtenir un mélange homogène.",
+    "Fais chauffer une poêle antiadhésive à feu doux et verse une fine couche de mélange. Laisse cuire 1 min sans toucher.",
+    "Roule l’omelette sur elle-même avec une spatule, puis pousse-la sur le côté. Ajoute un peu de beurre dans la poêle et répète l’opération en enroulant la nouvelle couche autour de la première.",
+    "Répète jusqu’à épuisement du mélange. Tu obtiendras un rouleau d’omelette bien moelleux.",
+    "Laisse refroidir 5 min, puis coupe le rouleau en deux dans le sens de la longueur.",
+    "Étale un peu de mayonnaise sur les tranches de pain de mie. Dépose les morceaux d’omelette entre deux tranches.",
+    "Appuie légèrement sur le sandwich et coupe-le en deux en diagonale pour un effet esthétique.",
+    "Parsème de ciboulette ciselée avant de servir."
+  ],
+  "conseil": "Pour une omelette ultra-lisse, utilise une poêle bien chaude et verse le mélange en fine couche. Et si tu veux un côté encore plus fondant, ajoute un peu de crème fraîche dans les œufs !",
+  "anecdote": "Le tamago sando est un classique des konbini (supérettes japonaises). Il est souvent préparé avec une omelette sucrée-salée, reflétant l’amour des Japonais pour les saveurs équilibrées.",
+  "equilibre": "Serve ce sandwich avec une soupe miso légère et des légumes marinés (tsukemono) pour un repas simple et gourmand."
+}

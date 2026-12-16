@@ -1,0 +1,75 @@
+{
+  "id": "hot-dog-gourmet",
+  "titre": "Hot dog gourmet, saucisse et oignon caramélisé",
+  "categorie": "Street food",
+  "themes": [
+    "streetfood"
+  ],
+  "saisons": [
+    "toutes"
+  ],
+  "difficulte": 1,
+  "cout": 1,
+  "temps": "20 min",
+  "portions": 4,
+  "emoji": "🌭",
+  "ingredients": [
+    {
+      "nom": "saucisses de Toulouse",
+      "quantite": "4",
+      "allergene": false
+    },
+    {
+      "nom": "pain à hot dog",
+      "quantite": "4",
+      "allergene": true
+    },
+    {
+      "nom": "oignons jaunes",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "beurre",
+      "quantite": "30 g",
+      "allergene": true
+    },
+    {
+      "nom": "sucre roux",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "moutarde de Dijon",
+      "quantite": "4 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "ketchup",
+      "quantite": "4 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "cornichons",
+      "quantite": "8",
+      "allergene": true
+    },
+    {
+      "nom": "huile d’olive",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Émince finement les oignons. Fais-les revenir dans une poêle avec le beurre à feu moyen pendant 10 min, jusqu’à ce qu’ils soient translucides.",
+    "Ajoute le sucre roux et laisse caraméliser 5 min en remuant souvent, jusqu’à obtenir une couleur dorée.",
+    "Dans une autre poêle, fais griller les saucisses à feu moyen avec un filet d’huile d’olive pendant 8-10 min, en les retournant régulièrement.",
+    "Passe les pains à hot dog 1 min au four (180°C) ou au micro-ondes pour les réchauffer.",
+    "Ouvre les pains et étale une cuillère à soupe de moutarde et de ketchup dans chacun.",
+    "Dépose une saucisse dans chaque pain, ajoute les oignons caramélisés et 2 cornichons coupés en rondelles.",
+    "Sers immédiatement avec des serviettes en papier !"
+  ],
+  "conseil": "Pour des oignons encore plus fondants, ajoute une cuillère à soupe de vinaigre balsamique en fin de caramélisation. Et si tu veux un hot dog XXL, utilise des saucisses de Montbéliard et des brioches à hot dog !",
+  "anecdote": "Le hot dog est né aux États-Unis, mais son origine remonte aux saucisses dans du pain des marchands de rue allemands au XIXe siècle. Il est devenu un symbole de la culture américaine grâce aux stands de baseball… et à Nathan’s Famous, qui en vendait 10 cents pièce à Coney Island en 1916 !",
+  "equilibre": "Accompagne-le d’une salade verte croquante (laitue, tomates, concombre) avec une vinaigrette légère, ou de bâtonnets de carottes et de céleri pour un apport en fibres."
+}

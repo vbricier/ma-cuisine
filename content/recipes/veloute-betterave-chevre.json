@@ -1,0 +1,72 @@
+{
+  "id": "veloute-betterave-chevre",
+  "titre": "Velouté betterave-chèvre en deux couleurs",
+  "categorie": "Cuisine novatrice",
+  "themes": [
+    "novatrice",
+    "vegetarien"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "45 min",
+  "portions": 4,
+  "emoji": "🍲",
+  "ingredients": [
+    {
+      "nom": "betteraves crues",
+      "quantite": "800 g",
+      "allergene": false
+    },
+    {
+      "nom": "fromage de chèvre frais",
+      "quantite": "150 g",
+      "allergene": true
+    },
+    {
+      "nom": "oignon jaune",
+      "quantite": "1 unité",
+      "allergene": false
+    },
+    {
+      "nom": "bouillon de légumes",
+      "quantite": "500 ml",
+      "allergene": false
+    },
+    {
+      "nom": "crème fraîche épaisse",
+      "quantite": "10 cl",
+      "allergene": true
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "vinaigre balsamique",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "sel et poivre",
+      "quantite": "au goût",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffe ton four à 200°C (thermostat 6-7). Enveloppe 4 betteraves non épluchées dans du papier aluminium et enfourne-les pendant 40 min.",
+    "Pendant ce temps, émince finement l’oignon et fais-le revenir dans une casserole avec l’huile d’olive à feu doux pendant 5 min sans coloration.",
+    "Ajoute 400 g de betteraves cuites (épluchées et coupées en dés) et le bouillon de légumes. Porte à ébullition puis laisse mijoter 15 min à couvert.",
+    "Mixez le tout jusqu’à obtenir un velouté lisse. Incorpore la crème fraîche, le vinaigre balsamique, sale et poivre. Réserve au chaud.",
+    "Coupe les 400 g de betteraves restantes en petits dés. Dans une poêle, fais-les revenir 3 min à feu vif avec un filet d’huile d’olive.",
+    "Dresse le velouté dans des bols, ajoute les dés de betteraves rôtis au centre et émiette le fromage de chèvre par-dessus.",
+    "Serre avec un tour de moulin à poivre et un filet d’huile d’olive."
+  ],
+  "conseil": "Pour un effet visuel parfait, utilise des betteraves jaunes et rouges : leur cuisson séparée gardera leurs couleurs intactes. Et n’oublie pas de porter des gants pour éplucher les betteraves crues, ça évite les mains roses !",
+  "anecdote": "Les betteraves étaient déjà cultivées par les Babyloniens il y a 4 000 ans, mais à l’origine, on ne mangeait que leurs feuilles ! Ce n’est qu’au Moyen Âge que leur racine est devenue populaire en Europe.",
+  "equilibre": "Accompagne ce velouté d’une tranche de pain complet aux noix (attention aux allergènes) et d’une salade verte avec des graines de courge pour l’apport en protéines et oméga-3."
+}

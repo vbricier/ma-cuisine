@@ -1,0 +1,80 @@
+{
+  "id": "cours-sauces",
+  "titre": "Les sauces mères",
+  "emoji": "🥣",
+  "resume": "Découvre les 5 sauces de base de la gastronomie française, leurs techniques clés (liaison, montée au beurre) et leurs dérivées pour sublimer tes plats.",
+  "lecons": [
+    {
+      "titre": "La béchamel : la reine des liaisons",
+      "texte": "Base de la béchamel : 50g de beurre, 50g de farine (roux blanc) et 500ml de lait. Cuire le roux 2 min sans coloration, puis ajouter le lait chaud en fouettant. Épaissir à 85°C. Astuce : une noix de muscade relèvera tes croque-monsieur ou lasagnes !"
+    },
+    {
+      "titre": "Le velouté : légèreté et polyvalence",
+      "texte": "Remplace le lait de la béchamel par un fond blanc (volaille, poisson ou veau). Exemple : 500ml de fond de volaille pour un velouté poulet. Parfait pour les sauces suprêmes (ajoute 100ml de crème) ou pour napper des légumes. Températures : ne pas dépasser 90°C."
+    },
+    {
+      "titre": "L'espagnole : puissance et profondeur",
+      "texte": "Roux brun (beurre + farine cuits 5-8 min) + 500ml de fond brun de bœuf. Réduire de 30% pour concentrer les saveurs. Base des sauces dérivées comme la sauce chasseur (ajout de champignons et échalotes). Idéale pour les viandes rouges."
+    },
+    {
+      "titre": "La hollandaise : l'art de l'émulsion",
+      "texte": "2 jaunes d’œufs + 100g de beurre fondu, montés au bain-marie à 60-65°C. Fouetter énergiquement pour une texture onctueuse. Assaisonne avec un filet de jus de citron. Parfaite sur des asperges ou des œufs bénédicte. Attention : si trop chaude, elle tourne !"
+    },
+    {
+      "titre": "La tomate : fraîcheur et équilibre",
+      "texte": "500g de tomates pelées, 50g d’oignon, 20g de beurre, 1 c. à soupe de farine. Cuire 30 min à feu doux. Ajoute une feuille de laurier et un peu de sucre pour adoucir l’acidité. Base de la sauce bolognaise ou provençale."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle sauce mère utilise un roux brun ?",
+      "choix": [
+        "Béchamel",
+        "Espagnole",
+        "Hollandaise"
+      ],
+      "reponse": 1,
+      "explication": "L'espagnole est la seule sauce mère à base de roux brun, cuit jusqu’à coloration pour un goût profond."
+    },
+    {
+      "question": "À quelle température maximale faut-il monter une béchamel pour éviter les grumeaux ?",
+      "choix": [
+        "70°C",
+        "85°C",
+        "100°C"
+      ],
+      "reponse": 1,
+      "explication": "85°C permet d’épaissir la sauce sans la faire bouillir, évitant ainsi la formation de grumeaux."
+    },
+    {
+      "question": "Quel ingrédient évite que la hollandaise ne tourne ?",
+      "choix": [
+        "Vinaigre",
+        "Jus de citron",
+        "Crème fraîche"
+      ],
+      "reponse": 1,
+      "explication": "Le jus de citron stabilise l’émulsion et apporte de l’acidité pour équilibrer le goût."
+    },
+    {
+      "question": "Quelle sauce mère est à base de fond blanc de volaille ?",
+      "choix": [
+        "Velouté",
+        "Tomate",
+        "Béchamel"
+      ],
+      "reponse": 0,
+      "explication": "Le velouté utilise un fond blanc (volaille, poisson ou veau) comme liquide de base."
+    },
+    {
+      "question": "Combien de temps faut-il cuire un roux pour une espagnole ?",
+      "choix": [
+        "2-3 min",
+        "5-8 min",
+        "10-12 min"
+      ],
+      "reponse": 1,
+      "explication": "Un roux brun pour l’espagnole doit cuire 5-8 min pour développer ses arômes torréfiés."
+    }
+  ]
+}

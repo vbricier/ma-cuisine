@@ -1,0 +1,77 @@
+{
+  "id": "smash-burger-oignon",
+  "titre": "Smash burger à l'oignon fondu",
+  "categorie": "Street food",
+  "themes": [
+    "streetfood",
+    "bistronomie"
+  ],
+  "saisons": [
+    "toutes"
+  ],
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "45 min",
+  "portions": 2,
+  "emoji": "🍔",
+  "ingredients": [
+    {
+      "nom": "viande hachée (20% MG)",
+      "quantite": "250 g",
+      "allergene": false
+    },
+    {
+      "nom": "pain à burger brioché",
+      "quantite": "4 pièces",
+      "allergene": true
+    },
+    {
+      "nom": "oignons jaunes",
+      "quantite": "2 gros",
+      "allergene": false
+    },
+    {
+      "nom": "fromage cheddar",
+      "quantite": "80 g",
+      "allergene": true
+    },
+    {
+      "nom": "beurre doux",
+      "quantite": "30 g",
+      "allergene": true
+    },
+    {
+      "nom": "sauce burger (ketchup + mayo)",
+      "quantite": "60 g",
+      "allergene": true
+    },
+    {
+      "nom": "cornichons",
+      "quantite": "4",
+      "allergene": false
+    },
+    {
+      "nom": "sel et poivre",
+      "quantite": "au goût",
+      "allergene": false
+    },
+    {
+      "nom": "huile neutre",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Épluche et émince finement les oignons. Fais-les revenir à feu doux dans une poêle avec 10 g de beurre pendant 20 min jusqu’à caramélisation. Sale légèrement.",
+    "Divise la viande en 4 boules de 60-65 g. Ne les tasse pas pour éviter un burger compact.",
+    "Chauffe une poêle ou une plaque à smash burger à feu vif (200°C). Dépose une boule de viande, écrase-la immédiatement avec une spatule métallique en appuyant fort pendant 10 secondes.",
+    "Sale et poivre la face supérieure. Ajoute une noix de beurre sur le bord et laisse cuire 2 min. Retourne le steak, ajoute une tranche de cheddar et laisse fondre 1 min.",
+    "Répète l’opération pour les 3 autres steaks.",
+    "Grille légèrement les pains à burger au beurre (5 g par pain) pendant 30 secondes dans la même poêle.",
+    "Monte les burgers : sauce sur la base, steak fromagé, oignons fondus, cornichons, sauce sur le dessus. Referme.",
+    "Presse légèrement et sert immédiatement."
+  ],
+  "conseil": "Pour un smash parfait, utilise une poêle en fonte ou une plaque en acier bien chaude. Et surtout, ne touche plus à la viande une fois écrasée : c’est la clé pour une croûte caramélisée !",
+  "anecdote": "Le smash burger est né dans les années 1950 aux États-Unis, popularisé par les diners où l’on écrasait la viande à la main pour une cuisson ultra-rapide. Aujourd’hui, c’est un incontournable de la street food, même en France !",
+  "equilibre": "Accompagne ton burger de frites de patate douce (recette ci-dessous) et d’une salade verte croquante avec une vinaigrette légère pour équilibrer les apports en fibres et vitamines."
+}

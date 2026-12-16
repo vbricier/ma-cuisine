@@ -1,0 +1,82 @@
+{
+  "id": "katsu-sando",
+  "titre": "Katsu sando, sandwich au porc pané",
+  "categorie": "Cuisine japonaise",
+  "themes": [
+    "japonaise",
+    "streetfood"
+  ],
+  "saisons": [
+    "toutes"
+  ],
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "45 min",
+  "portions": 2,
+  "emoji": "🍔",
+  "ingredients": [
+    {
+      "nom": "escalope de porc",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "farine",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "œuf",
+      "quantite": "1",
+      "allergene": true
+    },
+    {
+      "nom": "chapure de panko",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "sauce tonkatsu",
+      "quantite": "4 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "pain de mie blanc",
+      "quantite": "4 tranches",
+      "allergene": true
+    },
+    {
+      "nom": "beurre",
+      "quantite": "20 g",
+      "allergene": true
+    },
+    {
+      "nom": "chou blanc",
+      "quantite": "50 g",
+      "allergene": false
+    },
+    {
+      "nom": "mayonnaise japonaise",
+      "quantite": "2 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "huile de friture",
+      "quantite": "500 ml",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffe ton four à 100°C pour garder les escalopes au chaud après friture.",
+    "Assaisonne les escalopes de porc avec du sel et du poivre. Passe-les dans la farine, puis dans l’œuf battu, et enfin dans la chapelure de panko en appuyant bien.",
+    "Fais chauffer l’huile à 170°C dans une casserole. Fais frire les escalopes 4-5 min de chaque côté jusqu’à ce qu’elles soient bien dorées.",
+    "Égoutte-les sur du papier absorbant et place-les au four pour les garder croustillantes.",
+    "Émince finement le chou blanc et fais-le légèrement dégorger à l’eau froide. Égoutte bien.",
+    "Étale la sauce tonkatsu sur deux tranches de pain de mie. Ajoute une couche de mayonnaise sur les deux autres tranches.",
+    "Dépose une escalope panée sur une tranche saucée, ajoute du chou et referme avec la tranche mayonnaisée.",
+    "Appuie légèrement et coupe en deux en diagonale."
+  ],
+  "conseil": "Pour un panko encore plus croustillant, passe les escalopes une deuxième fois dans l’œuf et la chapelure. Et si tu veux gagner du temps, utilise des escalopes déjà fines !",
+  "anecdote": "Le katsu sando est né au XIXe siècle, inspiré des cotoletas (escalopes panées) portugaises. Il est devenu un incontournable des bento et des repas rapides au Japon.",
+  "equilibre": "Accompagne ce sandwich riche d’une salade de concombre vinaigré et d’un thé vert pour équilibrer l’assiette."
+}

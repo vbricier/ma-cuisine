@@ -1,0 +1,67 @@
+{
+  "id": "frites-patate-douce-paprika",
+  "titre": "Frites de patate douce au paprika",
+  "categorie": "Street food",
+  "themes": [
+    "streetfood",
+    "vegetarien"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 1,
+  "cout": 1,
+  "temps": "30 min",
+  "portions": 4,
+  "emoji": "🍠",
+  "ingredients": [
+    {
+      "nom": "patates douces",
+      "quantite": "800 g",
+      "allergene": false
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "3 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "paprika fumé",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "sel fin",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "poivre noir",
+      "quantite": "1/2 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "ail en poudre",
+      "quantite": "1/2 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "persil frais haché",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffe ton four à 220°C (chaleur tournante si possible). Chemise une plaque de cuisson de papier sulfurisé.",
+    "Lave et coupe les patates douces en bâtonnets de 1 cm d’épaisseur (pas besoin de les éplucher si elles sont bio).",
+    "Dans un saladier, mélange les bâtonnets avec l’huile d’olive, le paprika, l’ail en poudre, le sel et le poivre jusqu’à ce qu’ils soient bien enrobés.",
+    "Étale les frites sur la plaque en une seule couche, sans les entasser. Enfourne pour 20 min.",
+    "Retourne les frites à mi-cuisson (après 10 min) pour une cuisson homogène.",
+    "Vérifie la cuisson : elles doivent être dorées et croustillantes. Si nécessaire, prolonge de 5 min.",
+    "Sors les frites du four, saupoudre de persil frais et sert chaud."
+  ],
+  "conseil": "Pour des frites encore plus croustillantes, trempe les bâtonnets dans l’eau froide 30 min avant la cuisson pour éliminer l’excès d’amidon. Et surtout, ne les entasse pas sur la plaque !",
+  "anecdote": "La patate douce, originaire d’Amérique centrale, était déjà cultivée il y a plus de 5 000 ans. Les Aztèques l’appelaient « camote » et la considéraient comme un aliment sacré.",
+  "equilibre": "Ces frites riches en bêta-carotène se marient parfaitement avec une protéine comme un burger végétarien ou du poulet grillé, et une portion de légumes crus (carottes râpées, concombre) pour l’apport en eau et vitamines."
+}

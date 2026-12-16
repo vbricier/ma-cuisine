@@ -1,0 +1,21 @@
+{
+  "id": "moules",
+  "nom": "La moule de bouchot",
+  "emoji": "🦪",
+  "categorie": "poisson",
+  "mots": [
+    "moule"
+  ],
+  "provenance": "Les bouchots (pieux en bois) sont une technique française inventée au XIIIe siècle en Bretagne. Aujourd'hui, la Normandie et la Bretagne dominent la production.",
+  "saison": "De septembre à avril, hors des mois en 'R' (mai à août) pour éviter la période de reproduction.",
+  "cuisson": "Cuites 5-10 min à la vapeur avec échalotes, vin blanc et persil. Jette celles qui ne se ferment pas après cuisson !",
+  "accords": [
+    "vin blanc sec",
+    "ail",
+    "crème fraîche",
+    "frites",
+    "ciboulette",
+    "pain de campagne"
+  ],
+  "info": "Une moule peut filtrer jusqu'à 20 litres d'eau par jour, ce qui en fait un excellent indicateur de la qualité de l'eau."
+}

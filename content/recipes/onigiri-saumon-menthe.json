@@ -1,0 +1,77 @@
+{
+  "id": "onigiri-saumon-menthe",
+  "titre": "Onigiri au saumon, bouchées de riz",
+  "categorie": "Cuisine japonaise",
+  "themes": [
+    "japonaise",
+    "asiatique"
+  ],
+  "saisons": [
+    "printemps",
+    "ete"
+  ],
+  "difficulte": 1,
+  "cout": 2,
+  "temps": "30 min",
+  "portions": 4,
+  "emoji": "🍙",
+  "ingredients": [
+    {
+      "nom": "riz japonais (riz rond)",
+      "quantite": "300 g",
+      "allergene": false
+    },
+    {
+      "nom": "saumon frais",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "feuilles de nori (algues séchées)",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "menthe fraîche",
+      "quantite": "10 feuilles",
+      "allergene": false
+    },
+    {
+      "nom": "vinaigre de riz",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "sucre",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "sel",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "sauce soja",
+      "quantite": "1 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "gingembre râpé",
+      "quantite": "1 c. à café",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Rince le riz à l’eau froide jusqu’à ce que l’eau soit claire. Fais-le cuire dans une casserole avec 375 ml d’eau (ou au cuiseur à riz). Laisse reposer 10 min à couvert après cuisson.",
+    "Pendant ce temps, coupe le saumon en petits dés. Dans un bol, mélange le vinaigre de riz, le sucre et le sel. Ajoute le saumon et laisse mariner 10 min.",
+    "Égoutte le saumon et ajoute la menthe ciselée et le gingembre râpé. Mélange délicatement.",
+    "Humidifie tes mains avec de l’eau salée pour éviter que le riz ne colle. Prends une poignée de riz (environ 80 g) et aplatis-la dans ta paume.",
+    "Ajoute une cuillère à café de mélange saumon-menthe au centre du riz. Referme en forme de triangle ou de boule.",
+    "Enroule une bande de nori autour de la base de l’onigiri pour le décorer.",
+    "Répète l’opération jusqu’à épuisement des ingrédients."
+  ],
+  "conseil": "Pour des onigiri encore plus moelleux, laisse refroidir le riz 5 min avant de les façonner. Et si tu veux un effet croustillant, passe rapidement les onigiri à la poêle avant de les servir !",
+  "anecdote": "Les onigiri existent depuis plus de 2000 ans au Japon ! À l’origine, ils étaient enveloppés dans des feuilles de bambou pour les conserver pendant les voyages.",
+  "equilibre": "Accompagne ces onigiri d’une soupe miso légère et de légumes marinés (tsukemono) pour un repas équilibré et traditionnel."
+}

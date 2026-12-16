@@ -1,0 +1,21 @@
+{
+  "id": "amande",
+  "nom": "L'amande",
+  "emoji": "🌰",
+  "categorie": "vegetal",
+  "mots": [
+    "amande"
+  ],
+  "provenance": "Issue des régions arides du Moyen-Orient, elle est cultivée depuis 4 000 ans. Aujourd’hui, la Californie produit 80% de l’amande mondiale.",
+  "saison": "Récolte de fin août à octobre, mais disponible toute l’année séchée.",
+  "cuisson": "Blanchir 1 min dans l’eau bouillante pour enlever la peau. Griller 8-10 min à 180°C pour un croquant parfait.",
+  "accords": [
+    "pêche",
+    "abricot",
+    "saumon",
+    "curry",
+    "tahini",
+    "citron"
+  ],
+  "info": "L’amande est une graine, pas une noix ! Elle contient du cyanure à l’état brut (en très faible quantité), neutralisé par la cuisson."
+}

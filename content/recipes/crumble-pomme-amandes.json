@@ -1,0 +1,78 @@
+{
+  "id": "crumble-pomme-amandes",
+  "titre": "Crumble pommes-amandes du dimanche",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "patisserie",
+    "francaise"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 1,
+  "cout": 1,
+  "temps": "45 min",
+  "portions": 6,
+  "emoji": "🍏",
+  "ingredients": [
+    {
+      "nom": "pommes (type Boskoop ou Canada)",
+      "quantite": "1 kg",
+      "allergene": false
+    },
+    {
+      "nom": "farine T55",
+      "quantite": "150 g",
+      "allergene": true
+    },
+    {
+      "nom": "beurre froid",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "sucre roux",
+      "quantite": "100 g",
+      "allergene": false
+    },
+    {
+      "nom": "amandes en poudre",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "cannelle en poudre",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "jus de citron",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "extrait de vanille",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "sel",
+      "quantite": "1 pincée",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffe ton four à 180°C (th.6).",
+    "Épluche et coupe les pommes en dés. Arrose-les de jus de citron pour éviter qu’elles ne noircissent.",
+    "Dans une casserole, fais compoter les pommes à feu moyen avec 50 g de sucre roux, la cannelle et la vanille pendant 10 min, jusqu’à ce qu’elles soient tendres mais pas en purée.",
+    "Répartis la compote dans un plat à gratin (environ 20x20 cm).",
+    "Dans un saladier, mélange la farine, les amandes en poudre, le reste de sucre roux et le sel. Ajoute le beurre coupé en morceaux et sable du bout des doigts jusqu’à obtenir une texture sableuse.",
+    "Recouvre les pommes avec la pâte à crumble en tassant légèrement.",
+    "Enfourne pour 25-30 min, jusqu’à ce que le dessus soit bien doré.",
+    "Laisse tiédir avant de servir, idéalement avec une boule de glace vanille."
+  ],
+  "conseil": "Pour un crumble encore plus croustillant, ajoute une poignée de flocons d’avoine dans la pâte. Et si tu veux un côté gourmand, saupoudre un peu de sucre glace avant de servir !",
+  "anecdote": "Le crumble est un dessert typiquement britannique, apparu au début du XXe siècle. Son nom vient de l’anglais 'to crumble' (s’effriter), en référence à sa pâte croustillante. En France, il s’est popularisé dans les années 1980, souvent revisité avec des fruits de saison.",
+  "equilibre": "Sers-le avec un fromage blanc 0% ou un yaourt grec pour les protéines, et une poignée de noix pour les oméga-3. Un thé chaud ou un café complètent ce dessert réconfortant."
+}

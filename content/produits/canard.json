@@ -1,0 +1,22 @@
+{
+  "id": "canard",
+  "nom": "Le canard",
+  "emoji": "🦆",
+  "categorie": "viande",
+  "mots": [
+    "canard",
+    "magret"
+  ],
+  "provenance": "Domestiqué en Asie il y a 4 000 ans, il est aujourd'hui élevé en France, notamment dans le Sud-Ouest (magret de canard du Périgord) et en Alsace (pour la choucroute).",
+  "saison": "Toute l'année, mais les canards sauvages se chassent en automne/hiver.",
+  "cuisson": "Magret poêlé 4-5 min par côté à feu moyen (peau vers le bas d'abord), puis repos 10 min. Confit : cuisson 2h à 100°C dans sa graisse.",
+  "accords": [
+    "miel",
+    "figues",
+    "cerises",
+    "vin rouge",
+    "pommes",
+    "noix"
+  ],
+  "info": "Le foie gras est obtenu en gavant les canards avec du maïs, une pratique controversée mais traditionnelle dans le Sud-Ouest depuis le XVe siècle."
+}

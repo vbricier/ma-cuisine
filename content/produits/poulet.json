@@ -1,0 +1,21 @@
+{
+  "id": "poulet",
+  "nom": "Le poulet",
+  "emoji": "🍗",
+  "categorie": "viande",
+  "mots": [
+    "poulet"
+  ],
+  "provenance": "Domestiqué il y a plus de 8 000 ans en Asie, il est aujourd'hui élevé dans toute la France. Les labels 'Poulet de Bresse' ou 'Poulet Fermier' garantissent une alimentation et un élevage de qualité.",
+  "saison": "Toute l'année.",
+  "cuisson": "Rôti à 180°C pendant 1h15 (20 min par kg + 10 min), ou poêlé 6-8 min par côté pour des blancs. Vérifie que la température interne atteint 75°C.",
+  "accords": [
+    "herbes de Provence",
+    "ail",
+    "citron",
+    "moutarde",
+    "champignons",
+    "vin blanc"
+  ],
+  "info": "Le poulet est l'animal le plus nombreux sur Terre : il y en a plus que d'humains !"
+}

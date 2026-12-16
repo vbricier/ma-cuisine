@@ -1,0 +1,88 @@
+{
+  "id": "risotto-citron-petits-pois",
+  "titre": "Risotto citron-petits pois, le printemps en bouche",
+  "categorie": "Cuisine novatrice",
+  "themes": [
+    "novatrice",
+    "italienne",
+    "vegetarien"
+  ],
+  "saisons": [
+    "printemps",
+    "ete"
+  ],
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "50 min",
+  "portions": 4,
+  "emoji": "🍋",
+  "ingredients": [
+    {
+      "nom": "riz Arborio ou Carnaroli",
+      "quantite": "320 g",
+      "allergene": false
+    },
+    {
+      "nom": "petits pois frais",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "oignon nouveau",
+      "quantite": "2 unités",
+      "allergene": false
+    },
+    {
+      "nom": "vin blanc sec",
+      "quantite": "10 cl",
+      "allergene": true
+    },
+    {
+      "nom": "bouillon de légumes chaud",
+      "quantite": "1 L",
+      "allergene": false
+    },
+    {
+      "nom": "parmesan râpé",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "beurre",
+      "quantite": "30 g",
+      "allergene": true
+    },
+    {
+      "nom": "zeste de citron bio",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "jus de citron",
+      "quantite": "3 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "menthe fraîche",
+      "quantite": "10 feuilles",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Dans une casserole, fais revenir les oignons émincés dans l’huile d’olive à feu doux pendant 3 min jusqu’à ce qu’ils deviennent translucides.",
+    "Ajoute le riz et remue 2 min pour le nacrer. Verse le vin blanc et laisse réduire à feu moyen jusqu’à évaporation.",
+    "Incorpore le bouillon chaud louche par louche, en remuant constamment. Attends que le liquide soit absorbé avant d’en ajouter une nouvelle fois (compte environ 18-20 min de cuisson).",
+    "À mi-cuisson, ajoute les petits pois et le zeste de citron. Continue de remuer.",
+    "Hors du feu, incorpore le beurre, le parmesan, le jus de citron et la menthe ciselée. Rectifie l’assaisonnement.",
+    "Couvre et laisse reposer 2 min avant de servir.",
+    "Dresse dans des assiettes creuses et parsème de zestes de citron et de feuilles de menthe pour la touche finale."
+  ],
+  "conseil": "Le secret d’un risotto crémeux ? Un bouillon bien chaud ajouté progressivement et un remuage constant pour libérer l’amidon du riz. Et si tu veux un effet ultra-onctueux, ajoute une noix de beurre en fin de cuisson, c’est magique !",
+  "anecdote": "Le risotto est né dans la plaine du Pô au XIXe siècle, grâce à une culture intensive du riz introduite par les Arabes. La légende raconte que le premier risotto au safran (risotto alla Milanese) aurait été créé par accident lors d’un mariage, où un apprenti aurait renversé du safran dans la préparation !",
+  "equilibre": "Pour un repas complet, serve ce risotto avec une poêlée d’asperges vertes et une salade de roquette aux noix (attention aux fruits à coque)."
+}

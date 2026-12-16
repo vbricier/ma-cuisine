@@ -1,0 +1,22 @@
+{
+  "id": "potimarron",
+  "nom": "Le potimarron",
+  "emoji": "🎃",
+  "categorie": "vegetal",
+  "mots": [
+    "potimarron",
+    "potiron"
+  ],
+  "provenance": "Originaire du Japon, il a été introduit en France au XIXe siècle. Aujourd'hui, il est surtout cultivé en Bretagne, en Provence et dans le Val de Loire.",
+  "saison": "Automne et hiver, de septembre à mars.",
+  "cuisson": "Rôtis à 180°C pendant 30-40 min avec un filet d'huile d'olive, ou en soupe après 20 min de cuisson à l'eau.",
+  "accords": [
+    "noix",
+    "châtaignes",
+    "fromage de chèvre",
+    "lardons",
+    "crème fraîche",
+    "curry"
+  ],
+  "info": "Son nom vient de la contraction de 'potiron' et 'marron' à cause de sa saveur rappelant la châtaigne."
+}

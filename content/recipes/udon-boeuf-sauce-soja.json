@@ -1,0 +1,82 @@
+{
+  "id": "udon-boeuf-sauce-soja",
+  "titre": "Nouilles udon sautées au bœuf",
+  "categorie": "Cuisine japonaise",
+  "themes": [
+    "japonaise",
+    "asiatique"
+  ],
+  "saisons": [
+    "toutes"
+  ],
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "30 min",
+  "portions": 4,
+  "emoji": "🍜",
+  "ingredients": [
+    {
+      "nom": "nouilles udon fraîches",
+      "quantite": "400 g",
+      "allergene": true
+    },
+    {
+      "nom": "bœuf (rumsteck ou bavette)",
+      "quantite": "300 g",
+      "allergene": false
+    },
+    {
+      "nom": "sauce soja",
+      "quantite": "3 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "oignon rouge",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "carotte",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "gingembre frais",
+      "quantite": "20 g",
+      "allergene": false
+    },
+    {
+      "nom": "huile de sésame",
+      "quantite": "1 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "sucre",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "piment rouge (optionnel)",
+      "quantite": "1",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Épluche et coupe l’oignon en fines lamelles. Épluche et râpe la carotte. Émince finement l’ail et le gingembre.",
+    "Coupe le bœuf en fines tranches contre le sens des fibres.",
+    "Dans un bol, mélange la sauce soja, le sucre, l’huile de sésame et l’ail émincé.",
+    "Fais chauffer une poêle à feu vif avec un filet d’huile. Ajoute le bœuf et fais-le sauter 3-4 min jusqu’à ce qu’il soit bien doré. Réserve.",
+    "Dans la même poêle, fais revenir l’oignon, la carotte et le gingembre 5 min à feu moyen.",
+    "Ajoute les nouilles udon égouttées et le bœuf réservé. Verse la sauce et mélange bien pendant 3 min.",
+    "Si tu aimes épicé, ajoute le piment rouge émincé en fin de cuisson.",
+    "Sers immédiatement, bien chaud."
+  ],
+  "conseil": "Pour des nouilles encore plus savoureuses, fais-les blanchir 1 min dans l’eau bouillante avant de les sauter. Et n’hésite pas à ajouter un peu de mirin pour adoucir la sauce !",
+  "anecdote": "Les udon, ces nouilles épaisses et moelleuses, sont apparues au Japon au VIIIe siècle, inspirées des nouilles chinoises. Elles étaient à l’origine réservées à l’aristocratie avant de devenir un plat populaire.",
+  "equilibre": "Accompagne ce plat d’une salade de chou asiatique croquant et d’un bol de miso pour un repas complet et équilibré."
+}

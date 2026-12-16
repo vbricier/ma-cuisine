@@ -1,0 +1,22 @@
+{
+  "id": "boeuf",
+  "nom": "Le bœuf",
+  "emoji": "🥩",
+  "categorie": "viande",
+  "mots": [
+    "bœuf",
+    "boeuf"
+  ],
+  "provenance": "Élevé en France depuis la préhistoire, les races comme la Charolaise, la Limousine ou la Blonde d'Aquitaine sont réputées. La viande AOP comme le 'Bœuf de Bazas' est très prisée.",
+  "saison": "Toute l'année, mais les morceaux à griller sont meilleurs en été.",
+  "cuisson": "Saisi 2-3 min par côté à feu vif pour un steak saignant, puis repos 5 min. Pour un bourguignon, mijote 3h à feu doux.",
+  "accords": [
+    "poivre",
+    "vin rouge",
+    "ail",
+    "thym",
+    "champignons",
+    "oignons"
+  ],
+  "info": "La France compte plus de 1 200 races bovines dans le monde, mais seulement une centaine sont encore élevées aujourd'hui."
+}

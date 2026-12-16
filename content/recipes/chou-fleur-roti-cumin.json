@@ -1,0 +1,83 @@
+{
+  "id": "chou-fleur-roti-cumin",
+  "titre": "Chou-fleur entier rôti au cumin",
+  "categorie": "Cuisine novatrice",
+  "themes": [
+    "novatrice",
+    "vegetarien"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 2,
+  "cout": 1,
+  "temps": "1h10",
+  "portions": 4,
+  "emoji": "🥦",
+  "ingredients": [
+    {
+      "nom": "chou-fleur entier",
+      "quantite": "1 unité (environ 1 kg)",
+      "allergene": false
+    },
+    {
+      "nom": "cumin en poudre",
+      "quantite": "2 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "paprika fumé",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "ail en poudre",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "4 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "jus de citron",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "persil frais",
+      "quantite": "1 bouquet",
+      "allergene": false
+    },
+    {
+      "nom": "sel",
+      "quantite": "au goût",
+      "allergene": false
+    },
+    {
+      "nom": "poivre noir",
+      "quantite": "au goût",
+      "allergene": false
+    },
+    {
+      "nom": "yaourt grec",
+      "quantite": "150 g",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Préchauffe ton four à 200°C (thermostat 6-7).",
+    "Retire les premières feuilles du chou-fleur et coupe la base du tronc pour qu’il tienne droit. Lave-le à l’eau froide et essuie-le.",
+    "Dans un bol, mélange l’huile d’olive, le cumin, le paprika, l’ail en poudre, le jus de citron, du sel et du poivre.",
+    "Badigeonne généreusement le chou-fleur avec ce mélange, en insistant sur les interstices entre les fleurettes.",
+    "Dépose le chou-fleur sur une plaque recouverte de papier sulfurisé, côté tronc vers le bas. Enfourne pour 50 à 60 min, jusqu’à ce qu’il soit doré et tendre (vérifie avec la pointe d’un couteau).",
+    "À mi-cuisson, retourne-le délicatement pour une cuisson homogène.",
+    "À la sortie du four, laisse tiédir 5 min puis parsème de persil ciselé.",
+    "Serre avec le yaourt grec mélangé à un peu de jus de citron, de sel et de cumin."
+  ],
+  "conseil": "Pour un chou-fleur ultra-fondant, couvre-le de papier aluminium pendant les 30 premières minutes de cuisson, puis retire-le pour qu’il dore. Et si tu veux un effet croustillant, saupoudre-le de chapelure avant les 10 dernières minutes !",
+  "anecdote": "Le chou-fleur était déjà apprécié dans l’Antiquité : les Romains l’appelaient « cyma » et le considéraient comme un mets raffiné. Il a été introduit en France par Catherine de Médicis au XVIe siècle.",
+  "equilibre": "Pour un repas équilibré, accompagne ce plat d’une purée de patates douces et d’une salade d’endives aux noix (attention aux fruits à coque) pour un apport en glucides complexes et en vitamines."
+}

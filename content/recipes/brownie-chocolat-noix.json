@@ -1,0 +1,75 @@
+{
+  "id": "brownie-chocolat-noix",
+  "titre": "Brownie chocolat-noix, fudge à l'intérieur",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "patisserie"
+  ],
+  "saisons": [
+    "toutes"
+  ],
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "40 min",
+  "portions": 9,
+  "emoji": "🍫",
+  "ingredients": [
+    {
+      "nom": "chocolat noir 70%",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "beurre",
+      "quantite": "150 g",
+      "allergene": true
+    },
+    {
+      "nom": "sucre",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "œufs",
+      "quantite": "4",
+      "allergene": true
+    },
+    {
+      "nom": "farine",
+      "quantite": "80 g",
+      "allergene": true
+    },
+    {
+      "nom": "noix",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "extrait de vanille",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "sel",
+      "quantite": "1 pincée",
+      "allergene": false
+    },
+    {
+      "nom": "cacao en poudre non sucré",
+      "quantite": "20 g",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffe ton four à 180°C (th.6). Beurre et farine un moule carré de 20 cm.",
+    "Fais fondre le chocolat et le beurre au bain-marie ou au micro-ondes (par intervalles de 30 sec).",
+    "Dans un saladier, fouette les œufs et le sucre jusqu’à ce que le mélange blanchisse légèrement.",
+    "Incorpore le chocolat fondu tiède, puis la vanille.",
+    "Ajoute la farine et le cacao tamisés, puis les noix concassées. Mélange juste assez pour homogénéiser.",
+    "Verse la pâte dans le moule et enfourne pour 20-25 min. Le brownie doit être légèrement tremblotant au centre.",
+    "Laisse refroidir complètement avant de découper en carrés (au moins 1h, idéalement 2h)."
+  ],
+  "conseil": "Pour un effet 'fudge' garanti, ne surcuis pas ! Le centre doit rester moelleux. Et si tu veux un brownie encore plus fondant, remplace 20 g de farine par de la poudre d’amande.",
+  "anecdote": "Le brownie est apparu à la fin du XIXe siècle aux États-Unis, inspiré par les 'brown cakes' anglais. Son nom viendrait de sa couleur… ou du Brown Palace Hotel à Denver, où il aurait été servi pour la première fois !",
+  "equilibre": "Accompagne-le d’une salade de fruits acidulés (orange, kiwi) pour contrebalancer le sucré, ou d’une boule de sorbet citron pour un contraste rafraîchissant."
+}

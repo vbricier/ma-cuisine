@@ -1,0 +1,21 @@
+{
+  "id": "aubergine",
+  "nom": "L'aubergine",
+  "emoji": "🍆",
+  "categorie": "vegetal",
+  "mots": [
+    "aubergine"
+  ],
+  "provenance": "Originaire d’Inde, elle a été introduite en Europe par les Arabes au Moyen Âge. Aujourd’hui, la Chine et l’Inde en sont les premiers producteurs.",
+  "saison": "De juillet à septembre, avec une meilleure saveur en plein été.",
+  "cuisson": "Dégorger 30 min avec du sel pour enlever l’amertume, puis rôtir 20 min à 200°C ou griller à la poêle 8-10 min.",
+  "accords": [
+    "tomate",
+    "ail",
+    "persil",
+    "mouton",
+    "tahini",
+    "parmesan"
+  ],
+  "info": "L’aubergine était autrefois appelée « pomme de la folie » car on la croyait toxique (elle contient de la solanine, mais en quantité infime)."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "noisette",
+  "nom": "La noisette",
+  "emoji": "🌰",
+  "categorie": "vegetal",
+  "mots": [
+    "noisette"
+  ],
+  "provenance": "Originaire d’Asie Mineure et d’Europe du Sud, elle est cultivée depuis l’Antiquité. La Turquie et l’Italie en sont les principaux producteurs.",
+  "saison": "De septembre à novembre, selon les variétés.",
+  "cuisson": "Torréfie 10-15 min à 160°C au four pour rehausser son goût. À ajouter en fin de cuisson pour les plats salés.",
+  "accords": [
+    "chocolat",
+    "café",
+    "poulet",
+    "endive",
+    "fromage de chèvre",
+    "miel"
+  ],
+  "info": "La noisette est techniquement un akène (fruit à coque) et non une noix. Elle peut pousser jusqu’à 8 mètres de haut !"
+}

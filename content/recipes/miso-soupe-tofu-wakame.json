@@ -1,0 +1,72 @@
+{
+  "id": "miso-soupe-tofu-wakame",
+  "titre": "Soupe miso tofu-wakame",
+  "categorie": "Cuisine japonaise",
+  "themes": [
+    "japonaise",
+    "asiatique",
+    "vegetarien"
+  ],
+  "saisons": [
+    "toutes"
+  ],
+  "difficulte": 1,
+  "cout": 1,
+  "temps": "15 min",
+  "portions": 4,
+  "emoji": "🥣",
+  "ingredients": [
+    {
+      "nom": "pâte de miso blanc",
+      "quantite": "3 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "dashi (bouillon japonais végétal)",
+      "quantite": "1 L",
+      "allergene": false
+    },
+    {
+      "nom": "tofu soyeux",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "algues wakame séchées",
+      "quantite": "10 g",
+      "allergene": false
+    },
+    {
+      "nom": "oignon nouveau",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "champignons shiitake séchés",
+      "quantite": "4",
+      "allergene": false
+    },
+    {
+      "nom": "gingembre frais râpé",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "graines de sésame",
+      "quantite": "1 c. à café",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Fais tremper les algues wakame et les champignons shiitake dans de l’eau tiède pendant 10 min. Égoutte et coupe les champignons en lamelles.",
+    "Dans une casserole, porte le dashi à ébullition. Ajoute le gingembre et les champignons shiitake. Laisse mijoter 3 min.",
+    "Baisse le feu et ajoute la pâte de miso. Mélange bien pour la diluer (ne pas faire bouillir).",
+    "Ajoute le tofu coupé en dés et les algues wakame. Laisse chauffer 2 min à feu très doux.",
+    "Émince finement l’oignon nouveau.",
+    "Répartis la soupe dans des bols, parsème d’oignon nouveau et de graines de sésame.",
+    "Serve immédiatement pour profiter des arômes du miso."
+  ],
+  "conseil": "Pour une soupe encore plus onctueuse, utilise du tofu soyeux et mélange-le légèrement avec un peu de bouillon avant de l’ajouter. Et surtout, ne fais jamais bouillir le miso : il deviendrait amer !",
+  "anecdote": "La soupe miso est un incontournable de la cuisine japonaise, souvent servie au petit-déjeuner. Son origine remonte au VIIe siècle, où elle était déjà consommée par les moines bouddhistes pour ses vertus nutritionnelles.",
+  "equilibre": "Accompagne cette soupe de riz blanc et d’une salade de légumes frais (comme du concombre ou des radis) pour un repas léger et équilibré."
+}

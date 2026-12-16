@@ -1,0 +1,79 @@
+{
+  "id": "panini-caprese",
+  "titre": "Panini caprese, tomate-mozzarella-basilic",
+  "categorie": "Street food",
+  "themes": [
+    "streetfood",
+    "italienne",
+    "vegetarien"
+  ],
+  "saisons": [
+    "printemps",
+    "ete"
+  ],
+  "difficulte": 1,
+  "cout": 2,
+  "temps": "15 min",
+  "portions": 2,
+  "emoji": "🥪",
+  "ingredients": [
+    {
+      "nom": "pain ciabatta ou panini",
+      "quantite": "2",
+      "allergene": true
+    },
+    {
+      "nom": "mozzarella fresca",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "tomates anciennes",
+      "quantite": "2 grosses",
+      "allergene": false
+    },
+    {
+      "nom": "basilic frais",
+      "quantite": "10 feuilles",
+      "allergene": false
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "vinaigre balsamique",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "sel de Malte ou sel fin",
+      "quantite": "au goût",
+      "allergene": false
+    },
+    {
+      "nom": "poivre noir",
+      "quantite": "au goût",
+      "allergene": false
+    },
+    {
+      "nom": "pesto (optionnel)",
+      "quantite": "2 c. à café",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Coupe les paninis en deux dans le sens de la longueur, sans les séparer complètement (pour former une poche).",
+    "Lave et coupe les tomates en tranches épaisses. Égoutte la mozzarella et coupe-la en tranches.",
+    "Dans un bol, mélange l’huile d’olive et le vinaigre balsamique avec une pincée de sel et de poivre pour une vinaigrette rapide.",
+    "Badigeonne l’intérieur des paninis avec un peu de vinaigrette (ou de pesto si tu en as).",
+    "Garnis chaque panini avec une couche de mozzarella, puis les tranches de tomate. Sale et poivre légèrement.",
+    "Ajoute les feuilles de basilic fraîches. Referme les paninis.",
+    "Fais chauffer une poêle ou un grill à feu moyen. Dépose les paninis et appuie légèrement avec une spatule pour les aplatir. Fais griller 2-3 min de chaque côté jusqu’à ce qu’ils soient dorés et que la mozzarella commence à fondre.",
+    "Sers immédiatement, coupés en deux si tu veux."
+  ],
+  "conseil": "Pour éviter que le panini ne devienne mou, grille-le rapidement à feu vif. Et si tu veux un effet pro, ajoute une touche de pesto maison entre la mozzarella et la tomate !",
+  "anecdote": "La caprese est un hommage aux couleurs du drapeau italien : le rouge de la tomate, le blanc de la mozzarella et le vert du basilic. Ce plat simple est né sur l’île de Capri dans les années 1920, comme en-cas pour les pêcheurs.",
+  "equilibre": "Ce panini léger mais gourmand se suffit à lui-même pour un déjeuner rapide. Pour un repas complet, accompagne-le d’une soupe froide (comme un gazpacho) ou d’une salade de roquette aux noix pour l’apport en oméga-3."
+}

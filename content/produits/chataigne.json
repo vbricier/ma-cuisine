@@ -1,0 +1,23 @@
+{
+  "id": "chataigne",
+  "nom": "La châtaigne",
+  "emoji": "🌰",
+  "categorie": "vegetal",
+  "mots": [
+    "châtaigne",
+    "chataigne",
+    "marron"
+  ],
+  "provenance": "Originaire d’Asie Mineure, elle a nourri les populations européennes pendant des siècles. Aujourd’hui, la France (Ardèche, Corse) et l’Italie en sont les principaux producteurs.",
+  "saison": "De septembre à décembre, avec un pic en octobre-novembre.",
+  "cuisson": "Inciser la coque avant cuisson pour éviter qu’elle n’explose. Rôtir 20-25 min à 200°C ou bouillir 30 min dans l’eau.",
+  "accords": [
+    "lard",
+    "chou",
+    "crème",
+    "miel",
+    "vin rouge",
+    "champignons"
+  ],
+  "info": "La châtaigne était surnommée « l’arbre à pain » car elle a sauvé de la famine des générations entières. Un marron est une châtaigne… mais une châtaigne n’est pas toujours un marron !"
+}

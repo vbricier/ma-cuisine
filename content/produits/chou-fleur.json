@@ -1,0 +1,22 @@
+{
+  "id": "chou-fleur",
+  "nom": "Le chou-fleur",
+  "emoji": "🥦",
+  "categorie": "vegetal",
+  "mots": [
+    "chou-fleur",
+    "chou fleur"
+  ],
+  "provenance": "Apparu en Asie Mineure, il a été popularisé en Europe par les Arabes au Moyen Âge. La Bretagne et la Picardie sont aujourd'hui les principales régions productrices en France.",
+  "saison": "Toute l'année, mais surtout de septembre à juin.",
+  "cuisson": "Blanchi 10 min à l'eau bouillante salée, ou grillé au four à 200°C pendant 20 min avec de l'huile et des épices.",
+  "accords": [
+    "béchamel",
+    "cumin",
+    "citron",
+    "anchovies",
+    "parmesan",
+    "noix de muscade"
+  ],
+  "info": "Il existe des variétés violettes, vertes ou orange, comme le 'Violet de Sicile' ou le 'Romanesco'."
+}

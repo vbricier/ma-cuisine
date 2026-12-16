@@ -1,0 +1,22 @@
+{
+  "id": "chou-noir",
+  "nom": "Le chou kale (chou noir)",
+  "emoji": "🥬",
+  "categorie": "vegetal",
+  "mots": [
+    "kale",
+    "chou noir"
+  ],
+  "provenance": "Cultivé depuis l'Antiquité en Europe du Nord, le kale était une base alimentaire au Moyen Âge. Aujourd'hui, il est très populaire aux États-Unis et en Europe pour ses vertus nutritionnelles.",
+  "saison": "D'octobre à mars, il résiste au froid et son goût s'adoucit après les gelées.",
+  "cuisson": "Blanchis-le 2-3 min dans l'eau bouillante salée pour atténuer son amertume, puis fais-le revenir 5 min à la poêle avec un filet d'huile d'olive à feu moyen (160-180°C).",
+  "accords": [
+    "noix",
+    "pomme",
+    "bacon",
+    "parmesan",
+    "citron",
+    "ail"
+  ],
+  "info": "Le kale est l'un des légumes les plus riches en vitamine K : une portion de 100 g couvre plus de 7 fois tes besoins journaliers !"
+}

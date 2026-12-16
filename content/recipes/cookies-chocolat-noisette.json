@@ -1,0 +1,75 @@
+{
+  "id": "cookies-chocolat-noisette",
+  "titre": "Cookies chocolat-noisette, cœur fondant",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "patisserie"
+  ],
+  "saisons": [
+    "toutes"
+  ],
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "25 min",
+  "portions": 8,
+  "emoji": "🍪",
+  "ingredients": [
+    {
+      "nom": "farine T55",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "beurre doux",
+      "quantite": "120 g",
+      "allergene": true
+    },
+    {
+      "nom": "sucre roux",
+      "quantite": "150 g",
+      "allergene": false
+    },
+    {
+      "nom": "œufs",
+      "quantite": "2",
+      "allergene": true
+    },
+    {
+      "nom": "pépites de chocolat noir",
+      "quantite": "150 g",
+      "allergene": true
+    },
+    {
+      "nom": "noisettes concassées",
+      "quantite": "80 g",
+      "allergene": true
+    },
+    {
+      "nom": "levure chimique",
+      "quantite": "1 sachet (11 g)",
+      "allergene": false
+    },
+    {
+      "nom": "extrait de vanille",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "sel",
+      "quantite": "1 pincée",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffe ton four à 180°C (th.6). Tapisse une plaque de cuisson de papier sulfurisé.",
+    "Dans un saladier, mélange le beurre fondu et le sucre jusqu’à obtenir un mélange homogène.",
+    "Ajoute les œufs un à un en fouettant, puis la vanille.",
+    "Incorpore la farine et la levure tamisées, puis les pépites de chocolat et les noisettes. Mélange sans trop travailler la pâte.",
+    "Forme des boules de pâte de la taille d’une noix et dépose-les sur la plaque en les espaçant de 3 cm (elles s’étalent à la cuisson).",
+    "Enfourne pour 10-12 min : les cookies doivent être dorés mais encore mous au centre.",
+    "Laisse-les refroidir 5 min sur la plaque avant de les transférer sur une grille."
+  ],
+  "conseil": "Pour un cœur ultra-fondant, ajoute un carré de chocolat noir au centre de chaque boule avant cuisson. Et surtout, ne les cuis pas trop longtemps : ils durcissent en refroidissant !",
+  "anecdote": "Les cookies sont nés aux États-Unis au début du XXe siècle, mais leur ancêtre est un biscuit écossais, le 'shortbread'. La version avec pépites de chocolat a été inventée par Ruth Wakefield en 1938… par accident !",
+  "equilibre": "Sers-les avec un bol de fruits frais (fraises, framboises) et un thé vert pour équilibrer le sucré. Un yaourt nature en accompagnement apporte des protéines."
+}

@@ -1,0 +1,22 @@
+{
+  "id": "huitres",
+  "nom": "L'huître",
+  "emoji": "🦪",
+  "categorie": "poisson",
+  "mots": [
+    "huître",
+    "huitre"
+  ],
+  "provenance": "Consommées depuis l'Antiquité, les huîtres françaises sont surtout élevées en Bretagne (Belon), en Normandie (Isigny) et en Charente-Maritime (Marennes-Oléron).",
+  "saison": "De septembre à avril, mais évite les mois sans 'R' (mai à août).",
+  "cuisson": "Dégustées crues avec un filet de citron ou de vinaigre à l'échalote. Si tu veux les cuire, 3-4 min au four à 200°C avec beurre et persil.",
+  "accords": [
+    "vin blanc muscadet",
+    "citron",
+    "vinaigre à l'échalote",
+    "pain de seigle",
+    "beurre salé",
+    "poivre"
+  ],
+  "info": "Les huîtres changent de sexe plusieurs fois dans leur vie, selon les conditions environnementales."
+}

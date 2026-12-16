@@ -1,0 +1,21 @@
+{
+  "id": "fraise",
+  "nom": "La fraise",
+  "emoji": "🍓",
+  "categorie": "vegetal",
+  "mots": [
+    "fraise"
+  ],
+  "provenance": "Hybride européen (France, 18ème siècle) issu de variétés américaines et chiliennes. La France en est le 6ème producteur mondial.",
+  "saison": "De mai à juillet (pleine saison), mais disponible presque toute l’année sous serre.",
+  "cuisson": "À consommer crue pour préserver ses vitamines. Si cuite (confiture), 10 min à feu doux avec du sucre pour éviter l’écrasement.",
+  "accords": [
+    "crème chantilly",
+    "basilic",
+    "vinaigre balsamique",
+    "poivre",
+    "fromage blanc",
+    "champagne"
+  ],
+  "info": "Ce n’est pas un fruit au sens botanique : c’est un « faux-fruit » (le vrai fruit, ce sont les akènes à sa surface !)."
+}

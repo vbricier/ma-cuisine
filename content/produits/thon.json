@@ -1,0 +1,21 @@
+{
+  "id": "thon",
+  "nom": "Le thon",
+  "emoji": "🐟",
+  "categorie": "poisson",
+  "mots": [
+    "thon"
+  ],
+  "provenance": "Pêché en Atlantique (thon rouge) et en Méditerranée, mais aussi en Pacifique. La France est le 1er consommateur européen de thon en conserve, surtout à Saint-Jean-de-Luz.",
+  "saison": "Toute l'année, mais le thon rouge est surtout pêché de mai à octobre.",
+  "cuisson": "Saisi 2-3 min par côté à feu vif pour un steak, ou cuit 10 min au four à 180°C. Pour le thon en boîte, égoutte-le bien avant de l'utiliser.",
+  "accords": [
+    "tomates",
+    "olives",
+    "câpres",
+    "citron",
+    "huile d'olive",
+    "piment d'Espelette"
+  ],
+  "info": "Le thon rouge peut nager à plus de 70 km/h et traverser l'océan Atlantique en quelques semaines."
+}

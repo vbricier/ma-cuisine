@@ -1,0 +1,81 @@
+{
+  "id": "mapo-tofu-sichuan",
+  "titre": "Mapo tofu, le tremblant du Sichuan",
+  "categorie": "Cuisine asiatique",
+  "themes": [
+    "asiatique",
+    "vegetarien"
+  ],
+  "saisons": [
+    "toutes"
+  ],
+  "difficulte": 3,
+  "cout": 1,
+  "temps": "40 min",
+  "portions": 4,
+  "emoji": "🥢",
+  "ingredients": [
+    {
+      "nom": "tofu ferme",
+      "quantite": "400 g",
+      "allergene": true
+    },
+    {
+      "nom": "pâte de piment de Sichuan",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "pâte de soja fermenté (doubanjiang)",
+      "quantite": "1 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "ail",
+      "quantite": "3 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "gingembre frais",
+      "quantite": "20 g",
+      "allergene": false
+    },
+    {
+      "nom": "oignon nouveau",
+      "quantite": "2 tiges",
+      "allergene": false
+    },
+    {
+      "nom": "bouillon de légumes",
+      "quantite": "200 ml",
+      "allergene": false
+    },
+    {
+      "nom": "huile de sésame",
+      "quantite": "1 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "fécule de maïs",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "poivre de Sichuan moulu",
+      "quantite": "1/2 c. à café",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Fais tremper le tofu 10 min dans l’eau chaude, puis égoutte-le et coupe-le en dés de 2 cm.",
+    "Dans un wok, fais chauffer 2 c. à soupe d’huile neutre à feu moyen. Ajoute l’ail émincé et le gingembre râpé, fais revenir 1 min.",
+    "Ajoute la pâte de piment et la pâte de soja, mélange bien pendant 2 min à feu doux.",
+    "Incorpore le tofu et remue délicatement pour ne pas l’écraser. Verse le bouillon et laisse mijoter 10 min à feu doux.",
+    "Dilue la fécule dans 2 c. à soupe d’eau froide, ajoute-la au wok et mélange jusqu’à ce que la sauce épaississe.",
+    "Hors du feu, ajoute l’huile de sésame et le poivre de Sichuan. Parsème d’oignon nouveau ciselé.",
+    "Laisse reposer 5 min avant de servir pour que les saveurs se marient."
+  ],
+  "conseil": "Pour un tofu encore plus fondant, congèle-le 24h avant de le décongeler et de l’égoutter : sa texture sera parfaite !",
+  "anecdote": "Ce plat est né au 19e siècle, créé par une femme au visage marqué par la variole (d’où son nom *mapo*, 'visage de femme'). Il était à l’origine bien plus épicé qu’aujourd’hui !",
+  "equilibre": "Sers avec du riz blanc pour adoucir le piquant, et une salade de concombre vinaigrée pour rafraîchir le palais. Ajoute des brocolis vapeur pour un apport en fibres."
+}

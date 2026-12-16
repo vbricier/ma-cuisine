@@ -1,0 +1,80 @@
+{
+  "id": "cours-legumes",
+  "titre": "La cuisson des légumes",
+  "emoji": "🥕",
+  "resume": "Découvre les techniques de cuisson des légumes (ébullition, vapeur, rôtissage) et leurs impacts sur la texture, la couleur et les nutriments. Apprends à préserver le croquant et les vitamines !",
+  "lecons": [
+    {
+      "titre": "Ébullition : l’art de l’eau bouillante",
+      "texte": "Plonger les légumes dans l’eau bouillante salée (10g/L) permet une cuisson rapide. Exemple : les haricots verts gardent leur couleur verte grâce à la chlorophylle stabilisée par le sel. Mais attention, 30% des vitamines hydrosolubles (comme la vitamine C) peuvent partir dans l’eau !"
+    },
+    {
+      "titre": "Cuisson vapeur : le must pour les vitamines",
+      "texte": "La vapeur préserve jusqu’à 90% des vitamines et minéraux. Les brocolis cuits à la vapeur (10-12 min) conservent leur croquant et leur couleur vive. Astuce : utilise un panier perforé au-dessus de l’eau frémissante pour éviter le contact direct."
+    },
+    {
+      "titre": "Rôtissage : caramelisation et saveurs",
+      "texte": "Au four à 200°C, les carottes ou courgettes développent des arômes sucrés grâce à la réaction de Maillard. Le rôtissage concentre les sucres naturels (ex : une tomate rôtie passe de 2,5g à 4g de sucres/100g) mais peut assécher les légumes sans matière grasse."
+    },
+    {
+      "titre": "Le choc thermique : stop à la cuisson !",
+      "texte": "Plonger les légumes cuits dans l’eau glacée (0-4°C) arrête net la cuisson et fixe la couleur. Idéal pour les petits pois ou asperges : leur texture reste ferme. Sans cela, la chaleur résiduelle les rend mous en 2-3 minutes."
+    },
+    {
+      "titre": "Saisonnalité : hiver vs été",
+      "texte": "Les légumes d’hiver (poireaux, choux) supportent des cuissons longues (20-30 min) grâce à leurs fibres résistantes. Ceux d’été (courgettes, aubergines) cuisent en 5-10 min à la poêle pour éviter qu’ils ne deviennent pâteux."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle méthode de cuisson préserve le mieux les vitamines des légumes ?",
+      "choix": [
+        "Ébullition dans l’eau",
+        "Cuisson à la vapeur",
+        "Rôtissage au four"
+      ],
+      "reponse": 1,
+      "explication": "La vapeur limite le contact avec l’eau, évitant la perte des vitamines hydrosolubles comme la vitamine C."
+    },
+    {
+      "question": "Pourquoi les haricots verts restent-ils verts à l’ébullition ?",
+      "choix": [
+        "Le sel stabilise la chlorophylle",
+        "L’eau froide fixe la couleur",
+        "Le choc thermique les blanchit"
+      ],
+      "reponse": 0,
+      "explication": "Le sel dans l’eau bouillante aide à maintenir la chlorophylle, responsable de la couleur verte."
+    },
+    {
+      "question": "Quel est l’effet du choc thermique sur les légumes cuits ?",
+      "choix": [
+        "Il accélère la cuisson",
+        "Il arrête la cuisson et fixe la couleur",
+        "Il les rend plus mous"
+      ],
+      "reponse": 1,
+      "explication": "L’eau glacée stoppe la cuisson et préserve la texture croquante et la couleur vive."
+    },
+    {
+      "question": "Quelle température de four est idéale pour rôtir des légumes ?",
+      "choix": [
+        "150°C",
+        "200°C",
+        "250°C"
+      ],
+      "reponse": 1,
+      "explication": "200°C permet une caramelisation optimale sans brûler les légumes trop rapidement."
+    },
+    {
+      "question": "Pourquoi les légumes d’été cuisent-ils plus vite que ceux d’hiver ?",
+      "choix": [
+        "Ils contiennent moins d’eau",
+        "Leur teneur en fibres est plus faible",
+        "Ils sont toujours plus petits"
+      ],
+      "reponse": 1,
+      "explication": "Les légumes d’été ont des parois cellulaires moins épaisses, donc ils cuisent plus rapidement."
+    }
+  ]
+}

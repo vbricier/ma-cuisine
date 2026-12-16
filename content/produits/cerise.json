@@ -1,0 +1,21 @@
+{
+  "id": "cerise",
+  "nom": "La cerise",
+  "emoji": "🍒",
+  "categorie": "vegetal",
+  "mots": [
+    "cerise"
+  ],
+  "provenance": "Originaire d'Asie Mineure, elle s'est répandue en Europe grâce aux Romains. Aujourd'hui, la France (notamment le Val de Loire et la Provence) en est un grand producteur.",
+  "saison": "De mai à juillet selon les variétés.",
+  "cuisson": "À déguster crue, ou à cuire 5-10 min à feu doux (80-90°C) pour des desserts comme un clafoutis. Évite de trop la chauffer pour préserver ses vitamines.",
+  "accords": [
+    "chocolat noir",
+    "amande",
+    "vanille",
+    "fromage frais",
+    "vin rouge (type Banyuls)",
+    "citron"
+  ],
+  "info": "Les cerises contiennent du mélatonine naturelle, une hormone qui régule le sommeil. En mangeant 20 cerises le soir, tu peux améliorer la qualité de ton sommeil !"
+}

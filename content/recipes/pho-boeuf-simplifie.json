@@ -1,0 +1,93 @@
+{
+  "id": "pho-boeuf-simplifie",
+  "titre": "Phở bœuf simplifié, la soupe vietnamienne",
+  "categorie": "Cuisine asiatique",
+  "themes": [
+    "asiatique"
+  ],
+  "saisons": [
+    "hiver",
+    "automne"
+  ],
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "1h30",
+  "portions": 4,
+  "emoji": "🍲",
+  "ingredients": [
+    {
+      "nom": "os à moelle de bœuf",
+      "quantite": "500 g",
+      "allergene": false
+    },
+    {
+      "nom": "oignon",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "gingembre",
+      "quantite": "50 g",
+      "allergene": false
+    },
+    {
+      "nom": "bâton de cannelle",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "étoiles de badiane",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "clous de girofle",
+      "quantite": "3",
+      "allergene": false
+    },
+    {
+      "nom": "sauce nuoc mam",
+      "quantite": "2 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "nouilles de riz (phở)",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "rumsteck de bœuf",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "germes de soja",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "coriandre fraîche",
+      "quantite": "1 bouquet",
+      "allergene": false
+    },
+    {
+      "nom": "citron vert",
+      "quantite": "1",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Dans une grande casserole, fais griller à sec l’oignon coupé en deux et le gingembre pendant 5 min pour les caraméliser légèrement.",
+    "Ajoute les os à moelle, la cannelle, la badiane et les clous de girofle. Couvre d’eau froide (2 L) et porte à ébullition.",
+    "Écume la mousse qui se forme, puis baisse le feu et laisse mijoter à couvert pendant 1h.",
+    "Passe le bouillon au chinois et réserve. Jette les os et les épices.",
+    "Fais tremper les nouilles de riz dans l’eau chaude 10 min, puis égoutte-les.",
+    "Coupe le rumsteck en fines tranches.",
+    "Dans une casserole, porte le bouillon à ébullition. Ajoute les tranches de bœuf et laisse cuire 1 min (elles doivent rester saignantes).",
+    "Répartis les nouilles dans des bols, verse le bouillon et le bœuf par-dessus.",
+    "Ajoute les germes de soja, la coriandre ciselée et un filet de citron vert. Serve avec la sauce nuoc mam à part."
+  ],
+  "conseil": "Pour un bouillon encore plus parfumé, tu peux ajouter un morceau de sucre roux et un peu de sauce soja en fin de cuisson. Et n’oublie pas de bien écumer pour un bouillon limpide !",
+  "anecdote": "Le phở est né au Nord du Vietnam au XIXe siècle, inspiré des pot-au-feu français. Il est devenu un symbole de la cuisine vietnamienne, avec des variantes régionales comme le phở Hai Phong, plus épicé.",
+  "equilibre": "Le phở est déjà un plat complet, mais tu peux l’accompagner de quelques rondelles de piment frais et de pousses de bambou pour plus de croquant."
+}

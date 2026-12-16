@@ -1,0 +1,87 @@
+{
+  "id": "tacos-poulet-croustillant",
+  "titre": "Tacos de poulet croustillant maison",
+  "categorie": "Street food",
+  "themes": [
+    "streetfood"
+  ],
+  "saisons": [
+    "toutes"
+  ],
+  "difficulte": 2,
+  "cout": 1,
+  "temps": "45 min",
+  "portions": 4,
+  "emoji": "🌮",
+  "ingredients": [
+    {
+      "nom": "blancs de poulet",
+      "quantite": "600 g",
+      "allergene": false
+    },
+    {
+      "nom": "farine de blé",
+      "quantite": "150 g",
+      "allergene": true
+    },
+    {
+      "nom": "œufs",
+      "quantite": "2",
+      "allergene": true
+    },
+    {
+      "nom": "chapati ou tortillas de maïs",
+      "quantite": "8",
+      "allergene": false
+    },
+    {
+      "nom": "lait",
+      "quantite": "100 ml",
+      "allergene": true
+    },
+    {
+      "nom": "épices à tacos",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "huile de tournesol",
+      "quantite": "500 ml",
+      "allergene": false
+    },
+    {
+      "nom": "salade iceberg",
+      "quantite": "1 petite",
+      "allergene": false
+    },
+    {
+      "nom": "tomates",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "fromage râpé type cheddar",
+      "quantite": "150 g",
+      "allergene": true
+    },
+    {
+      "nom": "sauce yaourt (yaourt, citron, ciboulette)",
+      "quantite": "200 g",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Coupe les blancs de poulet en lanières de 1 cm d’épaisseur.",
+    "Dans un bol, mélange la farine, les épices à tacos, une pincée de sel et de poivre.",
+    "Bats les œufs avec le lait dans un autre bol.",
+    "Trempe chaque morceau de poulet dans le mélange œuf-lait, puis roule-le dans la farine épicée.",
+    "Fais chauffer l’huile à 180°C dans une casserole (vérifie avec un morceau de pain : il doit dorer en 30 sec).",
+    "Fais frire les morceaux de poulet par petites quantités pendant 4-5 min jusqu’à ce qu’ils soient dorés et croustillants. Égoutte sur du papier absorbant.",
+    "Réchauffe les tortillas 20 sec de chaque côté à la poêle à sec.",
+    "Garnis chaque tortilla avec de la salade émincée, des tomates coupées en dés, le poulet croustillant et le fromage râpé.",
+    "Ajoute un filet de sauce yaourt et replie en deux."
+  ],
+  "conseil": "Pour un croustillant parfait, laisse reposer les morceaux de poulet panés 10 min au frigo avant la friture. Et n’oublie pas : l’huile doit être bien chaude, sinon ton poulet va boire l’huile comme une éponge !",
+  "anecdote": "Savais-tu que les tacos tels qu’on les connaît en France sont une invention 100% hexagonale ? Inspiré des wraps mexicains, le concept a été popularisé dans les années 1980 par des snackers lyonnais… avant de devenir un incontournable de la street food française !",
+  "equilibre": "Sers ces tacos avec une portion de haricots rouges ou de maïs en salade pour les fibres, et un fruit frais (comme une mangue ou une ananas) pour équilibrer le côté gras. Un thé glacé maison à la menthe complétera le repas avec légèreté !"
+}

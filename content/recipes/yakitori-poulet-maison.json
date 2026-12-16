@@ -1,0 +1,77 @@
+{
+  "id": "yakitori-poulet-maison",
+  "titre": "Yakitori de poulet au gingembre",
+  "categorie": "Cuisine japonaise",
+  "themes": [
+    "japonaise",
+    "asiatique",
+    "streetfood"
+  ],
+  "saisons": [
+    "toutes"
+  ],
+  "difficulte": 2,
+  "cout": 1,
+  "temps": "40 min",
+  "portions": 4,
+  "emoji": "🍢",
+  "ingredients": [
+    {
+      "nom": "blancs de poulet",
+      "quantite": "600 g",
+      "allergene": false
+    },
+    {
+      "nom": "sauce soja",
+      "quantite": "6 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "mirin",
+      "quantite": "4 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "sake",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "gingembre frais râpé",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "sucre",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "oignon nouveau",
+      "quantite": "4",
+      "allergene": false
+    },
+    {
+      "nom": "huile végétale",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Coupe les blancs de poulet en morceaux de 2 cm. Émince les oignons nouveaux en tronçons de 3 cm.",
+    "Dans un bol, mélange la sauce soja, le mirin, le sake, le gingembre, l’ail pressé et le sucre.",
+    "Enfile les morceaux de poulet et d’oignon sur des brochettes en bois (préalablement trempées 30 min dans l’eau).",
+    "Fais chauffer une poêle ou un grill à feu moyen. Badigeonne les brochettes avec un peu d’huile végétale.",
+    "Fais griller les brochettes 4 min de chaque côté en les retournant régulièrement. Badigeonne-les avec la sauce pendant la cuisson.",
+    "Laisse cuire encore 2 min en continuant à badigeonner pour caraméliser la sauce.",
+    "Retire du feu et laisse reposer 2 min avant de servir."
+  ],
+  "conseil": "Pour éviter que le poulet ne sèche, ne le fais pas cuire à feu trop vif. Et si tu veux un effet fumé, ajoute une pincée de paprika dans la sauce avant la cuisson !",
+  "anecdote": "Le yakitori, littéralement 'poulet grillé', est un classique des izakaya (bars à tapas japonais). À l’origine, il était préparé avec toutes les parties du poulet, y compris les abats, pour éviter le gaspillage.",
+  "equilibre": "Servez ces brochettes avec une portion de riz blanc et une salade de concombre à la vinaigrette de sésame pour un repas complet."
+}

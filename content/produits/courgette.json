@@ -1,0 +1,21 @@
+{
+  "id": "courgette",
+  "nom": "La courgette",
+  "emoji": "🥒",
+  "categorie": "vegetal",
+  "mots": [
+    "courgette"
+  ],
+  "provenance": "Originaire d’Amérique centrale, elle a été importée en Europe au 16ème siècle par les Espagnols. L’Italie et la France en sont les principaux producteurs.",
+  "saison": "De juin à septembre, avec un pic en juillet-août.",
+  "cuisson": "Cuire 5-7 min à la poêle à feu vif pour garder le croquant. Pour une ratatouille, 20-25 min à mijoter.",
+  "accords": [
+    "ail",
+    "basilic",
+    "feta",
+    "tomate",
+    "citron",
+    "huile d’olive"
+  ],
+  "info": "La courgette est techniquement un fruit (baie) car elle contient des graines. Ses fleurs sont comestibles et très prisées en cuisine !"
+}

@@ -1,0 +1,76 @@
+{
+  "id": "financiers-pistache",
+  "titre": "Financiers à la pistache",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "patisserie"
+  ],
+  "saisons": [
+    "toutes"
+  ],
+  "difficulte": 3,
+  "cout": 3,
+  "temps": "30 min",
+  "portions": 8,
+  "emoji": "💚",
+  "ingredients": [
+    {
+      "nom": "beurre doux",
+      "quantite": "125 g",
+      "allergene": true
+    },
+    {
+      "nom": "sucre glace",
+      "quantite": "150 g",
+      "allergene": false
+    },
+    {
+      "nom": "poudre de pistache",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "blancs d’œufs",
+      "quantite": "6 (environ 200 g)",
+      "allergene": true
+    },
+    {
+      "nom": "farine T55",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "pâte de pistache",
+      "quantite": "30 g",
+      "allergene": true
+    },
+    {
+      "nom": "extrait de vanille",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "sel",
+      "quantite": "1 pincée",
+      "allergene": false
+    },
+    {
+      "nom": "amandes effilées",
+      "quantite": "20 g",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Préchauffe ton four à 180°C (th.6). Beurre généreusement des moules à financiers ou à muffins.",
+    "Fais fondre le beurre à feu doux jusqu’à obtenir un beurre noisette (il doit devenir doré et sentir le caramel). Laisse-le refroidir.",
+    "Dans un saladier, mélange le sucre glace, la poudre de pistache et la farine.",
+    "Ajoute les blancs d’œufs et fouette jusqu’à obtenir une pâte lisse. Incorpore la pâte de pistache et la vanille.",
+    "Verse le beurre noisette tiède en filet tout en fouettant.",
+    "Répartis la pâte dans les moules (aux 3/4) et parsème d’amandes effilées.",
+    "Enfourne pour 12-15 min : les financiers doivent être dorés et légèrement gonflés.",
+    "Démoule dès la sortie du four et laisse refroidir sur une grille."
+  ],
+  "conseil": "Le secret d’un financier réussi ? Le beurre noisette ! Ne le fais pas brûler, mais arrête la cuisson dès qu’il prend une belle couleur noisette. Et pour un effet pro, utilise des moules en cuivre.",
+  "anecdote": "Les financiers doivent leur nom à leur forme rectangulaire, rappelant les lingots d’or… ou aux banquiers parisiens du XIXe siècle, qui les dégustaient près de la Bourse ! La version à la pistache est une réinterprétation moderne, popularisée par les pâtissiers français.",
+  "equilibre": "Servir avec une compote de fruits rouges sans sucre ajouté ou un coulis de framboise pour un apport en vitamine C. Un thé à la menthe complète parfaitement ce dessert."
+}

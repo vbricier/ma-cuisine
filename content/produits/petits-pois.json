@@ -1,0 +1,22 @@
+{
+  "id": "petits-pois",
+  "nom": "Les petits pois",
+  "emoji": "🫛",
+  "categorie": "vegetal",
+  "mots": [
+    "petits pois",
+    "petit pois"
+  ],
+  "provenance": "Originaires du Moyen-Orient, ils sont cultivés depuis 9 000 ans. La France est le 1er producteur européen, notamment en Picardie.",
+  "saison": "De mai à juillet, avec une récolte optimale au printemps.",
+  "cuisson": "Plonger 5-8 min dans l’eau bouillante salée pour garder leur couleur et leur croquant. Éviter la surcuisson !",
+  "accords": [
+    "menthe",
+    "carotte",
+    "jambon",
+    "crème fraîche",
+    "oignon",
+    "saumon"
+  ],
+  "info": "Les petits pois étaient un symbole de richesse au 17ème siècle en France, car ils étaient rares et chers hors saison. Louis XIV en était friand !"
+}

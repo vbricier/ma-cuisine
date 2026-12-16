@@ -1,0 +1,92 @@
+{
+  "id": "kebab-maison-poulet",
+  "titre": "Kebab maison au poulet mariné",
+  "categorie": "Street food",
+  "themes": [
+    "streetfood"
+  ],
+  "saisons": [
+    "toutes"
+  ],
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "1h30 (dont 1h de marinade)",
+  "portions": 4,
+  "emoji": "🥙",
+  "ingredients": [
+    {
+      "nom": "blancs de poulet",
+      "quantite": "800 g",
+      "allergene": false
+    },
+    {
+      "nom": "yaourt nature",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "ail",
+      "quantite": "4 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "oignon rouge",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "pain pita",
+      "quantite": "4",
+      "allergene": true
+    },
+    {
+      "nom": "cumin en poudre",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "paprika doux",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "jus de citron",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "huile d’olive",
+      "quantite": "3 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "salade verte",
+      "quantite": "100 g",
+      "allergene": false
+    },
+    {
+      "nom": "tomates",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "sauce blanche (yaourt, mayonnaise, ail)",
+      "quantite": "150 g",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Émince les blancs de poulet en fines lamelles.",
+    "Dans un saladier, mélange le yaourt, l’ail pressé, le jus de citron, le cumin, le paprika, 2 c. à soupe d’huile d’olive, du sel et du poivre.",
+    "Ajoute les lamelles de poulet dans la marinade, mélange bien et laisse reposer au frigo pendant au moins 1h (idéalement 2h).",
+    "Préchauffe ton four à 200°C (thermostat 6-7).",
+    "Enfile les morceaux de poulet sur des brochettes (ou étale-les sur une plaque avec grille pour une cuisson sans brochette). Badigeonne-les avec le reste d’huile d’olive.",
+    "Fais cuire au four pendant 15-20 min en retournant à mi-cuisson, jusqu’à ce que le poulet soit bien doré.",
+    "Pendant ce temps, émince l’oignon rouge et coupe les tomates en dés.",
+    "Réchauffe les pains pita 1 min au four ou à la poêle.",
+    "Ouvre chaque pita, garnis de salade, tomates, oignon, puis ajoute les lamelles de poulet. Arrose de sauce blanche."
+  ],
+  "conseil": "Pour un kebab encore plus moelleux, ajoute 1 c. à café de bicarbonate dans la marinade : ça attendrit la viande comme par magie ! Et si tu veux un effet grill, passe tes brochettes 2-3 min sous le gril du four en fin de cuisson.",
+  "anecdote": "Le kebab, né en Turquie sous le nom de *döner kebap*, a été popularisé en Europe par des immigrants turcs après la Seconde Guerre mondiale. Le premier kebab allemand date de 1949… à Berlin ! Aujourd’hui, il y aurait plus de 16 000 échoppes de kebab en Allemagne, contre seulement 500 en Turquie.",
+  "equilibre": "Accompagne ton kebab d’une salade de concombre à la menthe et de carottes râpées pour le croquant. Ajoute des cornichons et des olives pour un apport en bonnes graisses. Pour finir, un lassi (boisson au yaourt) ou une infusión à la cannelle digérera parfaitement le repas."
+}

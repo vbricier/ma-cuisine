@@ -1,0 +1,92 @@
+{
+  "id": "ramen-miso-crevettes",
+  "titre": "Ramen maison au bouillon miso",
+  "categorie": "Cuisine japonaise",
+  "themes": [
+    "japonaise",
+    "asiatique"
+  ],
+  "saisons": [
+    "toutes"
+  ],
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "50 min",
+  "portions": 4,
+  "emoji": "🍜",
+  "ingredients": [
+    {
+      "nom": "nouilles ramen",
+      "quantite": "400 g",
+      "allergene": true
+    },
+    {
+      "nom": "pâte de miso blanc",
+      "quantite": "3 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "bouillon de poulet",
+      "quantite": "1,5 L",
+      "allergene": false
+    },
+    {
+      "nom": "crevettes crues",
+      "quantite": "300 g",
+      "allergene": true
+    },
+    {
+      "nom": "champignons shiitake frais",
+      "quantite": "150 g",
+      "allergene": false
+    },
+    {
+      "nom": "ous de caille",
+      "quantite": "4",
+      "allergene": true
+    },
+    {
+      "nom": "pousses de bambou",
+      "quantite": "100 g",
+      "allergene": false
+    },
+    {
+      "nom": "oignon nouveau",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "gingembre frais",
+      "quantite": "20 g",
+      "allergene": false
+    },
+    {
+      "nom": "huile de sésame",
+      "quantite": "1 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "sauce soja",
+      "quantite": "2 c. à soupe",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Fais tremper les champignons shiitake 20 min dans de l’eau chaude. Garde l’eau de trempage.",
+    "Dans une casserole, fais revenir l’ail et le gingembre émincés dans l’huile de sésame à feu moyen pendant 2 min.",
+    "Ajoute le bouillon de poulet, la pâte de miso et l’eau de trempage des champignons. Porte à ébullition puis laisse mijoter 15 min à feu doux.",
+    "Ajoute les champignons shiitake coupés en lamelles et les pousses de bambou. Laisse cuire 5 min.",
+    "Dans une autre casserole, fais cuire les nouilles ramen dans de l’eau bouillante selon le temps indiqué sur le paquet. Égoutte et réserve.",
+    "Fais cuire les crevettes 2 min dans le bouillon, puis retire-les. Ajoute les œufs de caille et laisse cuire 3 min.",
+    "Répartis les nouilles dans des bols, verse le bouillon chaud avec les légumes, ajoute les crevettes et les œufs de caille.",
+    "Parsème d’oignon nouveau émincé et d’un filet d’huile de sésame."
+  ],
+  "conseil": "Pour un bouillon encore plus savoureux, utilise un bouillon maison à base de carcasses de poulet et d’algues kombu. Et n’oublie pas : ne fais jamais bouillir le miso, il perdrait ses propriétés !",
+  "anecdote": "Le ramen est né en Chine avant d’être adopté et popularisé au Japon au XXe siècle. Aujourd’hui, chaque région japonaise a sa propre version, avec des variantes de bouillon, de nouilles et de garnitures.",
+  "equilibre": "Accompagne ce ramen d’une salade de chou croquant et de carottes râpées pour apporter du croquant et des fibres. Un thé vert complétera parfaitement ce repas."
+}

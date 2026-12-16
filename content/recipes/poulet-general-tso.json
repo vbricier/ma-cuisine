@@ -1,0 +1,84 @@
+{
+  "id": "poulet-general-tso",
+  "titre": "Poulet général Tso, croustillant-laqué",
+  "categorie": "Cuisine asiatique",
+  "themes": [
+    "asiatique"
+  ],
+  "saisons": [
+    "toutes"
+  ],
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "30 min",
+  "portions": 4,
+  "emoji": "🍗",
+  "ingredients": [
+    {
+      "nom": "blancs de poulet",
+      "quantite": "600 g",
+      "allergene": false
+    },
+    {
+      "nom": "fécule de maïs",
+      "quantite": "100 g",
+      "allergene": false
+    },
+    {
+      "nom": "sauce soja",
+      "quantite": "3 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "vinaigre de riz",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "miel",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "gingembre frais",
+      "quantite": "15 g",
+      "allergene": false
+    },
+    {
+      "nom": "piment rouge séché",
+      "quantite": "2 unités",
+      "allergene": false
+    },
+    {
+      "nom": "bouillon de poulet",
+      "quantite": "100 ml",
+      "allergene": false
+    },
+    {
+      "nom": "huile de tournesol",
+      "quantite": "500 ml",
+      "allergene": false
+    },
+    {
+      "nom": "oignon nouveau",
+      "quantite": "2 tiges",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Coupe les blancs de poulet en morceaux de 3 cm. Enrobe-les de fécule de maïs en tapotant pour enlever l’excédent.",
+    "Fais chauffer l’huile à 180°C dans une casserole. Fais frire le poulet par petites portions 3-4 min jusqu’à ce qu’il soit doré. Égoutte sur du papier absorbant.",
+    "Dans un wok, fais revenir l’ail émincé, le gingembre râpé et les piments rouges 1 min à feu moyen.",
+    "Ajoute la sauce soja, le vinaigre, le miel et le bouillon. Porte à ébullition et laisse réduire 2 min.",
+    "Incorpore le poulet frit et mélange bien pour le napper de sauce. Laisse caraméliser 1-2 min à feu vif.",
+    "Parsème d’oignon nouveau ciselé et sers immédiatement."
+  ],
+  "conseil": "Pour un croustillant imparable, double-fris tes morceaux de poulet : fais-les frire une première fois 2 min, laisse reposer 5 min, puis replonge-les 2 min avant de les napper.",
+  "anecdote": "Ce plat a été inventé à New York dans les années 1970 par un chef taïwanais, et non par le général Tso Tsung-t’ang, un militaire chinois du 19e siècle ! Une pure création diasporique.",
+  "equilibre": "Accompagne de riz basmati et de haricots verts sautés à l’ail. Pour plus de fraîcheur, ajoute des quartiers de citron vert à presser sur le poulet."
+}

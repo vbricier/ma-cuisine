@@ -1,0 +1,78 @@
+{
+  "id": "tartine-chevre-miel-figues",
+  "titre": "Tartine chèvre-miel-figues rôties",
+  "categorie": "Cuisine novatrice",
+  "themes": [
+    "novatrice",
+    "vegetarien"
+  ],
+  "saisons": [
+    "ete",
+    "automne"
+  ],
+  "difficulte": 1,
+  "cout": 2,
+  "temps": "20 min",
+  "portions": 4,
+  "emoji": "🍇",
+  "ingredients": [
+    {
+      "nom": "pain de campagne",
+      "quantite": "8 tranches épaisses",
+      "allergene": true
+    },
+    {
+      "nom": "fromage de chèvre frais",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "figues fraîches",
+      "quantite": "4 unités",
+      "allergene": false
+    },
+    {
+      "nom": "miel liquide",
+      "quantite": "4 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "noix",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "thym frais",
+      "quantite": "1 branche",
+      "allergene": false
+    },
+    {
+      "nom": "fleur de sel",
+      "quantite": "1 pincée",
+      "allergene": false
+    },
+    {
+      "nom": "poivre noir",
+      "quantite": "au goût",
+      "allergene": false
+    },
+    {
+      "nom": "huile d'olive",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffe ton four à 180°C (thermostat 6).",
+    "Lave et coupe les figues en quartiers sans les éplucher. Dispose-les sur une plaque recouverte de papier sulfurisé.",
+    "Arrose les figues d’un filet de miel et d’huile d’olive, saupoudre de thym effeuillé et enfourne pour 10 min.",
+    "Pendant ce temps, grille légèrement les tranches de pain à la poêle ou au grille-pain.",
+    "Étale généreusement le fromage de chèvre sur chaque tranche de pain.",
+    "À la sortie du four, dépose les quartiers de figues rôtis sur le chèvre.",
+    "Parsème de noix concassées, d’un filet de miel supplémentaire, de fleur de sel et de poivre.",
+    "Serre immédiatement pour que le chèvre soit encore tiède."
+  ],
+  "conseil": "Pour sublimer tes figues, choisis des figues bien mûres mais fermes : elles caraméliseront à la perfection sans se désagréger. Et si tu veux un côté croustillant, passe tes tranches de pain au four 2 min avec un peu d’huile d’olive avant d’étaler le chèvre.",
+  "anecdote": "La figue est l’un des premiers fruits cultivés par l’homme, dès 5 000 ans avant J.-C. en Mésopotamie. Dans la Rome antique, elle était considérée comme un symbole de prospérité et de douceur de vivre.",
+  "equilibre": "Accompagne ces tartines d’une salade de mesclun avec des tomates cerises et des dés de concombre pour apporter de la fraîcheur et des fibres."
+}

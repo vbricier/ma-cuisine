@@ -1,0 +1,84 @@
+{
+  "id": "poulet-cacahuete-thai",
+  "titre": "Poulet sauté aux cacahuètes, façon thaï",
+  "categorie": "Cuisine asiatique",
+  "themes": [
+    "asiatique"
+  ],
+  "saisons": [
+    "toutes"
+  ],
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "25 min",
+  "portions": 4,
+  "emoji": "🥜",
+  "ingredients": [
+    {
+      "nom": "blancs de poulet",
+      "quantite": "500 g",
+      "allergene": false
+    },
+    {
+      "nom": "cacahuètes non salées",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "sauce soja",
+      "quantite": "3 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "lait de coco",
+      "quantite": "200 ml",
+      "allergene": false
+    },
+    {
+      "nom": "citronnelle",
+      "quantite": "1 tige",
+      "allergene": false
+    },
+    {
+      "nom": "piment rouge",
+      "quantite": "1 unité",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "3 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "gingembre frais",
+      "quantite": "20 g",
+      "allergene": false
+    },
+    {
+      "nom": "oignon rouge",
+      "quantite": "1 petit",
+      "allergene": false
+    },
+    {
+      "nom": "poivrons rouges",
+      "quantite": "1 unité",
+      "allergene": false
+    },
+    {
+      "nom": "corianandre fraîche",
+      "quantite": "1 bouquet",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Coupe les blancs de poulet en lanières. Émince l’ail, le gingembre, l’oignon, le piment et le poivron. Cisele la citronnelle finement.",
+    "Fais chauffer 2 c. à soupe d’huile dans un wok à feu vif. Fais revenir l’ail, le gingembre, l’oignon et le piment 1 min.",
+    "Ajoute le poulet et fais-le sauter 5-6 min jusqu’à ce qu’il soit bien cuit. Réserve.",
+    "Dans le même wok, fais revenir le poivron et la citronnelle 2 min. Ajoute le lait de coco et la sauce soja, laisse réduire 3 min à feu moyen.",
+    "Remets le poulet dans le wok, mélange bien et ajoute les cacahuètes concassées. Laisse cuire 2 min.",
+    "Parsème de coriandre fraîche avant de servir."
+  ],
+  "conseil": "Pour éviter que les cacahuètes ne ramollissent, ajoute-les en fin de cuisson. Si tu veux plus de croquant, torréfie-les 5 min à sec dans une poêle avant de les incorporer.",
+  "anecdote": "En Thaïlande, ce plat est souvent préparé avec des *satay* (brochettes de poulet marinées) servies avec une sauce aux cacahuètes. La version sautée est une adaptation plus rapide pour les foyers pressés.",
+  "equilibre": "Sers avec du riz thaï et une salade de papaye verte (som tam) pour un équilibre sucré-salé. Les légumes croquants (concombre, carottes râpées) apportent de la fraîcheur."
+}

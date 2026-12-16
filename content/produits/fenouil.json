@@ -1,0 +1,21 @@
+{
+  "id": "fenouil",
+  "nom": "Le fenouil",
+  "emoji": "🥬",
+  "categorie": "vegetal",
+  "mots": [
+    "fenouil"
+  ],
+  "provenance": "Originaire du bassin méditerranéen, il était déjà utilisé par les Grecs et les Romains pour ses vertus digestives. Aujourd'hui, la Provence et la Corse en sont de grands producteurs.",
+  "saison": "De juin à novembre, avec un pic en automne.",
+  "cuisson": "Cru en fines lamelles, ou poêlé 10-15 min à feu moyen avec un peu d'huile d'olive. Tu peux aussi le braiser 30 min avec du bouillon.",
+  "accords": [
+    "anis",
+    "citron",
+    "saumon",
+    "tomates séchées",
+    "olives noires",
+    "parmesan"
+  ],
+  "info": "Ses graines sont utilisées comme épice dans la charcuterie (comme dans le saucisson de Toulouse) et les liqueurs comme l'absinthe."
+}

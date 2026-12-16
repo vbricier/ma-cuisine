@@ -1,0 +1,85 @@
+{
+  "id": "soupe-wonton-porc",
+  "titre": "Soupe de wontons au porc",
+  "categorie": "Cuisine asiatique",
+  "themes": [
+    "asiatique"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 3,
+  "cout": 1,
+  "temps": "50 min",
+  "portions": 4,
+  "emoji": "🥣",
+  "ingredients": [
+    {
+      "nom": "feuilles de wonton",
+      "quantite": "24 unités",
+      "allergene": true
+    },
+    {
+      "nom": "porc haché",
+      "quantite": "300 g",
+      "allergene": false
+    },
+    {
+      "nom": "crevettes hachées",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "gingembre frais",
+      "quantite": "15 g",
+      "allergene": false
+    },
+    {
+      "nom": "ciboulette",
+      "quantite": "3 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "sauce soja",
+      "quantite": "1 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "huile de sésame",
+      "quantite": "1 c. à café",
+      "allergene": true
+    },
+    {
+      "nom": "bouillon de poulet",
+      "quantite": "1,5 L",
+      "allergene": false
+    },
+    {
+      "nom": "chou chinois",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "1 gousse",
+      "allergene": false
+    },
+    {
+      "nom": "poivre blanc",
+      "quantite": "1/2 c. à café",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Dans un saladier, mélange le porc, les crevettes, le gingembre râpé, 2 c. à soupe de ciboulette ciselée, la sauce soja, l’huile de sésame et le poivre. Réserve au frais 20 min.",
+    "Étale une feuille de wonton, dépose 1 c. à café de farce au centre. Humidifie les bords avec de l’eau, replie en triangle et soude bien les bords.",
+    "Fais chauffer une casserole d’eau à 80°C (sans bouillir). Plonge les wontons et laisse cuire 5 min. Ils remontent à la surface quand ils sont cuits. Réserve.",
+    "Dans une autre casserole, fais chauffer le bouillon avec l’ail écrasé et le reste de ciboulette. Porte à ébullition puis baisse le feu.",
+    "Ajoute les feuilles de chou chinois émincées et laisse cuire 2 min.",
+    "Répartis les wontons dans des bols, verse le bouillon chaud par-dessus et sers immédiatement."
+  ],
+  "conseil": "Pour des wontons bien fermés, presse les bords avec les doigts en chassant l’air à l’intérieur. Si tu débutes, utilise un peu de farine pour éviter que les feuilles ne collent entre elles.",
+  "anecdote": "Les wontons sont nés en Chine du Nord il y a plus de 1 000 ans. Leur forme rappelle les lingots d’or anciens, d’où leur association symbolique avec la richesse.",
+  "equilibre": "Cette soupe est déjà équilibrée avec ses protéines (porc/crevettes) et légumes. Ajoute une petite portion de riz gluant ou des nouilles soba pour un repas plus consistant."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "vanille",
+  "nom": "La vanille",
+  "emoji": "🌿",
+  "categorie": "vegetal",
+  "mots": [
+    "vanille"
+  ],
+  "provenance": "Originaire du Mexique, elle a été introduite à La Réunion au 19ème siècle. Aujourd’hui, Madagascar en est le premier producteur mondial.",
+  "saison": "Toute l’année (séchée), mais récoltée de mai à juillet dans l’hémisphère sud.",
+  "cuisson": "À infuser dans un liquide chaud (80-90°C) pendant 10-15 min pour extraire ses arômes. Évite l’ébullition pour ne pas la brûler.",
+  "accords": [
+    "chocolat",
+    "crème",
+    "fruits rouges",
+    "cannelle",
+    "rhum",
+    "caramel"
+  ],
+  "info": "C’est la seule épice issue d’une orchidée. Sa pollinisation naturelle est si rare qu’elle est souvent faite à la main avec un cure-dent !"
+}

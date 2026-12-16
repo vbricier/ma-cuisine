@@ -1,0 +1,83 @@
+{
+  "id": "gyudon-boeuf-oignons",
+  "titre": "Gyudon, bol de bœuf aux oignons",
+  "categorie": "Cuisine japonaise",
+  "themes": [
+    "japonaise",
+    "asiatique"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "25 min",
+  "portions": 4,
+  "emoji": "🥣",
+  "ingredients": [
+    {
+      "nom": "riz japonais",
+      "quantite": "300 g",
+      "allergene": false
+    },
+    {
+      "nom": "bœuf à bourguignon (ou rumsteck)",
+      "quantite": "400 g",
+      "allergene": false
+    },
+    {
+      "nom": "oignons jaunes",
+      "quantite": "2 gros",
+      "allergene": false
+    },
+    {
+      "nom": "sauce soja",
+      "quantite": "4 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "mirin",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "sake",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "sucre",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "dashi (bouillon japonais)",
+      "quantite": "200 ml",
+      "allergene": true
+    },
+    {
+      "nom": "gingembre frais râpé",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "œufs",
+      "quantite": "4",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Fais cuire le riz selon les instructions du paquet.",
+    "Émince finement les oignons et coupe le bœuf en fines lamelles.",
+    "Dans une poêle large, fais revenir les oignons dans un peu d’huile à feu moyen pendant 5 min jusqu’à ce qu’ils deviennent translucides.",
+    "Ajoute le bœuf et fais-le sauter 2 min jusqu’à ce qu’il soit à moitié cuit.",
+    "Ajoute la sauce soja, le mirin, le sake, le sucre, le dashi et le gingembre. Porte à ébullition puis laisse mijoter 5 min à feu doux.",
+    "Dans une autre poêle, fais cuire les œufs au plat (jaune coulant) ou en omelette fine.",
+    "Répartis le riz dans des bols, ajoute le mélange bœuf-oignon et sa sauce, puis pose un œuf au plat sur chaque bol.",
+    "Serve immédiatement avec un peu de sauce supplémentaire si besoin."
+  ],
+  "conseil": "Pour un gyudon encore plus gourmand, ajoute une touche de beurre dans la poêle avant de faire revenir les oignons. Ça apporte une onctuosité incroyable !",
+  "anecdote": "Le gyudon est né à la fin du XIXe siècle au Japon, inspiré des plats de bœuf européens. Aujourd’hui, c’est un plat réconfortant très populaire, souvent servi dans les chaînes de restaurants comme Yoshinoya.",
+  "equilibre": "Complète ce bol avec une portion de légumes vapeur (comme des épinards ou des brocolis) et une soupe miso pour un repas complet."
+}

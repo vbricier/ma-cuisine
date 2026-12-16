@@ -1,0 +1,21 @@
+{
+  "id": "chocolat-noir",
+  "nom": "Le chocolat noir",
+  "emoji": "🍫",
+  "categorie": "vegetal",
+  "mots": [
+    "chocolat"
+  ],
+  "provenance": "Originaire d'Amérique centrale, le cacao était consommé par les Aztèques sous forme de boisson amère. Aujourd'hui, la Côte d'Ivoire et le Ghana sont les principaux producteurs, mais la France transforme le cacao en chocolat depuis le XVIIe siècle.",
+  "saison": "Toute l'année, mais la récolte du cacao a lieu deux fois par an (octobre à mars et mai à août).",
+  "cuisson": "Fondre au bain-marie à feu doux (max 50°C) pour éviter qu'il ne brûle. Pour un gâteau, cuis 20-25 min à 180°C.",
+  "accords": [
+    "framboise",
+    "orange",
+    "noisette",
+    "fleur de sel",
+    "café",
+    "vanille"
+  ],
+  "info": "Le chocolat noir à 70% de cacao contient plus de fer que les épinards !"
+}
