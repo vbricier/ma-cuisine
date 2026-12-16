@@ -6,7 +6,17 @@ window.__etat = "code de l app execute";
 
 let RECETTES = [];
 let COURS = [];
-let PRODUITS = { vegetal: [], fromage: [], viande: [], poisson: [], herbe: [] };
+let PRODUITS = {
+  vegetal: [], fromage: [], viande: [], poisson: [], herbe: [],
+  oeuf: [{
+    id: "oeufs", nom: "L'œuf", emoji: "🥚", categorie: "oeuf", mots: ["œuf", "oeuf"],
+    provenance: "Domestiqué il y a 8000 ans en Inde et en Chine, l'œuf de poule est devenu un aliment universel",
+    saison: "Toute l'année, mais les poules pondent moins en hiver",
+    cuisson: "3 minutes pour un mollet, 9 minutes pour un dur, ou 2-3 minutes à la poêle à feu moyen",
+    accords: "Le pain, le beurre, le fromage, les asperges, le jambon, la mayonnaise",
+    info: "La fraîcheur d'un œuf se teste à l'eau : il coule à plat quand il est vieux, il se tient debout quand il est frais.",
+  }],
+};
 
 const EMOJIS = {
   "risotto-cremeux": "🍄", "poulet-roti": "🍗", "madeleines": "🐚", "ramen-maison": "🍜",
@@ -39,7 +49,7 @@ const EMOJIS = {
 // Listes intégrées : plus besoin de l'API GitHub (fiable même hors ligne du CDN d'API)
 const RECETTES_IDS = ["aligot-aubrac-lozere","aligot-aveyronnais","aligot-aveyronnais-2","banh-mi-porc-grille","bibimbap-correen-equilibre","bibimbap-royal","blanquette-veau","bo-bun-boeuf","boeuf-bourguignon","boeuf-gingembre","boeuf-loc-lac-epice","boeuf-loc-lac-rapide","boeuf-loc-lac-rapide-2","brioche-maison","buche-noel-chocolat-noisette","buche-noel-chocolat-noisette-2","buche-noel-classique","buche-noel-classique-2","burger-vegetarien","cacio-e-pepe","carbonara","carottes-glacees-miel-sesame","cassoulet","chapon-roti-herbes-fines","cheeseburger-bistro","chili-vegetarien","chouquette-creme-patisserie","choux-creme","clafoutis-cerises","confit-canard-pommes-sarladaises","confit-de-canard-crispy","confit-de-canard-croustillant","coq-au-vin-rouge","coq-au-vin-tradition","coq-au-vin-traditionnel","creme-brulee","croque-monsieur-bistro","curry-coco-poulet","curry-lentilles-corail","curry-pois-chiches-coco","curry-pois-chiches-coco-2","curry-pois-chiches-epinards","dahl-cremeux-lentilles","dahl-cremeux-lentilles-coco","dahl-cremeux-lentilles-corail","dinde-aux-marrons","dinde-aux-marrons-festive","dinde-aux-marrons-reveillon","eclairs-chocolat-parfaits","eclairs-chocolat-parfaits-2","eclairs-chocolat-parfaits-3","falafels-maison","far-breton","financiers-amande","fish-chips-maison","focaccia-genovese-herbes","foie-gras-mi-cuit","foie-gras-mi-cuit-mais-facile","foie-gras-mi-cuit-maison","foie-gras-mi-cuit-maison-2","fondant-chocolat","galette-complete","galette-rois-framboise","galette-rois-frangipane-maison","gigot-agneau-romarin","gnocchi-sauce-tomate","gratin-dauphinois","gratin-dauphinois-revisite-aux-cepes","gratin-dauphinois-traditionnel","gyoza-poulet","hachis-parmentier","houmous-maison","huitres-chaudes-creme-epinards","huitres-chaudes-gratinees","katsu-curry-maison","katsu-curry-maisone","katsu-curry-poulet","kouign-amann-breton","kouign-amann-tradition","lasagnes-bolognaise","lasagnes-legumes","makis-saumon","moules-marinières","mousse-chocolat","nouilles-sautees-vegetables","nouilles-soba-poulet-teriyaki","oeufs-brouilles-cremeux","oeufs-mimosa","okonomiyaki-facile","okonomiyaki-legumes","okonomiyaki-legumes-2","okonomiyaki-maison","omelette-aux-fines-herbes-et-fromage-de-chevre","omelette-confiture-fraises","omelette-espagnole-pommes-de-terre-poivrons","osso-buco-milanais","pad-thai","pain-campagne","panna-cotta-vanille-framboise","panna-cotta-vanille-framboise-2","panzanella","paris-brest-classique","paris-brest-classique-2","paris-brest-classique-3","paris-brest-maison","pates-pesto","pates-ricotta-courgette","pizza-margherita","poke-bowl-saumon","pot-au-feu","poulet-basquaise","poulet-karaage","poulet-mijote-cidre-creme","poulet-mijote-cidre-epices","poulet-mijote-citron-confit","poulet-rotis-miel-citron-glaces","quesadilla-3-fromages","quesadilla-poulet-fromage","quiche-lorraine","raclette-four","ratatouille","risotto-champignons-creme-truffee","risotto-champignons-truffe-express","risotto-milanais-safran","risotto-milanais-safran-2","risotto-milanais-safran-3","risotto-milanais-safran-4","risotto-potimarron-cremeux","risotto-potimarron-noisette","riz-cantonais","riz-saute-thai-legumes","salade-chevre-chaud","salade-chutney-tomate","salade-escalope-chutney-tomate","salade-escalope-chutney-tomate-2","salade-nicoise","saltimbocca-veau-prosciutto","saltimbocca-veau-prosciutto-2","saltimbocca-veau-prosciutto-3","samoussas-legers-vegetariens","samoussas-legumes-croustillants","samoussas-poulet-curcuma","sauce-rapide-echalote-vin-rouge","saumon-glace-teriyaki-chou-noir","saumon-lentilles-citron-confit","saumon-unilaterale","saute-de-legumes-au-tofu-et-sauce-soja","saute-de-porc-aux-pommes-et-cidre","souffle-fromage","soupe-a-loignon","soupe-minute-marmelade-orange","steak-poivre","tarte-citron-meringuee","tarte-epinards-feta-pate-brisee","tarte-epinards-feta-pate-brisee-2","tarte-fine-tomate-chevre","tarte-pommes","tarte-salee-tomate-moutarde","tarte-tatin","tartiflette","tempura-legumes","tiramisu","toast-citrons-confits","toast-citrons-confits-marmelade","truffes-chocolat-coco","truffes-chocolat-noisette","truffes-chocolat-noix-coco","veloute-potimarron","vitello-tonnato"];
 const COURS_IDS = ["cours-couteaux","cours-cuissons","cours-epices","cours-fromages","cours-noel","cours-oeufs","cours-patisserie","cours-poissons","cours-riz-pates","cours-sucre","cours-vinaigrettes"];
-const PRODUITS_IDS = ["basilic","betterave","cabillaud","camembert","cantal","ciboulette","echalote","filet-mignon","gigot-agneau","laurier","menthe","poireau","romarin","sardine"];
+const PRODUITS_IDS = ["ail","oignon","oeufs","creme","carotte","pomme-de-terre","citron","champignons","parmesan","coriandre","epinards","gingembre","thym","poivron","persil","tomate","riz","lardons","saumon","crevettes","basilic","betterave","cabillaud","camembert","cantal","ciboulette","echalote","filet-mignon","gigot-agneau","laurier","menthe","poireau","romarin","sardine"];
 
 const RAW = "https://raw.githubusercontent.com/vbricier/ma-cuisine/main/content/";
 
@@ -82,7 +92,7 @@ async function chargerCours() {
 async function chargerProduits() {
   await chargerBundle();
   const produits = await Promise.all(PRODUITS_IDS.map(id => chargerFichier("produits", id)));
-  const parCat = { vegetal: [], fromage: [], viande: [], poisson: [], herbe: [] };
+  const parCat = { vegetal: [], fromage: [], viande: [], poisson: [], herbe: [], oeuf: [] };
   produits.filter(Boolean).forEach(p => { if (parCat[p.categorie]) parCat[p.categorie].push(p); });
   return parCat;
 }
@@ -322,6 +332,17 @@ PRODUITS = {
       info: "L'estragon est l'âme de la sauce béarnaise... et l'un des rares aromates qui ne se sèche pas bien : il perd son parfum en séchant. Frais ou congelé, point.",
     },
   ],
+  oeuf: [
+    {
+      nom: "L'œuf",
+      emoji: "🥚",
+      provenance: "Domestiqué il y a 8000 ans en Inde et en Chine, l'œuf de poule est devenu un aliment universel",
+      saison: "Toute l'année, mais les poules pondent moins en hiver",
+      cuisson: "3 minutes pour un mollet, 9 minutes pour un dur, ou 2-3 minutes à la poêle à feu moyen",
+      accords: "Le pain, le beurre, le fromage, les asperges, le jambon, la mayonnaise",
+      info: "La fraîcheur d'un œuf se teste à l'eau : il coule à plat quand il est vieux, il se tient debout quand il est frais.",
+    },
+  ],
 };
 
 const CATEGORIES_PRODUIT = [
@@ -330,12 +351,13 @@ const CATEGORIES_PRODUIT = [
   { id: "viande", label: "Viande", emoji: "🥩" },
   { id: "poisson", label: "Poisson", emoji: "🐟" },
   { id: "herbe", label: "Herbe", emoji: "🌿" },
+  { id: "oeuf", label: "Œufs", emoji: "🥚" },
 ];
 
 // Sélection du jour : 1 produit par catégorie, tournante selon la date
 function produitsDuJour() {
   const jour = new Date().getDate();
-  return CATEGORIES_PRODUIT.map(({ id }) => PRODUITS[id][jour % PRODUITS[id].length]).map((p, i) => ({
+  return CATEGORIES_PRODUIT.map(({ id }) => (PRODUITS[id] || []).length ? PRODUITS[id][jour % PRODUITS[id].length] : null).filter(Boolean).map((p, i) => ({
     ...p,
     cat: CATEGORIES_PRODUIT[i],
   }));
@@ -439,6 +461,32 @@ function pourLaSuite(r) {
     .slice(0, 3);
 }
 
+// Photos des plats (redimensionnées, stockées sur le téléphone)
+function loadPhotos() {
+  try { return JSON.parse(localStorage.getItem("ma-cuisine-photos") || "{}") || {}; } catch (e) { return {}; }
+}
+function savePhotos(p) {
+  try { localStorage.setItem("ma-cuisine-photos", JSON.stringify(p)); return true; } catch (e) { return false; }
+}
+// Rappel du jour : déjà vu aujourd'hui ?
+function rappelDejaVu(heure) {
+  try {
+    if (heure === null || heure === undefined) return true;
+    if (localStorage.getItem("ma-cuisine-rappel-vu") === new Date().toDateString()) return true;
+    return new Date().getHours() < heure;
+  } catch (e) { return true; }
+}
+function marquerRappelVu() {
+  try { localStorage.setItem("ma-cuisine-rappel-vu", new Date().toDateString()); } catch (e) {}
+}
+// Partage : recette dans l'URL (#recette=identifiant)
+function idDepuisHash() {
+  try {
+    const h = (window.location && window.location.hash) || "";
+    const m = h.match(/recette=([a-z0-9-]+)/);
+    return m ? m[1] : null;
+  } catch (e) { return null; }
+}
 function saveFavoris(f) {
   try { localStorage.setItem("ma-cuisine-favoris", JSON.stringify(f)); } catch (e) {}
 }
@@ -1182,6 +1230,8 @@ function App() {
   const [listeOuverte, setListeOuverte] = React.useState(false);
   const [avis, setAvis] = React.useState(AVIS);
   const [pasAPas, setPasAPas] = React.useState(null);
+  const [photos, setPhotos] = React.useState(loadPhotos);
+  const [partageOk, setPartageOk] = React.useState(false);
 
   React.useEffect(() => {
     (async () => {
@@ -1222,6 +1272,11 @@ function App() {
       setCharge(true);
       setRafraichir(r => r + 1);
       window.__etat = "recettes pretes (" + RECETTES.length + ")";
+      const idPartage = idDepuisHash();
+      if (idPartage) {
+        const rPartage = RECETTES.find(function (x) { return x.id === idPartage; });
+        if (rPartage) setRecetteOuverte(rPartage);
+      }
       // Cours et produits en arrière-plan, sans bloquer l'affichage
       try {
         const coursCharges = await avecDelai(chargerCours(), 12000);
@@ -1344,6 +1399,53 @@ function App() {
     setCoches(nc);
     saveCoches(nc);
   };
+  // ---------- Photos des plats ----------
+  const ajouterPhoto = (id, fichier) => {
+    const lecteur = new FileReader();
+    lecteur.onload = () => {
+      const img = new Image();
+      img.onload = () => {
+        const c = document.createElement("canvas");
+        const echelle = Math.min(1, 800 / Math.max(img.width, img.height));
+        c.width = Math.round(img.width * echelle);
+        c.height = Math.round(img.height * echelle);
+        const ctx = c.getContext("2d");
+        ctx.drawImage(img, 0, 0, c.width, c.height);
+        let apetit = null;
+        try { apetit = c.toDataURL("image/jpeg", 0.65); } catch (e) {}
+        if (!apetit) return;
+        const np = Object.assign({}, photos);
+        np[id] = apetit;
+        if (savePhotos(np)) setPhotos(np);
+        else window.alert("Mémoire du téléphone pleine : supprime une ancienne photo pour en ajouter une nouvelle.");
+      };
+      img.src = lecteur.result;
+    };
+    lecteur.readAsDataURL(fichier);
+  };
+  const supprimerPhoto = (id) => {
+    const np = Object.assign({}, photos);
+    delete np[id];
+    setPhotos(np);
+    savePhotos(np);
+  };
+  // ---------- Partage d'une recette par lien ----------
+  const partagerRecette = (rr) => {
+    const base = (window.location && window.location.href.split("#")[0]) || "https://vbricier.github.io/ma-cuisine/";
+    const url = base + "#recette=" + rr.id;
+    if (typeof navigator !== "undefined" && navigator.share) {
+      navigator.share({ title: "Ma Cuisine : " + rr.titre, text: "Regarde cette recette : " + rr.titre, url: url }).catch(function () {});
+      return;
+    }
+    if (typeof navigator !== "undefined" && navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        setPartageOk(true);
+        setTimeout(function () { setPartageOk(false); }, 3000);
+      }, function () {});
+      return;
+    }
+    try { window.prompt("Copie ce lien :", url); } catch (e) {}
+  };
   // Agrégation des ingrédients des 7 recettes, sans doublons
   const listeCourses = [];
   const vusCourses = new Set();
@@ -1380,7 +1482,11 @@ function App() {
       <div className="min-h-screen bg-stone-50 pb-28">
         <div className="bg-amber-500 text-white p-6 pb-8 rounded-b-3xl" style={{ paddingTop: "calc(env(safe-area-inset-top, 0px) + 1.5rem)" }}>
           <button onClick={() => setRecetteOuverte(null)} className="text-white/90 text-base font-medium px-3 -ml-3 py-2 -mt-2 mb-2 active:opacity-60 transition">← Retour</button>
-          <div className="text-5xl mb-2">{r.image}</div>
+          {photos[r.id] ? (
+            <img src={photos[r.id]} alt="Mon plat réussi" className="w-28 h-28 rounded-2xl object-cover mb-2 shadow-lg" />
+          ) : (
+            <div className="text-5xl mb-2">{r.image}</div>
+          )}
           <h1 className="text-2xl font-bold">{r.titre}</h1>
           <div className="flex items-center gap-3 mt-2 text-sm text-white/90">
             <span>{r.temps}</span><span>·</span><span className="text-white">{r.categorie}</span>
@@ -1539,6 +1645,27 @@ function App() {
               onChange={e => majNote(r.id, e.target.value)}
             />
             {notes[r.id] && <p className="text-xs text-emerald-600 mt-2">✓ Commentaire enregistré</p>}
+            <div className="mt-4">
+              <div className="text-xs uppercase tracking-wide text-stone-400 font-medium mb-2">📷 Ma photo du plat</div>
+              {photos[r.id] ? (
+                <div>
+                  <img src={photos[r.id]} alt="Mon plat" className="w-full rounded-xl border border-stone-100" />
+                  <button onClick={() => supprimerPhoto(r.id)} className="mt-2 text-xs text-rose-500 font-medium">Supprimer la photo</button>
+                </div>
+              ) : (
+                <label className="block w-full py-2.5 rounded-xl border border-dashed border-stone-300 text-center text-sm text-stone-500">
+                  + Prendre ou choisir une photo
+                  <input type="file" accept="image/*" className="hidden" onChange={e => { if (e.target.files && e.target.files[0]) ajouterPhoto(r.id, e.target.files[0]); e.target.value = ""; }} />
+                </label>
+              )}
+            </div>
+            <button
+              onClick={() => partagerRecette(r)}
+              className="w-full mt-4 py-2.5 rounded-xl border border-stone-300 text-stone-700 font-medium text-sm transition"
+            >
+              🔗 Partager cette recette
+            </button>
+            {partageOk && <p className="text-xs text-emerald-600 mt-2">✓ Lien copié : colle-le dans un message</p>}
           </div>
 
           {/* Mode pas-à-pas plein écran */}
@@ -1619,6 +1746,16 @@ function App() {
       <div className="p-5 max-w-md mx-auto space-y-8">
         {onglet === "accueil" && (
           <>
+            {profil.rappelHeure !== undefined && profil.rappelHeure !== null && !rappelDejaVu(profil.rappelHeure) && (
+              <button onClick={() => { marquerRappelVu(); setRecetteOuverte(recetteJour); }} className="w-full text-left p-4 rounded-2xl bg-amber-100 border border-amber-300 flex items-center gap-3 active:scale-[0.99] transition">
+                <span className="text-3xl">🔔</span>
+                <span className="flex-1">
+                  <span className="block font-semibold text-amber-900">C'est l'heure de ta cuisine du jour !</span>
+                  <span className="block text-sm text-amber-800">Ton rappel de {profil.rappelHeure} h : la recette du jour t'attend.</span>
+                </span>
+                <span className="text-amber-600 text-xl">›</span>
+              </button>
+            )}
             {/* Recette du jour */}
             <section>
               <h2 className="font-semibold text-stone-800 mb-3 flex items-center gap-2">
@@ -1930,6 +2067,19 @@ function App() {
                 >
                   {RYTHMES.map((r, i) => <option key={r} value={i}>{r}</option>)}
                 </select>
+              </div>
+
+              <div>
+                <div className="text-xs uppercase tracking-wide text-stone-400 font-medium mb-2">Rappel du jour</div>
+                <select
+                  value={profil.rappelHeure === undefined || profil.rappelHeure === null ? -1 : profil.rappelHeure}
+                  onChange={e => { const v = Number(e.target.value); setProfilAndSave(p => ({ ...p, rappelHeure: v === -1 ? null : v })); if (v !== -1) marquerRappelVu(); }}
+                  className="w-full rounded-xl border border-stone-200 px-3 py-2.5 text-sm bg-white focus:outline-none focus:border-amber-400"
+                >
+                  <option value={-1}>Désactivé</option>
+                  {[7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21].map(h => <option key={h} value={h}>Tous les jours à {h} h</option>)}
+                </select>
+                <p className="text-xs text-stone-400 mt-1">En ouvrant l'app après l'heure choisie, une petite cloche te propose la recette du jour.</p>
               </div>
 
               <div>
