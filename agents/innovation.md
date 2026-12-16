@@ -20,10 +20,35 @@
 
 Innovation 💡 → (validation utilisateur) → Product Owner 🎯 → développement → Chef / Prof / Nutritionniste → Contrôleur Qualité 🔍
 
-## Premier lot de propositions (en attente de validation utilisateur)
+## Propositions actives (en attente de validation utilisateur)
 
-1. **Minuteur intégré** : dans chaque recette, taper sur un temps (ex : « 18 min ») lance un chronomètre avec alarme — petit chantier, gros confort
-2. **Liste de courses du menu** : le menu de la semaine génère automatiquement la liste de courses consolidée, cochable — moyen chantier
-3. **« J'ai dans mon frigo »** : l'utilisateur coche ses ingrédients disponibles, l'app propose les recettes réalisables — moyen chantier
-4. **Rappel du jour personnalisable** : notification à l'heure choisie pour la recette du jour ou le marché — petit chantier
-5. **Duel de quiz** : défier un ami sur un quiz quand l'app sera publique — gros chantier, à réserver pour l'ouverture
+1. **Rappel du jour personnalisable** 🔔 — *Assiduité, petit chantier*
+   - Problème : on pense à cuisiner trop tard, quand le frigo est vide
+   - Bénéfice : une notification à l'heure choisie (recette du jour ou marché), l'habitude s'installe toute seule
+
+2. **Duel de quiz** ⚔️ — *Assiduité, gros chantier (réservé à l'ouverture publique, déjà validé dans ce cadre)*
+   - Problème : apprendre seul motive moins longtemps
+   - Bénéfice : défier un ami sur un quiz, l'émulation fait réviser les cours pour de vrai
+
+3. **Mode pas-à-pas mains libres** 👐 — *Plaisir d'utilisation, moyen chantier*
+   - Problème : cuisiner le téléphone posé, les mains pleines ou humides, oblige à scroller la page
+   - Bénéfice : un bouton « Cuisiner en pas-à-pas » qui affiche les étapes une par une en grand, avancement par grand bouton (ou tap n'importe où), écran jamais verrouillé ; les débutants ne perdent plus le fil
+
+4. **Série de cuisine (flamme)** 🔥 — *Assiduité, petit chantier*
+   - Problème : aucune trace de la régularité, la motivation retombe après quelques recettes
+   - Bénéfice : compter les jours consécutifs où tu cuisines une recette (via le bouton « Testée »), avec une flamme et des petits records à battre ; la boucle feedback déjà livrée rend le suivi possible sans effort
+
+5. **Accords mets & boissons** 🍷 — *Apprentissage, moyen chantier*
+   - Problème : réussir un plat ne suffit pas, l'accord (boisson, fromage fin de repas) reste un mystère
+   - Bénéfice : chaque recette propose 1 ou 2 accords expliqués en une phrase (pourquoi ça marche), vers l'autonomie des grandes soirées ; s'appuie sur les cartes produits du marché du jour
+
+## Livré (validé puis développé)
+
+- **Liste de courses du menu** 🛒 : générée automatiquement depuis le menu hebdomadaire, cochable, enregistrée — livrée avec le menu hebdomadaire automatique
+- **« J'ai dans mon frigo »** 🧊 : recettes réalisables selon les ingrédients cochés — livrée
+- **Menu hebdomadaire automatique** 🗓️ : 7 dîners selon profil, saison, budget — livré
+- **Boucle feedback** 📝 : notation des recettes testées (étoiles + statut), badge « Testée », recommandations adaptées, stats dans le profil — livrée
+
+## Archives (propositions refusées)
+
+- **Minuteur intégré** : refusé par l'utilisateur — chronomètre jugé inutile pour l'usage visé
