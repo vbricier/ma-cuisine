@@ -493,6 +493,54 @@ function libelleAvis(a) {
   const s = a.statut === 0 ? "Testée ✓" : a.statut === 1 ? "À retenter" : "Ratée";
   return s + (a.etoiles ? " ⭐" + a.etoiles : "");
 }
+
+// ---------- Flamme : série de jours de cuisine ----------
+function saveJours(j) {
+  try { localStorage.setItem("ma-cuisine-jours", JSON.stringify(j)); } catch (e) {}
+}
+function loadJours() {
+  try { const j = JSON.parse(localStorage.getItem("ma-cuisine-jours") || "[]"); return Array.isArray(j) ? j : []; } catch (e) { return []; }
+}
+function dateIso(d) {
+  return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+}
+function marquerJourCuisine() {
+  const jours = loadJours();
+  const auj = dateIso(new Date());
+  if (!jours.includes(auj)) { jours.push(auj); saveJours(jours); }
+}
+function flammeActive() {
+  const jours = loadJours();
+  if (!jours.length) return 0;
+  const auj = new Date();
+  let serie = 0;
+  for (let i = 0; i < 400; i++) {
+    const d = new Date(auj.getFullYear(), auj.getMonth(), auj.getDate() - i);
+    if (jours.includes(dateIso(d))) serie++;
+    else if (i === 0) continue; // pas encore cuisiné aujourd'hui : la série d'hier tient encore
+    else break;
+  }
+  return serie;
+}
+
+// ---------- Accords mets & boissons ----------
+// Génère 1 à 2 accords expliqués selon les ingrédients et l'univers de la recette.
+function accordsRecette(r) {
+  const ing = (r.ingredients || []).join(" ").toLowerCase();
+  const themes = (r.themes || []).join(" ");
+  const res = [];
+  const ajoute = (titre, texte) => res.push({ titre, texte });
+  if (ing.includes("chocolat")) ajoute("Banyuls ou maury", "Un vin muté doux aux notes de fruits cuits et cacao : le mariage chocolat-vin rouge doux est un classique des fins de repas.");
+  else if (/saumon|cabillaud|dorade|sardine|moules|crevette|thon|poisson|maquereau/.test(ing)) ajoute("Blanc sec : muscadet ou sancerre", "L'acidité vive d'un blanc sec rince le palais et respecte la finesse du poisson, sans jamais l'écraser.");
+  else if (/boeuf|bœuf|agneau|canard|veau|mouton|côte/.test(ing)) ajoute("Rouge souple : bordeaux ou côtes-du-rhône", "Des tanins fondus et des fruits noirs : le rouge souple accompagne les viandes rôties et braisées sans les assécher.");
+  else if (ing.includes("tomate") || /italienne|streetfood/.test(themes)) ajoute("Rosé de Provence ou chianti", "Le rosé sec et fruité aime l'acidité de la tomate ; le chianti aussi, c'est le réflexe toscan.");
+  else if (/crème|fromage|lait|comté|parmesan/.test(ing)) ajoute("Chardonnay élevé (bourgogne blanc)", "Un blanc rond et beurré qui épouse la texture crémeuse : les plats riches en crème adorent les blancs qui ont du corps.");
+  else if (/asiatique|japonaise|epice|épice|curry|gingembre/.test(themes + " " + ing)) ajoute("Bière légère ou thé sencha froid", "L'amertume douce d'une bière légère ou la fraîcheur d'un thé vert coupe les épices et nettoie le palais entre deux bouchées.");
+  else ajoute("Eau pétillante + quartier de citron", "L'accord le plus sous-estimé : les bulles dégraissent le palais, le citron relève. Les grands chefs le servent aussi.");
+  if (ing.includes("chocolat")) ajoute("Sans alcool : rooibos ou café", "Un rooibos rond ou un espresso serré prolongent les notes torréfiées du chocolat.");
+  else ajoute("Sans alcool : infusion menthe-citron", "Une infusion fraîche en fin de repas, zeste de citron et feuille de menthe : élégant, léger, digeste.");
+  return res;
+}
 // Génère 7 recettes pour la semaine : éligibles (exclusions, budget), notées selon
 // le profil, triées par un hash stable (semaine + tentative) pour un menu varié
 // mais identique à chaque ouverture jusqu'au prochain "Un autre menu".
@@ -1074,6 +1122,7 @@ function App() {
   const [coches, setCoches] = React.useState({});
   const [listeOuverte, setListeOuverte] = React.useState(false);
   const [avis, setAvis] = React.useState(AVIS);
+  const [pasAPas, setPasAPas] = React.useState(null);
 
   React.useEffect(() => {
     (async () => {
@@ -1122,7 +1171,17 @@ function App() {
     AVIS = na;
     saveAvis(na);
     setAvis(na);
+    marquerJourCuisine();
   };
+
+  // Empêche l'écran de se verrouiller pendant le mode pas-à-pas (si le navigateur le permet)
+  React.useEffect(() => {
+    let verrou = null;
+    if (pasAPas !== null && navigator.wakeLock) {
+      navigator.wakeLock.request("screen").then(v => { verrou = v; }).catch(() => {});
+    }
+    return () => { if (verrou) { verrou.release().catch(() => {}); } };
+  }, [pasAPas]);
   const setProfilAndSave = (maj) => {
     setProfil(p => {
       const np = typeof maj === "function" ? maj(p) : maj;
@@ -1206,10 +1265,16 @@ function App() {
   const moyEtoiles = avisEtoiles.length
     ? Math.round((avisEtoiles.reduce((s, a) => s + a.etoiles, 0) / avisEtoiles.length) * 10) / 10
     : 0;
+  const flamme = flammeActive();
 
   // ---------- Écran recette ----------
   if (recetteOuverte) {
     const r = recetteOuverte;
+    const avancerPas = () => {
+      if (pasAPas === null) return;
+      if (pasAPas >= r.etapes.length - 1) setPasAPas(null);
+      else setPasAPas(p => p + 1);
+    };
     return (
       <div className="min-h-screen bg-stone-50 pb-28">
         <div className="bg-amber-500 text-white p-6 pb-8 rounded-b-3xl">
@@ -1243,7 +1308,13 @@ function App() {
             </ul>
           </div>
           <div className="bg-white rounded-2xl p-4 shadow-sm border border-stone-100">
-            <h3 className="font-semibold text-stone-800 mb-3">👨‍🍳 Préparation</h3>
+            <div className="flex items-center justify-between mb-3 gap-2">
+              <h3 className="font-semibold text-stone-800">👨‍🍳 Préparation</h3>
+              <button onClick={() => setPasAPas(0)}
+                className="shrink-0 text-xs px-3 py-1.5 rounded-full bg-stone-800 text-white font-medium active:scale-95 transition">
+                ▶ Pas-à-pas
+              </button>
+            </div>
             <ol className="space-y-3">
               {r.etapes.map((e, i) => (
                 <li key={i} className="flex gap-3 text-sm text-stone-600">
@@ -1275,6 +1346,17 @@ function App() {
           <div className="bg-emerald-50 rounded-2xl p-4 border border-emerald-100">
             <h3 className="font-semibold text-emerald-800 mb-2">🥗 L'équilibre de l'assiette</h3>
             <p className="text-sm text-stone-700">{r.equilibre}</p>
+          </div>
+          <div className="bg-white rounded-2xl p-4 shadow-sm border border-stone-100" style={{ borderLeft: "4px solid #7c3aed" }}>
+            <h3 className="font-semibold text-violet-700 mb-3">🥂 L'accord du chef</h3>
+            <div className="space-y-3">
+              {accordsRecette(r).map((ac, i) => (
+                <div key={i} className="text-sm">
+                  <div className="font-medium text-violet-800">{ac.titre}</div>
+                  <p className="text-stone-600 leading-snug">{ac.texte}</p>
+                </div>
+              ))}
+            </div>
           </div>
           <div className="bg-white rounded-2xl p-4 shadow-sm border border-emerald-100" style={{ borderLeft: "4px solid #10b981" }}>
             <h3 className="font-semibold text-emerald-800 mb-3">📝 J'ai testé cette recette</h3>
@@ -1321,6 +1403,40 @@ function App() {
             />
             {notes[r.id] && <p className="text-xs text-emerald-600 mt-2">✓ Commentaire enregistré</p>}
           </div>
+
+          {/* Mode pas-à-pas plein écran */}
+          {pasAPas !== null && (
+            <div className="fixed inset-0 z-50 flex flex-col" style={{ background: "#292520" }}>
+              <div className="flex items-center justify-between px-5 pt-6 text-stone-300">
+                <span className="text-sm font-medium">Étape {pasAPas + 1} / {r.etapes.length}</span>
+                <button onClick={() => setPasAPas(null)} className="text-2xl px-3 py-1 -mr-2 active:opacity-60">✕</button>
+              </div>
+              <div className="flex gap-1.5 px-5 mt-3">
+                {r.etapes.map((_, i) => (
+                  <div key={i} className={`h-1.5 flex-1 rounded-full ${i <= pasAPas ? "bg-amber-500" : "bg-stone-700"}`} />
+                ))}
+              </div>
+              <div
+                className="flex-1 flex items-center px-6 py-8 cursor-pointer"
+                onClick={() => { if (pasAPas < r.etapes.length - 1) setPasAPas(p => p + 1); }}
+              >
+                <p className="text-stone-50 text-2xl leading-relaxed font-medium">{r.etapes[pasAPas]}</p>
+              </div>
+              <div className="px-6 pb-10 pt-2">
+                <button onClick={avancerPas}
+                  className="w-full py-4 rounded-2xl bg-amber-500 text-white text-lg font-bold active:scale-[0.98] transition">
+                  {pasAPas === r.etapes.length - 1 ? "Terminer 🎉" : "Étape suivante"}
+                </button>
+                {pasAPas > 0 && (
+                  <button onClick={() => setPasAPas(p => p - 1)}
+                    className="w-full py-3 text-stone-400 text-sm font-medium active:opacity-60">
+                    ← Revoir l'étape précédente
+                  </button>
+                )}
+                <p className="text-center text-[10px] text-stone-500 mt-2">Touche le texte pour avancer · l'écran reste allumé</p>
+              </div>
+            </div>
+          )}
         </div>
       </div>
     );
@@ -1372,7 +1488,7 @@ function App() {
                 🍳 {profil.rythme === 0 ? "Recette du jour" : "Recette de la semaine"} <span className="text-sm font-normal text-stone-400">{SAISONS[saison]} sélection de saison</span>
               </h2>
               <CarteRecette r={recetteJour} onOuvrir={setRecetteOuverte} exclu={profil.exclusions} saison={saison} budget={profil.budget} />
-              <div className="grid grid-cols-2 gap-3 mt-3 text-center">
+              <div className="grid grid-cols-3 gap-3 mt-3 text-center">
                 <div className="bg-white rounded-2xl p-3 shadow-sm border border-stone-100">
                   <div className="text-xl font-bold text-stone-800">{profil.niveau + 1}/4</div>
                   <div className="text-xs text-stone-500">Niveau</div>
@@ -1380,6 +1496,10 @@ function App() {
                 <div className="bg-white rounded-2xl p-3 shadow-sm border border-stone-100">
                   <div className="text-xl font-bold text-stone-800">{nbQuizFaits}/{COURS.length}</div>
                   <div className="text-xs text-stone-500">Quiz réussis</div>
+                </div>
+                <div className="bg-white rounded-2xl p-3 shadow-sm border border-stone-100">
+                  <div className="text-xl font-bold text-orange-500">{flamme ? "🔥 " + flamme : "—"}</div>
+                  <div className="text-xs text-stone-500">Série (jours)</div>
                 </div>
               </div>
             </section>
