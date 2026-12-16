@@ -1,0 +1,76 @@
+{
+  "id": "confit-canard-pommes-sarladaises",
+  "titre": "Confit de canard et pommes sarladaises",
+  "categorie": "Cuisine française",
+  "themes": [
+    "française",
+    "bistronomie"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "1h (préparation 20 min, cuisson 40 min)",
+  "portions": 4,
+  "emoji": "🦆🍎",
+  "ingredients": [
+    {
+      "nom": "cuisses de canard confites",
+      "quantite": "4",
+      "allergene": false
+    },
+    {
+      "nom": "graisse de canard",
+      "quantite": "4 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "pommes de terre (type Charlotte)",
+      "quantite": "1 kg",
+      "allergene": false
+    },
+    {
+      "nom": "oignons",
+      "quantite": "3",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "persil frais",
+      "quantite": "1 bouquet",
+      "allergene": false
+    },
+    {
+      "nom": "sel et poivre",
+      "quantite": "au goût",
+      "allergene": false
+    },
+    {
+      "nom": "vin blanc sec",
+      "quantite": "10 cl",
+      "allergene": false
+    },
+    {
+      "nom": "bouillon de volaille",
+      "quantite": "10 cl",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffer le four à 180°C (th.6). Sortir les cuisses de canard de leur graisse et les réserver.",
+    "Éplucher et couper les pommes de terre en rondelles épaisses. Émincer les oignons et l’ail.",
+    "Dans une poêle, faire fondre la graisse de canard. Y faire revenir les pommes de terre, les oignons et l’ail à feu moyen pendant 10 min.",
+    "Ajouter le vin blanc et le bouillon, couvrir et laisser cuire 20 min à feu doux.",
+    "En parallèle, placer les cuisses de canard dans un plat, peau vers le haut, et les enfourner 20 min pour les croustiller.",
+    "Parsemer les pommes sarladaises de persil haché avant de servir avec le confit."
+  ],
+  "conseil": "Ne lave pas les cuisses de canard avant cuisson : la graisse est précieuse pour le goût et la texture ! Justesse un coup de papier absorbant si besoin.",
+  "anecdote": "Le confit de canard est né au Moyen Âge pour conserver la viande sans réfrigération. Les cuisses étaient cuites et stockées dans leur graisse, comme un trésor gascon.",
+  "equilibre": "Ce plat est riche en lipides : compense avec une salade verte légère ou des haricots verts à l’ail pour un apport en fibres."
+}

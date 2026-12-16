@@ -1,0 +1,88 @@
+{
+  "id": "boeuf-loc-lac-epice",
+  "titre": "Bœuf Loc Lac, le délice cambodgien croustillant",
+  "categorie": "Cuisine asiatique",
+  "themes": [
+    "asiatique"
+  ],
+  "saisons": "toutes",
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "30 min",
+  "portions": 4,
+  "emoji": "🥩🔥",
+  "ingredients": [
+    {
+      "nom": "filet de bœuf",
+      "quantite": "600 g",
+      "allergene": false
+    },
+    {
+      "nom": "sauce soja",
+      "quantite": "3 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "oignon rouge",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "poivron vert",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "sucre",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "poivre noir",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "huile végétale",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "laitue",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "tomates cerises",
+      "quantite": "10",
+      "allergene": false
+    },
+    {
+      "nom": "cacahuètes",
+      "quantite": "30 g",
+      "allergene": true
+    },
+    {
+      "nom": "vinaigre de riz",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Couper le bœuf en petits cubes et les mariner avec la sauce soja, l'ail haché, le sucre et le poivre pendant 15 min.",
+    "Émincer l’oignon et le poivron en lamelles.",
+    "Faire chauffer l’huile dans un wok à feu vif (200°C) et saisir le bœuf 3-4 min jusqu’à ce qu’il soit doré. Réserver.",
+    "Dans la même poêle, faire revenir l’oignon et le poivron 2 min.",
+    "Remettre le bœuf dans le wok, ajouter le vinaigre de riz et bien mélanger 1 min.",
+    "Servir chaud sur un lit de laitue, accompagné de tomates cerises et de cacahuètes concassées.",
+    "Accompagner de riz thaï ou de baguette croustillante pour tremper."
+  ],
+  "conseil": "Ne surcharge pas le wok : fais cuire le bœuf par petites portions pour éviter qu’il ne rende son jus. Sinon, adieu le croustillant !",
+  "anecdote": "Le Loc Lac vient du français 'locomotion' et 'lac' (secoué) : ce plat a été inventé au Cambodge sous l’influence coloniale française, mélangeant techniques locales et nom évocateur de mouvement, comme la viande que l’on 'secoue' dans le wok.",
+  "equilibre": "Ajoute des légumes vapeur (haricots verts, carottes) pour les fibres et serve avec du riz complet pour des glucides à IG modéré. Les cacahuètes apportent des bonnes graisses, mais limite la portion si tu surveilles les calories."
+}

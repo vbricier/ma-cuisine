@@ -1,0 +1,88 @@
+{
+  "id": "bibimbap-royal",
+  "titre": "Bibimbap coréen : un arc-en-ciel de saveurs",
+  "categorie": "Cuisine asiatique",
+  "themes": [
+    "asiatique"
+  ],
+  "saisons": "toutes",
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "50 min",
+  "portions": 4,
+  "emoji": "🍚🥕🥢",
+  "ingredients": [
+    {
+      "nom": "riz blanc",
+      "quantite": "300 g",
+      "allergene": false
+    },
+    {
+      "nom": "boeuf haché (ou porc)",
+      "quantite": "250 g",
+      "allergene": false
+    },
+    {
+      "nom": "carottes",
+      "quantite": "150 g",
+      "allergene": false
+    },
+    {
+      "nom": "épinards frais",
+      "quantite": "100 g",
+      "allergene": false
+    },
+    {
+      "nom": "champignons shiitake",
+      "quantite": "100 g",
+      "allergene": false
+    },
+    {
+      "nom": "oeufs",
+      "quantite": "4",
+      "allergene": true
+    },
+    {
+      "nom": "sauce gochujang",
+      "quantite": "3 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "huile de sésame",
+      "quantite": "1 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "graines de sésame",
+      "quantite": "1 c. à café",
+      "allergene": true
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "oignon nouveau",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "sucre",
+      "quantite": "1 c. à café",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Fais cuire le riz à l’eau ou au cuiseur. Pendant ce temps, émince finement l’ail et l’oignon nouveau.",
+    "Dans un bol, mélange le boeuf avec 1 c. à soupe de sauce gochujang, 1 c. à café de sucre, 1 c. à soupe d’huile de sésame et l’ail. Laisse mariner 10 min.",
+    "Coupe les carottes en julienne, les épinards en tronçons et les champignons en lamelles. Fais-les revenir séparément à feu vif avec un peu d’huile (2-3 min chacun). Sale légèrement.",
+    "Dans une poêle antiadhésive, fais cuire les oeufs au plat (jaune coulant) avec un filet d’huile.",
+    "Fais griller le boeuf mariné à feu vif pendant 3-4 min jusqu’à ce qu’il soit bien doré.",
+    "Dresse le riz dans des bols, dispose les légumes et la viande en sections colorées. Ajoute un oeuf au centre.",
+    "Parsème de graines de sésame et d’oignon nouveau émincé. Serve avec la sauce gochujang restante à part."
+  ],
+  "conseil": "Ne surcharge pas ta poêle quand tu fais revenir les légumes, sinon ils vont rendre de l’eau et devenir mous. Fais-les cuire par petites quantités pour qu’ils restent croquants !",
+  "anecdote": "Le bibimbap (비빔밥) signifie littéralement 'riz mélangé' en coréen. À l’origine, il était préparé pour utiliser les restes de légumes et de viandes, évitant ainsi le gaspillage. Aujourd’hui, c’est un plat emblématique, souvent servi dans un bol en pierre brûlante (dolsot) pour garder la chaleur.",
+  "equilibre": "Ce plat est déjà très équilibré : protéines (boeuf/oeuf), glucides (riz), fibres (légumes) et bonnes graisses (huile de sésame). Pour le rendre encore plus complet, ajoute des pousses de soja ou des germes de haricot pour un apport en vitamines B."
+}

@@ -1,0 +1,87 @@
+{
+  "id": "bibimbap-correen-equilibre",
+  "titre": "Bibimbap coloré, le bol coréen parfait",
+  "categorie": "Cuisine asiatique",
+  "themes": [
+    "asiatique"
+  ],
+  "saisons": [
+    "printemps",
+    "été",
+    "automne"
+  ],
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "50 min",
+  "portions": 4,
+  "emoji": "🍚🌈",
+  "ingredients": [
+    {
+      "nom": "riz blanc",
+      "quantite": "300 g",
+      "allergene": false
+    },
+    {
+      "nom": "bœuf haché",
+      "quantite": "250 g",
+      "allergene": false
+    },
+    {
+      "nom": "carottes",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "courgette",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "épinards frais",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "champignons shiitake",
+      "quantite": "100 g",
+      "allergene": false
+    },
+    {
+      "nom": "œufs",
+      "quantite": "4",
+      "allergene": true
+    },
+    {
+      "nom": "sauce gochujang",
+      "quantite": "2 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "huile de sésame",
+      "quantite": "1 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "graines de sésame",
+      "quantite": "1 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Fais cuire le riz à l’eau ou au cuiseur. Pendant ce temps, émince les carottes, la courgette, les champignons et l’ail. Lave les épinards.",
+    "Fais revenir séparément chaque légume dans une poêle avec un peu d’huile de sésame et de l’ail : 3-4 min pour les carottes et courgettes, 2 min pour les épinards et les champignons. Réserve.",
+    "Dans la même poêle, fais cuire le bœuf haché avec 1 c. à soupe de sauce gochujang et un peu d’ail. Réserve.",
+    "Fais frire les œufs au plat (jaune coulant) dans une poêle antiadhésive.",
+    "Dans un bol, dispose le riz au fond. Ajoute les légumes et le bœuf en sections distinctes pour un effet coloré.",
+    "Dépose un œuf au centre, saupoudre de graines de sésame et arrose d’un filet d’huile de sésame.",
+    "Serre avec le reste de sauce gochujang mélangée à un peu d’eau pour adoucir."
+  ],
+  "conseil": "Ne mélange pas les ingrédients avant de servir : le bibimbap se déguste en cassant le jaune de l’œuf et en mélangeant tout dans le bol à la dernière minute pour que les saveurs s’harmonisent !",
+  "anecdote": "Le bibimbap (비빔밥) signifie littéralement 'riz mélangé' en coréen. À l’origine, c’était un plat royal (jeonju bibimbap) servi dans un bol en bronze avec plus de 30 ingrédients, dont des légumes de saison et des herbes médicinales.",
+  "equilibre": "Ce plat est déjà très équilibré : le riz apporte des glucides, le bœuf et l’œuf des protéines, et les légumes des fibres et vitamines. Pour plus de légumes, ajoute des pousses de soja ou du kimchi."
+}

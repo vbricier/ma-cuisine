@@ -1,0 +1,81 @@
+{
+  "id": "buche-noel-chocolat-noisette-2",
+  "titre": "Bûche de Noël moelleuse chocolat-noisette",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "fêtes",
+    "pâtisserie"
+  ],
+  "saisons": [
+    "hiver"
+  ],
+  "difficulte": 4,
+  "cout": 2,
+  "temps": "2h30 (dont 1h de repos)",
+  "portions": 8,
+  "emoji": "🎄🍫",
+  "ingredients": [
+    {
+      "nom": "œufs",
+      "quantite": "6",
+      "allergene": true
+    },
+    {
+      "nom": "sucre en poudre",
+      "quantite": "150 g",
+      "allergene": false
+    },
+    {
+      "nom": "farine",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "poudre de noisette",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "cacao en poudre non sucré",
+      "quantite": "30 g",
+      "allergene": false
+    },
+    {
+      "nom": "chocolat noir 70%",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "beurre",
+      "quantite": "150 g",
+      "allergene": true
+    },
+    {
+      "nom": "crème fraîche épaisse",
+      "quantite": "200 ml",
+      "allergene": true
+    },
+    {
+      "nom": "extrait de vanille",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "sel",
+      "quantite": "1 pincée",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffez le four à 180°C (th.6). Dans un saladier, montez les blancs en neige ferme avec une pincée de sel. Réservez.",
+    "Fouettez les jaunes avec le sucre jusqu’à ce que le mélange blanchisse. Ajoutez la farine, la poudre de noisette et le cacao. Incorporez délicatement les blancs montés.",
+    "Étalez la pâte sur une plaque recouverte de papier sulfurisé (30x40 cm). Enfournez 12-15 min. Laissez tiédir puis roulez la génoise dans un torchon humide.",
+    "Faites fondre 150 g de chocolat avec 50 g de beurre au bain-marie. Ajoutez 100 ml de crème fraîche et la vanille. Laissez refroidir.",
+    "Déroulez la génoise, étalez-y la ganache en laissant 2 cm de bord. Roulez à nouveau et réservez au frigo 1h.",
+    "Pour la décoration : faites chauffer 50 g de chocolat avec 50 g de beurre et 100 ml de crème. Badigeonnez la bûche et stripez à la fourchette pour imiter l’écorce.",
+    "Laissez prendre 30 min au frigo avant de servir."
+  ],
+  "conseil": "Ne pas trop cuire la génoise sinon elle cassera à l’enroulement ! Utilise un torchon propre et légèrement humide pour éviter qu’elle ne colle.",
+  "anecdote": "La bûche de Noël trouve ses origines dans une tradition celtique où l’on brûlait une vraie bûche pour célébrer le solstice d’hiver. En France, elle est apparue en pâtisserie au XIXe siècle, popularisée par les boulangers parisiens.",
+  "equilibre": "Servez avec des mandarines fraîches ou une compote de fruits rouges sans sucre ajouté pour équilibrer le côté riche en sucres et en matières grasses."
+}

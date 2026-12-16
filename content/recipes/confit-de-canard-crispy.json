@@ -1,0 +1,71 @@
+{
+  "id": "confit-de-canard-crispy",
+  "titre": "Confit de canard, croustillant à l’ail et romarin",
+  "categorie": "Cuisine française",
+  "themes": [
+    "française",
+    "bistronomie"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 3,
+  "cout": 3,
+  "temps": "3h (dont 2h de cuisson passive)",
+  "portions": 4,
+  "emoji": "🦆🔥",
+  "ingredients": [
+    {
+      "nom": "cuisses de canard confites (prêtes à l’emploi)",
+      "quantite": "4",
+      "allergene": false
+    },
+    {
+      "nom": "graisse de canard",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "4 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "romarin frais",
+      "quantite": "2 branches",
+      "allergene": false
+    },
+    {
+      "nom": "pommes de terre à chair ferme",
+      "quantite": "800 g",
+      "allergene": false
+    },
+    {
+      "nom": "sel gros",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "poivre noir",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "vinaigre balsamique",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffe le four à 180°C (th.6).",
+    "Dans une poêle chaude, fais fondre la graisse de canard. Ajoute les cuisses de canard (peau côté bas) et fais-les dorer 5 min à feu moyen sans les retourner.",
+    "Retourne les cuisses, ajoute l’ail écrasé et le romarin. Enfourne pour 20-25 min jusqu’à ce que la peau soit croustillante.",
+    "Pendant ce temps, coupe les pommes de terre en cubes, fais-les bouillir 10 min dans l’eau salée. Égoutte et écrase-les légèrement.",
+    "Dans la même poêle, fais revenir les pommes de terre dans la graisse restante jusqu’à ce qu’elles soient dorées. Arrose de vinaigre balsamique.",
+    "Sers les cuisses de canard avec les pommes de terre et un peu de jus de cuisson."
+  ],
+  "conseil": "Ne perce pas la peau du canard en le retournant, sinon la graisse va s’échapper et il ne sera plus croustillant. Utilise une pince !",
+  "anecdote": "Le confis (du latin *conficere*, « préparer ») était à l’origine une méthode de conservation du Sud-Ouest, où le canard était cuit et conservé dans sa graisse pour l’hiver.",
+  "equilibre": "Ajoute une salade verte avec une vinaigrette légère (citron/huile d’olive) pour contrebalancer la richesse en lipides."
+}

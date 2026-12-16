@@ -1,0 +1,81 @@
+{
+  "id": "coq-au-vin-tradition",
+  "titre": "Coq au vin rouge, façon bourguignonne",
+  "categorie": "Cuisine française",
+  "themes": [
+    "française",
+    "bistronomie"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 4,
+  "cout": 2,
+  "temps": "3h30",
+  "portions": 4,
+  "emoji": "🍷🍗",
+  "ingredients": [
+    {
+      "nom": "coq ou poulet fermier",
+      "quantite": "1,5 kg",
+      "allergene": false
+    },
+    {
+      "nom": "vin rouge (Bourgogne)",
+      "quantite": "75 cl",
+      "allergene": false
+    },
+    {
+      "nom": "lardons fumés",
+      "quantite": "150 g",
+      "allergene": false
+    },
+    {
+      "nom": "champignons de Paris",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "oignons grelots",
+      "quantite": "10",
+      "allergene": false
+    },
+    {
+      "nom": "farine",
+      "quantite": "30 g",
+      "allergene": true
+    },
+    {
+      "nom": "beurre",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "bouquet garni (thym, laurier, persil)",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "sel & poivre",
+      "quantite": "à goût",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Découper le coq en morceaux et les faire revenir dans le beurre à feu moyen jusqu’à coloration (10 min).",
+    "Saupoudrer de farine, mélanger et mouiller avec le vin rouge. Ajouter le bouquet garni, l’ail écrasé, sel et poivre.",
+    "Porter à ébullition, puis couvrir et laisser mijoter à feu doux pendant 2h.",
+    "Dans une poêle, faire revenir les lardons, puis ajouter les oignons grelots et les champignons émincés (10 min).",
+    "Incorporer les lardons et légumes au coq, et poursuivre la cuisson 30 min à découvert pour réduire la sauce.",
+    "Rectifier l’assaisonnement et servir avec des pommes de terre vapeur ou une purée."
+  ],
+  "conseil": "Ne pas précuire les champignons trop longtemps avant de les ajouter, ils doivent rester fermes ! Et surtout, utilise un vin que tu boirais, pas de piquette.",
+  "anecdote": "Ce plat emblématique vient de Bourgogne, où au XIXe siècle, on cuisinait les vieux coqs (trop durs pour être rôtis) dans du vin pour les attendrir. Aujourd’hui, on l’associe à l’excellence de la gastronomie française.",
+  "equilibre": "Accompagne de légumes verts (haricots, épinards) pour équilibrer l’apport en fibres, et limite la quantité de lardons si tu surveilles les graisses saturées."
+}

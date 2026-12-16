@@ -1,0 +1,66 @@
+{
+  "id": "aligot-aveyronnais-2",
+  "titre": "Aligot, purée filante à la tome d’Aubrac",
+  "categorie": "Cuisine française",
+  "themes": [
+    "française",
+    "bistronomie"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "45 min",
+  "portions": 4,
+  "emoji": "🧀🥔",
+  "ingredients": [
+    {
+      "nom": "pommes de terre farineuses (Bintje)",
+      "quantite": "1 kg",
+      "allergene": false
+    },
+    {
+      "nom": "tome fraîche d’Aubrac ou cantal jeune",
+      "quantite": "400 g",
+      "allergene": true
+    },
+    {
+      "nom": "crème fraîche épaisse",
+      "quantite": "20 cl",
+      "allergene": true
+    },
+    {
+      "nom": "beurre",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "ail",
+      "quantite": "1 gousse",
+      "allergene": false
+    },
+    {
+      "nom": "sel et poivre",
+      "quantite": "au goût",
+      "allergene": false
+    },
+    {
+      "nom": "lait entier",
+      "quantite": "10 cl",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Épluche et coupe les pommes de terre en gros morceaux. Fais-les cuire 20 min dans l’eau bouillante salée avec l’ail écrasé.",
+    "Égoutte bien et écrase les pommes de terre en purée lisse. Ajoute le beurre et la crème, mélange.",
+    "Râpe la tome et incorpore-la progressivement à la purée en remuant énergiquement avec une spatule en bois. La texture doit devenir élastique et filante.",
+    "Si la préparation est trop épaisse, ajoute un peu de lait chaud.",
+    "Fais chauffer à feu très doux en remuant sans arrêt pendant 10 min pour obtenir une consistance lisse et brillante.",
+    "Goûte et ajuste l’assaisonnement. Sers immédiatement, car l’aligot durcit en refroidissant."
+  ],
+  "conseil": "Ne te décourage pas si l’aligot semble trop liquide au début : c’est le mouvement de la spatule qui va créer les fils caractéristiques. Et surtout, ne le laisse pas reposer avant de servir !",
+  "anecdote": "L’aligot était le plat des bergers de l’Aubrac, qui l’emportaient dans leur musette (sac en toile) pour les longues journées de transhumance. Son nom viendrait de l’occitan *ligot* (lien), en référence à sa texture filante.",
+  "equilibre": "Accompagne de saucisse de pays ou de jambon sec pour les protéines, et d’une salade de mâche pour les vitamines."
+}

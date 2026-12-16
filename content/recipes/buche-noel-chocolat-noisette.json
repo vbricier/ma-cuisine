@@ -1,0 +1,87 @@
+{
+  "id": "buche-noel-chocolat-noisette",
+  "titre": "Bûche de Noël chocolat-noisette fondante",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "fêtes",
+    "pâtisserie"
+  ],
+  "saisons": [
+    "hiver"
+  ],
+  "difficulte": 4,
+  "cout": 2,
+  "temps": "2h30 (dont 1h de réfrigération)",
+  "portions": 8,
+  "emoji": "🎄🍫",
+  "ingredients": [
+    {
+      "nom": "œufs",
+      "quantite": "6",
+      "allergene": true
+    },
+    {
+      "nom": "sucre en poudre",
+      "quantite": "150 g",
+      "allergene": false
+    },
+    {
+      "nom": "farine",
+      "quantite": "80 g",
+      "allergene": true
+    },
+    {
+      "nom": "cacao en poudre non sucré",
+      "quantite": "40 g",
+      "allergene": false
+    },
+    {
+      "nom": "noisettes en poudre",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "crème fraîche épaisse",
+      "quantite": "300 g",
+      "allergene": true
+    },
+    {
+      "nom": "chocolat noir 70%",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "beurre",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "sucre glace",
+      "quantite": "50 g",
+      "allergene": false
+    },
+    {
+      "nom": "extrait de vanille",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "sel",
+      "quantite": "1 pincée",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffe le four à 180°C (th.6). Dans un saladier, fouette les œufs et le sucre jusqu’à ce que le mélange blanchisse.",
+    "Incorpore la farine, le cacao et les noisettes en poudre en mélangeant délicatement.",
+    "Étale la pâte sur une plaque chemisée de papier cuisson (30x40 cm) et enfourne 12 min.",
+    "À la sortie du four, roule la génoise dans un torchon humide pour lui donner forme de bûche. Laisse refroidir.",
+    "Fais fondre le chocolat avec la crème fraîche au bain-marie, ajoute le beurre et la vanille. Laisse tiédir.",
+    "Déroule la génoise, étale-y 2/3 de la ganache, puis roule-la à nouveau. Recouvre du reste de ganache.",
+    "À l’aide d’une fourchette, strie la bûche pour imiter l’écorce. Saupoudre de sucre glace.",
+    "Réfrigère au moins 1h avant de déguster."
+  ],
+  "conseil": "Ne pas trop cuire la génoise, sinon elle sera sèche et cassante à l’enroulement. Vérifie la cuisson avec la pointe d’un couteau : elle doit ressortir sèche mais la pâte doit rester souple.",
+  "anecdote": "La bûche de Noël trouve ses origines dans la tradition celtique du solstice d’hiver, où l’on brûlait une bûche pour célébrer le retour du soleil. Au XIXe siècle, les pâtissiers parisiens ont transformé ce symbole en gâteau, popularisé par la famille Stohrer.",
+  "equilibre": "Accompagne cette bûche riche d’une salade d’agrumes (mandarines, pamplemousses) pour apporter de la fraîcheur et des vitamines C."
+}

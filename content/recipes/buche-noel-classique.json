@@ -1,0 +1,92 @@
+{
+  "id": "buche-noel-classique",
+  "titre": "Bûche de Noël moelleuse au chocolat et crème au beurre",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "fêtes",
+    "pâtisserie"
+  ],
+  "saisons": [
+    "hiver"
+  ],
+  "difficulte": 4,
+  "cout": 2,
+  "temps": "2h30 (dont 1h de repos)",
+  "portions": 8,
+  "emoji": "🎄🍫",
+  "ingredients": [
+    {
+      "nom": "farine",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "sucre en poudre",
+      "quantite": "150 g",
+      "allergene": false
+    },
+    {
+      "nom": "œufs",
+      "quantite": "6",
+      "allergene": true
+    },
+    {
+      "nom": "chocolat noir 70%",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "beurre doux",
+      "quantite": "150 g",
+      "allergene": true
+    },
+    {
+      "nom": "crème fraîche épaisse",
+      "quantite": "200 ml",
+      "allergene": true
+    },
+    {
+      "nom": "cacao en poudre non sucré",
+      "quantite": "30 g",
+      "allergene": false
+    },
+    {
+      "nom": "levure chimique",
+      "quantite": "1 sachet (11 g)",
+      "allergene": true
+    },
+    {
+      "nom": "amandes en poudre",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "extrait de vanille",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "sel",
+      "quantite": "1 pincée",
+      "allergene": false
+    },
+    {
+      "nom": "sucre glace",
+      "quantite": "pour décorer",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffe ton four à 180°C (th. 6). Beurre et farine un moule à bûche (30x40 cm) ou une plaque avec du papier cuisson.",
+    "Dans un saladier, fouette les jaunes d’œufs avec 100 g de sucre jusqu’à ce que le mélange blanchisse. Ajoute la vanille.",
+    "Fais fondre 100 g de chocolat noir au bain-marie, puis incorpore-le aux jaunes. Ajoute la farine, le cacao et la levure tamisées.",
+    "Monte les blancs en neige ferme avec une pincée de sel et les 50 g de sucre restants. Incorpore-les délicatement à la préparation avec une spatule.",
+    "Étale la pâte sur la plaque et enfourne 12-15 min. Laisse refroidir 5 min, puis roule la génoise dans un torchon pour lui donner sa forme.",
+    "Prépare la crème au beurre : fais fondre 100 g de chocolat, mélange avec la crème fraîche tiède. Fouette le beurre pommade avec le sucre glace, puis ajoute le mélange chocolat-crème.",
+    "Déroule la génoise, étale la crème au beurre uniformément, puis reroule-la. Réserve au frigo 1h.",
+    "Décore avec du sucre glace et des motifs à la fourchette pour imiter l’écorce. Serve bien frais !"
+  ],
+  "conseil": "Ne pas trop cuire la génoise, sinon elle sera sèche et cassante. Vérifie la cuisson avec la pointe d’un couteau : elle doit ressortir sèche mais la génoise doit rester souple.",
+  "anecdote": "La bûche de Noël trouve ses origines dans la tradition celte du 'Yule log', un tronc brûlé pendant les fêtes pour chasser les mauvais esprits. En France, elle est apparue au XIXe siècle comme alternative au vrai bois, trop rare en ville.",
+  "equilibre": "Accompagne cette bûche riche d’une salade de fruits frais (clémentines, kiwis) pour apporter de la légèreté et des vitamines. Un thé vert ou un café noir aidera à digérer le gras."
+}

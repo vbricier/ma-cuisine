@@ -1,0 +1,65 @@
+{
+  "id": "aligot-aveyronnais",
+  "titre": "Aligot crémeux à la tome d’Aubrac",
+  "categorie": "Cuisine française",
+  "themes": [
+    "française",
+    "bistronomie"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 2,
+  "cout": 2,
+  "temps": "1h",
+  "portions": 4,
+  "emoji": "🧀🥔",
+  "ingredients": [
+    {
+      "nom": "pommes de terre (type Bintje)",
+      "quantite": "1 kg",
+      "allergene": false
+    },
+    {
+      "nom": "tome fraîche d’Aubrac",
+      "quantite": "400 g",
+      "allergene": true
+    },
+    {
+      "nom": "crème fraîche épaisse",
+      "quantite": "200 ml",
+      "allergene": true
+    },
+    {
+      "nom": "beurre",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "ail",
+      "quantite": "1 gousse",
+      "allergene": false
+    },
+    {
+      "nom": "sel & poivre",
+      "quantite": "à goût",
+      "allergene": false
+    },
+    {
+      "nom": "lait",
+      "quantite": "10 cl",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Éplucher et couper les pommes de terre en gros cubes. Les cuire 20 min dans l’eau bouillante salée avec l’ail écrasé.",
+    "Égoutter et écraser les pommes de terre en purée lisse. Ajouter le beurre et le lait chaud, puis mélanger.",
+    "Incorporer la tome coupée en dés et la crème fraîche. Remuer à feu doux jusqu’à obtenir une texture filante et élastique (15-20 min).",
+    "Si l’aligot est trop épais, ajouter un peu de lait. Assaisonner avec sel et poivre.",
+    "Servir immédiatement, car l’aligot durcit en refroidissant. Utiliser une cuillère en bois pour étirer les fils !"
+  ],
+  "conseil": "Ne pas hésiter à remuer longtemps à feu doux : c’est la clé pour obtenir cette texture si caractéristique. Et surtout, pas de raccourci avec du fromage râpé, la tome doit fondre doucement !",
+  "anecdote": "Spécialité de l’Aveyron, l’aligot était à l’origine un plat de bergers, préparé avec les restes de tome et de pommes de terre. Aujourd’hui, c’est un symbole de convivialité, souvent servi lors des repas de famille.",
+  "equilibre": "Accompagne de saucisse de pays ou de jambon sec pour un apport en protéines, et ajoute une salade de carottes râpées pour le croquant et les vitamines."
+}

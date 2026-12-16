@@ -1,0 +1,76 @@
+{
+  "id": "carottes-glacees-miel-sesame",
+  "titre": "Carottes glacées au miel, sésame et gingembre",
+  "categorie": "Bistronomie",
+  "themes": [
+    "bistronomie",
+    "novatrice"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 1,
+  "cout": 1,
+  "temps": "30 min",
+  "portions": 4,
+  "emoji": "🥕✨",
+  "ingredients": [
+    {
+      "nom": "carottes",
+      "quantite": "800 g",
+      "allergene": false
+    },
+    {
+      "nom": "miel liquide",
+      "quantite": "3 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "beurre demi-sel",
+      "quantite": "30 g",
+      "allergene": true
+    },
+    {
+      "nom": "gingembre frais",
+      "quantite": "2 cm",
+      "allergene": false
+    },
+    {
+      "nom": "graines de sésame",
+      "quantite": "2 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "jus de citron",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "fleurs de thym",
+      "quantite": "1 branche",
+      "allergene": false
+    },
+    {
+      "nom": "huile de sésame",
+      "quantite": "1 c. à café",
+      "allergene": true
+    },
+    {
+      "nom": "piment en poudre (optionnel)",
+      "quantite": "1 pincée",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Épluche les carottes et coupe-les en bâtonnets de 5 cm d’épaisseur (ou en rondelles si tu préfères).",
+    "Dans une poêle large à feu moyen, fais fondre le beurre avec 1 c. à soupe d’huile de sésame. Ajoute les carottes et le gingembre râpé. Fais revenir 5 min en remuant.",
+    "Ajoute le miel, le jus de citron, le thym et le piment (si utilisé). Sale légèrement.",
+    "Baisse le feu, couvre et laisse cuire 15-20 min en remuant régulièrement, jusqu’à ce que les carottes soient tendres et dorées.",
+    "Découvre, augmente le feu et laisse caraméliser 2-3 min en remuant sans cesse.",
+    "Hors du feu, saupoudre de graines de sésame et arrose d’un filet d’huile de sésame pour briller."
+  ],
+  "conseil": "Ne surcharge pas la poêle : les carottes doivent avoir de l’espace pour bien dorer. Si besoin, fais-les en deux fois.",
+  "anecdote": "Au Moyen Âge, les carottes étaient souvent cuites au miel en Europe pour masquer leur amertume. Les variétés orange, comme celles qu’on connaît aujourd’hui, n’apparaîtront qu’au XVIIe siècle aux Pays-Bas.",
+  "equilibre": "Sers avec un poisson blanc grillé (cabillaud, bar) et du quinoa pour un repas complet riche en oméga-3 et protéines."
+}

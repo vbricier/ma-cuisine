@@ -1,0 +1,66 @@
+{
+  "id": "confit-de-canard-croustillant",
+  "titre": "Confit de canard, cuisse fondante et peau croustillante",
+  "categorie": "Cuisine française",
+  "themes": [
+    "française",
+    "bistronomie"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "4h (dont 3h de cuisson passive)",
+  "portions": 4,
+  "emoji": "🦆🔥",
+  "ingredients": [
+    {
+      "nom": "cuisses de canard",
+      "quantite": "4",
+      "allergene": false
+    },
+    {
+      "nom": "graisse de canard",
+      "quantite": "1 kg",
+      "allergene": false
+    },
+    {
+      "nom": "sel gros",
+      "quantite": "50 g",
+      "allergene": false
+    },
+    {
+      "nom": "poivre en grains",
+      "quantite": "10 g",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "4 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "thym frais",
+      "quantite": "2 branches",
+      "allergene": false
+    },
+    {
+      "nom": "laurier",
+      "quantite": "2 feuilles",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Frotter les cuisses de canard avec le sel, le poivre, l’ail écrasé, le thym et le laurier. Laisser mariner 12h au frigo.",
+    "Rincer les cuisses et les sécher soigneusement avec du papier absorbant.",
+    "Dans une cocotte, faire fondre la graisse de canard à feu très doux. Plonger les cuisses et les couvrir entièrement.",
+    "Cuire à feu minimum (80-90°C) pendant 3h, sans bouillir. Les cuisses doivent être tendres et se détacher de l’os.",
+    "Sortir les cuisses et les égoutter. Réserver la graisse pour d’autres recettes (pommes de terre, toast…).",
+    "Pour servir : faire dorer les cuisses peau vers le bas à feu vif dans une poêle (5 min) pour un effet croustillant."
+  ],
+  "conseil": "Ne pas faire bouillir la graisse pendant la cuisson, sinon le confit sera sec. Et surtout, ne jete pas la graisse : elle se conserve des mois au frigo !",
+  "anecdote": "Le confit était à l’origine une méthode de conservation du Sud-Ouest, où le canard était cuit et stocké dans sa graisse pour éviter qu’il ne s’abîme. Aujourd’hui, c’est un must des tables gasconnes.",
+  "equilibre": "Serre avec une salade verte assaisonnée à la vinaigrette légère pour contrer le gras, ou des haricots blancs riches en fibres."
+}

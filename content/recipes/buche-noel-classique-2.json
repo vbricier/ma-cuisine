@@ -1,0 +1,81 @@
+{
+  "id": "buche-noel-classique-2",
+  "titre": "Bûche de Noël moelleuse au chocolat et crème au beurre vanille",
+  "categorie": "Pâtisserie",
+  "themes": [
+    "fêtes",
+    "pâtisserie"
+  ],
+  "saisons": [
+    "hiver"
+  ],
+  "difficulte": 4,
+  "cout": 2,
+  "temps": "1h30",
+  "portions": 8,
+  "emoji": "🎄🍫",
+  "ingredients": [
+    {
+      "nom": "œufs",
+      "quantite": "6",
+      "allergene": true
+    },
+    {
+      "nom": "sucre en poudre",
+      "quantite": "150 g",
+      "allergene": false
+    },
+    {
+      "nom": "farine",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "cacao en poudre non sucré",
+      "quantite": "50 g",
+      "allergene": false
+    },
+    {
+      "nom": "beurre doux",
+      "quantite": "150 g",
+      "allergene": true
+    },
+    {
+      "nom": "crème fraîche épaisse",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "sucre glace",
+      "quantite": "100 g",
+      "allergene": false
+    },
+    {
+      "nom": "extrait de vanille",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "chocolat noir (70%)",
+      "quantite": "200 g",
+      "allergene": true
+    },
+    {
+      "nom": "amandes effilées",
+      "quantite": "50 g",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Préchauffe le four à 180°C (th.6). Dans un saladier, bats les œufs et le sucre jusqu’à ce que le mélange blanchisse et triple de volume (10 min).",
+    "Incorpore délicatement la farine et le cacao tamisés à la spatule, en soulevant la pâte pour ne pas la casser.",
+    "Étale la pâte sur une plaque chemisée de papier cuisson (30x40 cm) et enfourne 12-15 min. Laisse tiédir sous un torchon humide.",
+    "Pour la crème au beurre : fouette le beurre pommade avec le sucre glace et la vanille jusqu’à obtenir une texture mousseuse. Ajoute la crème fraîche bien froide et mélange.",
+    "Étale la crème sur le biscuit refroidi, roule-le délicatement à l’aide du torchon pour former un cylindre. Réserve au frigo 30 min.",
+    "Fais fondre le chocolat au bain-marie (50°C max) et recouvre la bûche. Parsème d’amandes effilées pour imiter l’écorce.",
+    "Dessine des motifs (champignons en meringue, sucre glace) et place au frigo 2h avant dégustation."
+  ],
+  "conseil": "Ne surcuis pas le biscuit, il doit rester souple pour s’enrouler sans casser ! Et pour un glaçage lisse, laisse refroidir le chocolat 5 min avant de l’étaler.",
+  "anecdote": "La bûche de Noël trouve ses origines dans la tradition celtique du solstice d’hiver, où l’on brûlait une véritable bûche pour symboliser la lumière qui renaît. La version pâtissière est apparue au XIXe siècle en France, popularisée par les pâtissiers parisiens.",
+  "equilibre": "Accompagne cette bûche riche en sucres et en graisses d’une salade d’agrumes (clémentines, pamplemousse) pour apporter de la fraîcheur et des vitamines. Un thé vert ou une infusion à la cannelle aidera à la digestion."
+}

@@ -1,0 +1,82 @@
+{
+  "id": "coq-au-vin-rouge",
+  "titre": "Coq au vin rouge, le classique bourguignon",
+  "categorie": "Cuisine française",
+  "themes": [
+    "française",
+    "bistronomie"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 4,
+  "cout": 2,
+  "temps": "2h30",
+  "portions": 4,
+  "emoji": "🍷🍗",
+  "ingredients": [
+    {
+      "nom": "coq ou poulet fermier",
+      "quantite": "1,5 kg",
+      "allergene": false
+    },
+    {
+      "nom": "vin rouge (Bourgogne ou Côtes-du-Rhône)",
+      "quantite": "75 cl",
+      "allergene": false
+    },
+    {
+      "nom": "lardons fumés",
+      "quantite": "150 g",
+      "allergene": false
+    },
+    {
+      "nom": "oignons grelots",
+      "quantite": "200 g",
+      "allergene": false
+    },
+    {
+      "nom": "champignons de Paris",
+      "quantite": "300 g",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "bouquet garni (thym, laurier, persil)",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "beurre",
+      "quantite": "30 g",
+      "allergene": true
+    },
+    {
+      "nom": "farine",
+      "quantite": "2 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "sel et poivre",
+      "quantite": "au goût",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Découpe le coq en morceaux et fais-les revenir dans une cocotte avec le beurre jusqu’à ce qu’ils soient dorés. Réserve.",
+    "Dans la même cocotte, fais revenir les lardons et les oignons grelots 5 min. Ajoute les champignons coupés en quartiers et l’ail haché.",
+    "Saupoudre de farine, mélange bien et déglace avec le vin rouge. Ajoute le bouquet garni.",
+    "Remets les morceaux de coq, couvre et laisse mijoter à feu doux pendant 1h30 à 2h (température idéale : 90-95°C).",
+    "Retire le bouquet garni et vérifie l’assaisonnement.",
+    "Sers chaud avec des pommes de terre vapeur ou une purée.",
+    "Option : lie la sauce avec un peu de beurre manié (beurre + farine) pour plus d’onctuosité."
+  ],
+  "conseil": "Ne fais pas bouillir le vin trop fort, sinon la viande durcit. Mijote à feu doux et vérifie que le liquide couvre bien les morceaux.",
+  "anecdote": "Le coq au vin était déjà préparé par les Gaulois, qui utilisaient du vin de Gaule pour attendrir les viandes dures. Julien Clerc en a même fait une chanson en 1979 !",
+  "equilibre": "Accompagne de légumes verts (haricots, épinards) pour équilibrer avec des fibres, et limite le pain pour éviter l’excès de glucides."
+}

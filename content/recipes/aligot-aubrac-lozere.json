@@ -1,0 +1,66 @@
+{
+  "id": "aligot-aubrac-lozere",
+  "titre": "Aligot, la purée filante de l’Aubrac",
+  "categorie": "Cuisine française",
+  "themes": [
+    "française",
+    "bistronomie"
+  ],
+  "saisons": [
+    "automne",
+    "hiver"
+  ],
+  "difficulte": 2,
+  "cout": 1,
+  "temps": "45 min",
+  "portions": 4,
+  "emoji": "🧀🥔",
+  "ingredients": [
+    {
+      "nom": "pommes de terre (type Bintje)",
+      "quantite": "1 kg",
+      "allergene": false
+    },
+    {
+      "nom": "tomme fraîche d’Aubrac ou Laguiole",
+      "quantite": "400 g",
+      "allergene": true
+    },
+    {
+      "nom": "crème fraîche épaisse",
+      "quantite": "20 cl",
+      "allergene": true
+    },
+    {
+      "nom": "beurre",
+      "quantite": "50 g",
+      "allergene": true
+    },
+    {
+      "nom": "ail",
+      "quantite": "1 gousse",
+      "allergene": false
+    },
+    {
+      "nom": "sel et poivre",
+      "quantite": "au goût",
+      "allergene": false
+    },
+    {
+      "nom": "lait entier",
+      "quantite": "10 cl",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Éplucher et couper les pommes de terre en morceaux. Les cuire 20 min dans l’eau bouillante salée avec l’ail écrasé.",
+    "Égoutter et écraser les pommes de terre en purée lisse. Ajouter le beurre et la crème, mélanger.",
+    "Incorporer la tomme coupée en petits morceaux en mélangeant énergiquement à la cuillère en bois. La texture doit devenir élastique et filante.",
+    "Si nécessaire, ajouter un peu de lait pour ajuster la consistance. Saler et poivrer.",
+    "Continuer à mélanger à feu très doux pendant 10 min pour obtenir une texture lisse et brillante.",
+    "Servir immédiatement, bien chaud, avec une saucisse de pays ou du jambon sec."
+  ],
+  "conseil": "L’aligot doit filer comme de la mozzarella ! Si ça casse, c’est que la tomme n’était pas assez fondue ou que tu as arrêté de remuer trop tôt. Persévère !",
+  "anecdote": "À l’origine, l’aligot était le repas des moines et des bergers de l’Aubrac. Ils utilisaient le lait de brebis pour le fromage, et la légende dit qu’ils mélangeaient la purée avec des prières pour qu’elle soit onctueuse.",
+  "equilibre": "Riche en glucides et en calcium, l’aligot se marie parfaitement avec des légumes verts (chou, épinards) pour un apport en vitamines et fibres."
+}

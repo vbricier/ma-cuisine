@@ -1,0 +1,75 @@
+{
+  "id": "chapon-roti-herbes-fines",
+  "titre": "Chapon rôti aux herbes fines et son jus doré",
+  "categorie": "Fêtes",
+  "themes": [
+    "fêtes",
+    "française"
+  ],
+  "saisons": [
+    "hiver"
+  ],
+  "difficulte": 3,
+  "cout": 3,
+  "temps": "2h15",
+  "portions": 6,
+  "emoji": "🍗✨",
+  "ingredients": [
+    {
+      "nom": "chapon (environ 3 kg)",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "beurre doux",
+      "quantite": "100 g",
+      "allergene": true
+    },
+    {
+      "nom": "herbes fines (persil, ciboulette, cerfeuil, estragon)",
+      "quantite": "1 bouquet",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "4 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "citron",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "vin blanc",
+      "quantite": "10 cl",
+      "allergene": false
+    },
+    {
+      "nom": "farine",
+      "quantite": "1 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "sel de Guérande",
+      "quantite": "2 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "poivre en grains",
+      "quantite": "1 c. à café",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Préchauffe le four à 200°C (th.7). Mélange le beurre ramolli avec les herbes fines hachées, l’ail pressé, le zeste de citron, le sel et le poivre.",
+    "Glisse ce beurre sous la peau du chapon (sur la poitrine et les cuisses) en soulevant délicatement la peau avec tes doigts. Frotte aussi l’intérieur du chapon avec le reste de beurre.",
+    "Place le chapon dans un plat à rôtir, le côté poitrine vers le haut. Enfourne pour 1h30. Arrose-le régulièrement avec son jus.",
+    "À mi-cuisson, retourne le chapon pour dorer uniformément. Si la peau brunît trop vite, couvre-le avec du papier aluminium.",
+    "À la sortie du four, retire le chapon et déglace le plat avec le vin blanc. Ajoute la farine pour lier le jus, puis filtre-le pour obtenir une sauce onctueuse.",
+    "Découpe le chapon en morceaux et sert avec le jus."
+  ],
+  "conseil": "Pour une peau ultra-croustillante, badigeonne le chapon de miel dilué dans un peu d’eau 10 min avant la fin de la cuisson. Et surtout, ne le laisse pas reposer trop longtemps hors du four, sinon il perdra sa chaleur !",
+  "anecdote": "Le chapon, mâle castré de la volaille, était déjà apprécié à la table des rois sous Louis XIV. Sa chair, plus tendre et savoureuse que celle du poulet, en faisait un met de choix pour les grandes occasions.",
+  "equilibre": "Servez avec des pommes de terre rôties au romarin et une salade d’endives aux noix pour apporter du croquant et de la fraîcheur. Un vin blanc moelleux comme un Jurançon s’accorde parfaitement."
+}

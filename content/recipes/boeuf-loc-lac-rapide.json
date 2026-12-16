@@ -1,0 +1,88 @@
+{
+  "id": "boeuf-loc-lac-rapide",
+  "titre": "Bœuf loc lac croustillant et fondant",
+  "categorie": "Cuisine asiatique",
+  "themes": [
+    "asiatique"
+  ],
+  "saisons": "toutes",
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "30 min",
+  "portions": 4,
+  "emoji": "🥩🔥",
+  "ingredients": [
+    {
+      "nom": "filet de bœuf",
+      "quantite": "500 g",
+      "allergene": false
+    },
+    {
+      "nom": "oignons rouges",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "poivrons rouges",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "sauce soja",
+      "quantite": "3 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "sauce huître",
+      "quantite": "2 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "sucre roux",
+      "quantite": "1 c. à café",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "2 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "piment frais",
+      "quantite": "1 (optionnel)",
+      "allergene": false
+    },
+    {
+      "nom": "huile de tournesol",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "laitue",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "tomates cerises",
+      "quantite": "10",
+      "allergene": false
+    },
+    {
+      "nom": "cacahuètes concassées",
+      "quantite": "30 g",
+      "allergene": true
+    }
+  ],
+  "etapes": [
+    "Couper le bœuf en petits dés (2 cm max) et les oignons en lamelles. Émincer finement l’ail et le piment.",
+    "Dans un bol, mélanger la sauce soja, la sauce huître et le sucre. Réserver.",
+    "Faire chauffer l’huile à feu vif dans un wok. Saisir le bœuf 2 min sans remuer, puis ajouter oignons, poivrons, ail et piment. Cuire 3 min à feu vif.",
+    "Verser la sauce et bien mélanger. Laisser caraméliser 2 min en remuant.",
+    "Ajouter les tomates cerises coupées en deux et les cacahuètes. Cuire 1 min.",
+    "Servir immédiatement sur un lit de laitue croquante, accompagné de riz thaï.",
+    "Parsemer de cacahuètes supplémentaires pour le croquant."
+  ],
+  "conseil": "Ne pas trop remuer le bœuf au début pour qu’il dore bien : c’est la clé pour éviter qu’il ne rende son jus et devienne caoutchouteux !",
+  "anecdote": "Le nom 'loc lac' vient du vietnamien 'lắc' qui signifie 'secouer' : la viande est traditionnellement sautée énergiquement dans le wok pour qu’elle soit bien enrobée de sauce.",
+  "equilibre": "Ajoute des légumes vapeur (brocolis, carottes) pour un apport en fibres, et réduis la quantité de riz pour limiter les glucides. Les cacahuètes apportent des bonnes graisses."
+}

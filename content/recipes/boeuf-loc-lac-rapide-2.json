@@ -1,0 +1,83 @@
+{
+  "id": "boeuf-loc-lac-rapide-2",
+  "titre": "Bœuf Loc Lac croustillant, façon Cambodge",
+  "categorie": "Cuisine asiatique",
+  "themes": [
+    "asiatique"
+  ],
+  "saisons": "toutes",
+  "difficulte": 3,
+  "cout": 2,
+  "temps": "30 min",
+  "portions": 4,
+  "emoji": "🥩🔥",
+  "ingredients": [
+    {
+      "nom": "filet de bœuf",
+      "quantite": "500 g",
+      "allergene": false
+    },
+    {
+      "nom": "sauce soja",
+      "quantite": "3 c. à soupe",
+      "allergene": true
+    },
+    {
+      "nom": "oignons rouges",
+      "quantite": "2",
+      "allergene": false
+    },
+    {
+      "nom": "ail",
+      "quantite": "3 gousses",
+      "allergene": false
+    },
+    {
+      "nom": "poivrons rouges",
+      "quantite": "1",
+      "allergene": false
+    },
+    {
+      "nom": "sucre de palme",
+      "quantite": "1 c. à soupe",
+      "allergene": false
+    },
+    {
+      "nom": "piment frais",
+      "quantite": "1 (optionnel)",
+      "allergene": false
+    },
+    {
+      "nom": "lait de coco",
+      "quantite": "100 ml",
+      "allergene": false
+    },
+    {
+      "nom": "basilic thaï",
+      "quantite": "10 feuilles",
+      "allergene": false
+    },
+    {
+      "nom": "riz thaï",
+      "quantite": "300 g",
+      "allergene": true
+    },
+    {
+      "nom": "huile de coco",
+      "quantite": "2 c. à soupe",
+      "allergene": false
+    }
+  ],
+  "etapes": [
+    "Coupe le bœuf en petits cubes. Émince finement les oignons, l’ail et le poivron. Hache grossièrement le piment.",
+    "Dans un bol, mélange le bœuf avec 2 c. à soupe de sauce soja, le sucre de palme et l’ail. Laisse mariner 15 min.",
+    "Fais chauffer l’huile de coco dans un wok à feu vif. Ajoute les oignons et le poivron, fais sauter 2 min.",
+    "Ajoute le bœuf (égoutté) et fais cuire 5-7 min à feu moyen en remuant souvent jusqu’à ce qu’il soit bien doré.",
+    "Incorpore le lait de coco, le reste de sauce soja et le piment. Laisse mijoter 3 min à feu doux.",
+    "Ajoute le basilic thaï ciselé et mélange. Serre avec du riz thaï cuit à part.",
+    "Déguste immédiatement avec une touche de citron vert si tu aimes."
+  ],
+  "conseil": "Ne surcharge pas ton wok, sinon le bœuf va rendre son jus et ne sera pas croustillant. Fais cuire en 2 fois si besoin !",
+  "anecdote": "Le Loc Lac est un plat emblématique du Cambodge, inspiré par les colons français au 19e siècle. Son nom vient du français 'locomotion' (train), car à l’époque, on le servait dans les gares aux voyageurs pressés.",
+  "equilibre": "Ajoute une portion de légumes vapeur (haricots verts, carottes) pour équilibrer avec des fibres. Le riz apporte les glucides, le bœuf les protéines, et le basilic des antioxydants."
+}
