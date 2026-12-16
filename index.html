@@ -124,7 +124,7 @@
       }
     }, 15000);
   </script>
-  <script type="text/babel" data-presets="env,react">
+  <script type="text/babel" data-presets="react">
 // ============================================================
 // Données de démonstration (à terme : content/recipes/ en JSON)
 // ============================================================
@@ -483,7 +483,7 @@ function saveQuizScore(id, score) {
   } catch (e) {}
 }
 function loadQuizScore(id) {
-  try { return JSON.parse(localStorage.getItem("ma-cuisine-quiz") || "{}")[id] ?? null; } catch (e) { return null; }
+  try { return JSON.parse(localStorage.getItem("ma-cuisine-quiz") || "{}")[id] || null; } catch (e) { return null; }
 }
 
 const THEMES = [
@@ -623,8 +623,8 @@ function idsMenu(recettes, profil, saison, sem, tentative) {
   const note = r => {
     let s = (r.themes || []).filter(t => (profil.themes || []).includes(t)).length * 30;
     if (deSaison(r, saison)) s += 20;
-    if (r.cout <= (profil.budget ?? 1) + 1) s += 10;
-    if (r.difficulte <= (profil.niveau ?? 1) + 2) s += 5;
+    if (r.cout <= (profil.budget || 1) + 1) s += 10;
+    if (r.difficulte <= (profil.niveau || 1) + 2) s += 5;
     const a = AVIS[r.id];
     if (a) {
       if (a.statut === 2) s -= 5000; // on ne repropose pas une recette ratée
@@ -814,7 +814,7 @@ function Onboarding({ onTermine }) {
               value={profil.saisieManuelle || ""}
               onChange={e => maj("saisieManuelle", e.target.value)}
               onKeyDown={e => {
-                if (e.key === "Enter" && profil.saisieManuelle?.trim()) {
+                if (e.key === "Enter" && (profil.saisieManuelle || "").trim()) {
                   toggle("exclusions", profil.saisieManuelle.trim());
                   maj("saisieManuelle", "");
                 }
@@ -822,7 +822,7 @@ function Onboarding({ onTermine }) {
             />
             <button
               onClick={() => {
-                if (profil.saisieManuelle?.trim()) {
+                if ((profil.saisieManuelle || "").trim()) {
                   toggle("exclusions", profil.saisieManuelle.trim());
                   maj("saisieManuelle", "");
                 }
@@ -1198,7 +1198,7 @@ function App() {
   React.useEffect(() => {
     (async () => {
       const p = loadProfil();
-      if (p) setProfil({ ...p, themes: p.themes || [], budget: p.budget ?? 1 });
+      if (p) setProfil({ ...p, themes: p.themes || [], budget: p.budget || 1 });
       setFavoris(loadFavoris());
       setNotes(loadNotes());
       setFrigo(loadFrigo());
@@ -1213,13 +1213,22 @@ function App() {
         window.__appDemarree = true;
         setCharge(true);
       }
-      // Recettes depuis le réseau, puis affichage immédiat
+      // Recettes depuis le réseau ; secours automatique après 10 s pour toujours démarrer
+      var secours = setTimeout(function () {
+        if (!RECETTES.length) {
+          RECETTES = RECETTES_SECOURS;
+          window.__appDemarree = true;
+          setCharge(true);
+          setRafraichir(function (r) { return r + 1; });
+        }
+      }, 10000);
       try {
-        RECETTES = await avecDelai(chargerRecettes(), 15000);
+        RECETTES = await avecDelai(chargerRecettes(), 30000);
         saveCache("recettes", RECETTES);
       } catch (e) {
         if (!RECETTES.length) RECETTES = RECETTES_SECOURS;
       }
+      clearTimeout(secours);
       window.__appDemarree = true;
       setCharge(true);
       setRafraichir(r => r + 1);
@@ -1295,9 +1304,9 @@ function App() {
   const scoreRecette = (r) => {
     let s = 0;
     s += (r.themes || []).filter(t => (profil.themes || []).includes(t)).length * 3;
-    if (r.cout <= (profil.budget ?? 1) + 1) s += 2;
+    if (r.cout <= (profil.budget || 1) + 1) s += 2;
     if (!(profil.exclusions || []).some(a => r.ingredients.some(i => i.toLowerCase().includes(a.toLowerCase())))) s += 1;
-    if (r.difficulte <= (profil.niveau ?? 1) + 2) s += 1;
+    if (r.difficulte <= (profil.niveau || 1) + 2) s += 1;
     s += Math.min(scoreObjectif(r, profil.platReve || ""), 4);
     const a = AVIS[r.id];
     if (a) {
@@ -1315,7 +1324,7 @@ function App() {
   const versObjectif = profil.platReve
     ? RECETTES
         .map(r => ({ r, s: scoreObjectif(r, profil.platReve) }))
-        .filter(x => x.s > 0 && x.r.id !== recetteJour?.id)
+        .filter(x => x.s > 0 && x.r.id !== recetteJour && recetteJour.id)
         .sort((a, b) => b.s - a.s)
         .slice(0, 3)
     : [];
@@ -1462,14 +1471,14 @@ function App() {
               {[1, 2, 3, 4, 5].map(n => (
                 <button key={n} onClick={() => enregistrerAvis(r.id, () => ({ etoiles: n }))}
                   className="text-2xl leading-none active:scale-90 transition">
-                  {(AVIS[r.id]?.etoiles || 0) >= n ? "⭐" : <span className="text-stone-300">☆</span>}
+                  {((AVIS[r.id] && AVIS[r.id].etoiles) || 0) >= n ? "⭐" : <span className="text-stone-300">☆</span>}
                 </button>
               ))}
             </div>
             <div className="flex gap-2">
               {STATUTS_TEST.map((s, i) => (
                 <button key={s} onClick={() => enregistrerAvis(r.id, a => ({ statut: i, date: new Date().toLocaleDateString("fr-FR") }))}
-                  className={`flex-1 py-2 rounded-xl border text-sm font-medium active:scale-[0.97] transition ${AVIS[r.id]?.statut === i ? "bg-emerald-500 text-white border-emerald-500" : "bg-white border-stone-200 text-stone-600"}`}>
+                  className={`flex-1 py-2 rounded-xl border text-sm font-medium active:scale-[0.97] transition ${(AVIS[r.id] ? AVIS[r.id].statut : null) === i ? "bg-emerald-500 text-white border-emerald-500" : "bg-white border-stone-200 text-stone-600"}`}>
                   {s}
                 </button>
               ))}
@@ -1845,7 +1854,7 @@ function App() {
                   />
                   <button
                     onClick={() => {
-                      const v = profil.saisieExclusion?.trim();
+                      const v = (profil.saisieExclusion || "").trim();
                       if (v) setProfilAndSave(p => ({ ...p, exclusions: [...p.exclusions, v], saisieExclusion: "" }));
                     }}
                     className="px-3 rounded-xl bg-rose-500 text-white text-sm font-medium"
