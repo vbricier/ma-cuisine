@@ -75,6 +75,13 @@ async function chargerProduits() {
   return parCat;
 }
 
+function saveCache(nom, donnees) {
+  try { localStorage.setItem("ma-cuisine-cache-" + nom, JSON.stringify(donnees)); } catch (e) {}
+}
+function loadCache(nom) {
+  try { return JSON.parse(localStorage.getItem("ma-cuisine-cache-" + nom) || "null"); } catch (e) { return null; }
+}
+
 const RECETTES_SECOURS = [
   {
     id: "boeuf-bourguignon", titre: "Bœuf bourguignon", categorie: "Bistronomie",
@@ -1033,6 +1040,7 @@ function FrigoSection({ frigo, setFrigo, onOuvrir, saison, budget }) {
 function App() {
   const [profil, setProfil] = React.useState(null);
   const [charge, setCharge] = React.useState(false);
+  const [rafraichir, setRafraichir] = React.useState(0);
   const [onglet, setOnglet] = React.useState("accueil");
   const [recetteOuverte, setRecetteOuverte] = React.useState(null);
   const [coursOuvert, setCoursOuvert] = React.useState(null);
@@ -1061,20 +1069,38 @@ function App() {
       const sem = numSemaine(new Date());
       setMenu(m && m.sem === sem ? m : { sem, tentative: 0 });
       setCoches(loadCoches());
-      try {
-        RECETTES = await avecDelai(chargerRecettes(), 12000);
-      } catch (e) {
-        RECETTES = RECETTES_SECOURS;
+      // Cache local : l'app s'affiche instantanément dès la 2e ouverture
+      const cacheRecettes = loadCache("recettes");
+      if (cacheRecettes && cacheRecettes.length) {
+        RECETTES = cacheRecettes;
+        window.__appDemarree = true;
+        setCharge(true);
       }
+      // Recettes depuis le réseau, puis affichage immédiat
+      try {
+        RECETTES = await avecDelai(chargerRecettes(), 15000);
+        saveCache("recettes", RECETTES);
+      } catch (e) {
+        if (!RECETTES.length) RECETTES = RECETTES_SECOURS;
+      }
+      window.__appDemarree = true;
+      setCharge(true);
+      setRafraichir(r => r + 1);
+      // Cours et produits en arrière-plan, sans bloquer l'affichage
       try {
         const coursCharges = await avecDelai(chargerCours(), 12000);
-        if (coursCharges.length) COURS = coursCharges;
-      } catch (e) { /* cours par défaut conservés */ }
+        if (coursCharges.length) { COURS = coursCharges; saveCache("cours", COURS); setRafraichir(r => r + 1); }
+      } catch (e) {
+        const cacheCours = loadCache("cours");
+        if (cacheCours && cacheCours.length && !COURS.length) { COURS = cacheCours; setRafraichir(r => r + 1); }
+      }
       try {
         const prods = await avecDelai(chargerProduits(), 12000);
-        if (Object.values(prods).some(a => a.length)) PRODUITS = prods;
-      } catch (e) { /* produits par défaut conservés */ }
-      setCharge(true);
+        if (Object.values(prods).some(a => a.length)) { PRODUITS = prods; saveCache("produits", PRODUITS); setRafraichir(r => r + 1); }
+      } catch (e) {
+        const cacheProds = loadCache("produits");
+        if (cacheProds && Object.values(cacheProds).some(a => a.length) && !Object.values(PRODUITS).some(a => a.length)) { PRODUITS = cacheProds; setRafraichir(r => r + 1); }
+      }
     })();
   }, []);
 
@@ -1117,7 +1143,12 @@ function App() {
     });
   };
 
-  if (!charge) return <div className="min-h-screen bg-stone-50" />;
+  if (!charge) return (
+    <div className="min-h-screen bg-stone-50 flex flex-col items-center justify-center gap-3">
+      <div className="text-5xl animate-pulse">🍳</div>
+      <p className="text-stone-400 text-sm">Chargement de Ma Cuisine…</p>
+    </div>
+  );
   if (!profil) {
     return <Onboarding onTermine={p => { const { saisieManuelle, ...propre } = p; saveProfil(propre); setProfil(propre); }} />;
   }
