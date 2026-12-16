@@ -10,9 +10,41 @@
   <title>Ma Cuisine</title>
   <link rel="manifest" href="manifest.json">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <script crossorigin src="https://unpkg.com/react@18.3.1/umd/react.production.min.js"></script>
-  <script crossorigin src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
-  <script src="https://unpkg.com/@babel/standalone@7.24.7/babel.min.js"></script>
+  <script>
+    // Chargement des librairies avec repli CDN : jsDelivr puis unpkg
+    (function () {
+      var LIBS = [
+        ["react", "https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js", "https://unpkg.com/react@18.3.1/umd/react.production.min.js"],
+        ["react-dom", "https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js", "https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js"],
+        ["babel", "https://cdn.jsdelivr.net/npm/@babel/standalone@7.24.7/babel.min.js", "https://unpkg.com/@babel/standalone@7.24.7/babel.min.js"]
+      ];
+      var i = 0;
+      function signalerEchec(nom) {
+        var d = document.getElementById("debug-erreurs");
+        if (d) { d.style.display = "block"; d.style.background = "#fee2e2"; d.style.color = "#991b1b";
+          d.textContent = "Impossible de charger " + nom + " : vérifie ta connexion puis recharge la page."; }
+      }
+      function chargerSuivante() {
+        if (i >= LIBS.length) return;
+        var lib = LIBS[i];
+        var url = lib[1];
+        var s = document.createElement("script");
+        s.src = url;
+        s.crossorigin = "anonymous";
+        s.onerror = function () {
+          var repli = document.createElement("script");
+          repli.src = lib[2];
+          repli.crossorigin = "anonymous";
+          repli.onerror = function () { signalerEchec(lib[0]); };
+          repli.onload = function () { i++; chargerSuivante(); };
+          document.head.appendChild(repli);
+        };
+        s.onload = function () { i++; chargerSuivante(); };
+        document.head.appendChild(s);
+      }
+      chargerSuivante();
+    })();
+  </script>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
