@@ -29,11 +29,6 @@
       montrerErreur("ERREUR CONSOLE : " + Array.prototype.slice.call(arguments).map(function (x) { return x && x.message ? x.message : String(x); }).join(" "));
       __ce.apply(console, arguments);
     };
-    var __cw = console.warn;
-    console.warn = function () {
-      montrerErreur("Alerte : " + Array.prototype.slice.call(arguments).join(" "));
-      __cw.apply(console, arguments);
-    };
     window.addEventListener("error", function (e) {
       var f = e.target && e.target.src ? " (script " + String(e.target.src).split("/").pop() + " non charge)" : "";
       montrerErreur("Erreur : " + (e.message || "inconnue") + (e.filename ? " (" + String(e.filename).split("/").pop() + ":" + e.lineno + ")" : "") + f);
