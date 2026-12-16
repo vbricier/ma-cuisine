@@ -48,11 +48,19 @@ function avecDelai(promesse, ms) {
   ]);
 }
 
+let BUNDLE = null;
+async function chargerBundle() {
+  if (BUNDLE !== null) return;
+  BUNDLE = await avecDelai(fetch("content-bundle.json", { cache: "no-cache" }).then(r => r.json()), 15000).catch(() => ({}));
+  if (!BUNDLE || typeof BUNDLE !== "object") BUNDLE = {};
+}
 function chargerFichier(dossier, id) {
+  if (BUNDLE && BUNDLE[dossier] && BUNDLE[dossier][id]) return Promise.resolve(BUNDLE[dossier][id]);
   return avecDelai(fetch(RAW + dossier + "/" + id + ".json").then(r => r.json()), 8000).catch(() => null);
 }
 
 async function chargerRecettes() {
+  await chargerBundle();
   const recettes = await Promise.all(RECETTES_IDS.map(id => chargerFichier("recipes", id)));
   const ok = recettes.filter(Boolean);
   if (!ok.length) throw new Error("aucune recette chargee");
@@ -64,11 +72,13 @@ async function chargerRecettes() {
 }
 
 async function chargerCours() {
+  await chargerBundle();
   const cours = await Promise.all(COURS_IDS.map(id => chargerFichier("lessons", id)));
   return cours.filter(Boolean).map(c => ({ ...c, image: c.emoji || "📘" }));
 }
 
 async function chargerProduits() {
+  await chargerBundle();
   const produits = await Promise.all(PRODUITS_IDS.map(id => chargerFichier("produits", id)));
   const parCat = { vegetal: [], fromage: [], viande: [], poisson: [], herbe: [] };
   produits.filter(Boolean).forEach(p => { if (parCat[p.categorie]) parCat[p.categorie].push(p); });
