@@ -1,0 +1,71 @@
+{
+  "id": "cours-riz-pates",
+  "titre": "Riz et pâtes : les cuissons parfaites",
+  "emoji": "🍚",
+  "duree": "4 min",
+  "contenu": [
+    "Riz et pâtes sont des féculents qui cuisent dans l'eau, mais chacun a ses règles et ses textures cibles.",
+    "Les pâtes : eau bouillante salée (10 g de sel par litre), respecter le temps indiqué moins 1 minute pour un usage en sauce, elles finissent de cuire dans la sauce. Toujours garder une louche d'eau de cuisson : l'amidon lie la sauce.",
+    "Le riz blanc : rincer avant pour enlever l'excès d'amidon de surface (sauf pour le risotto où l'amidon est un trésor). Cuisson pilaf ou absorption : 1 volume de riz pour 1,5 volume d'eau, à couvert, 12 min, repos 5 min.",
+    "Le risotto : riz rond (arborio, carnaroli), ajout du bouillon louche par louche, remuer sans arrêt pour extraire l'amidon : la texture crémeuse vient du geste, pas de la crème.",
+    "Les nouilles asiatiques : souvent juste réhydratées à l'eau chaude (vermicelles de riz) ou cuites très brièvement avant un sauté au wok : trop cuites, elles se délitent.",
+    "Le fameux « al dente » : les pâtes gardent une résistance légère au cœur. C'est la texture italienne, plus digeste et plus goûteuse que les pâtes trop cuites."
+  ],
+  "quiz": [
+    {
+      "question": "Pourquoi garder l'eau de cuisson des pâtes ?",
+      "choix": [
+        "Pour boire",
+        "Pour lier la sauce avec son amidon",
+        "Pour laver la salade",
+        "Pour refroidir les pâtes"
+      ],
+      "reponse": 1,
+      "explication": "L'eau chargée d'amidon émulsionne la sauce et la fait adhérer aux pâtes : c'est le secret des pâtes « nappées »."
+    },
+    {
+      "question": "Combien de sel pour cuire des pâtes ?",
+      "choix": [
+        "Aucun",
+        "1 g par litre",
+        "Environ 10 g par litre",
+        "100 g par litre"
+      ],
+      "reponse": 2,
+      "explication": "10 g par litre environ, salée « comme la mer » mais pas écœurante : les pâtes absorbent le sel pendant la cuisson, pas après."
+    },
+    {
+      "question": "Pourquoi remue-t-on un risotto sans arrêt ?",
+      "choix": [
+        "Pour rien, c'est une légende",
+        "Pour extraire l'amidon et créer la texture crémeuse",
+        "Pour le refroidir",
+        "Pour ne pas qu'il brûle"
+      ],
+      "reponse": 1,
+      "explication": "Le mouvement extrait l'amidon du riz rond : c'est LUI qui donne la texture crémeuse, bien avant toute ajout de crème."
+    },
+    {
+      "question": "Pourquoi rincer le riz blanc avant cuisson ?",
+      "choix": [
+        "Pour le refroidir",
+        "Pour enlever l'amidon de surface",
+        "Pour le cuire",
+        "Pour le parfumer"
+      ],
+      "reponse": 1,
+      "explication": "L'amidon de surface rend le riz collant : rincé, chaque grain reste distinct. Exception : le risotto, où l'amidon est voulu."
+    },
+    {
+      "question": "« Al dente », c'est...",
+      "choix": [
+        "Trop cuit",
+        "Bien cuit et mou",
+        "Avec une résistance légère au cœur",
+        "Cru"
+      ],
+      "reponse": 2,
+      "explication": "Al dente (« à la dent ») : une légère résistance au cœur. Plus digeste, meilleure texture, la règle italienne absolue."
+    }
+  ]
+}

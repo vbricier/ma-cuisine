@@ -1,0 +1,71 @@
+{
+  "id": "cours-vinaigrettes",
+  "titre": "Huiles, vinaigres et vinaigrettes",
+  "emoji": "🫒",
+  "duree": "4 min",
+  "contenu": [
+    "Une bonne vinaigrette, c'est un équilibre : en général 3 parts d'huile pour 1 part de vinaigre, sel, poivre, et une astuce d'émulsion.",
+    "L'ordre compte : le sel se dissout dans le VINAIGRE d'abord (il ne se dissout pas dans l'huile). Puis la moutarde (émulsifiant naturel), puis l'huile en filet en fouettant.",
+    "L'huile d'olive : vierge extra pour le cru, fruitée pour les salades, plus douce pour la cuisson douce. Ne jamais la faire fumer : elle devient amère.",
+    "Les vinaigres : de vin (classique), balsamique (doux, sucré), de Xères (puissant), de framboise (fruité). Chaque vinaigre change la personnalité d'une salade.",
+    "Les erreurs classiques : vinaigrette trop vinaigrée (goûter avant d'assaisonner la salade), salade assaisonnée trop tôt (elle flétrit et noie).",
+    "Astuce du chef : une cuillère de yaourt ou de miel dans une vinaigrette l'arrondit et la fait tenir sur les feuilles."
+  ],
+  "quiz": [
+    {
+      "question": "Le rapport classique d'une vinaigrette ?",
+      "choix": [
+        "Autant d'huile que de vinaigre",
+        "3 parts d'huile pour 1 de vinaigre",
+        "1 part d'huile pour 3 de vinaigre",
+        "5 pour 1"
+      ],
+      "reponse": 1,
+      "explication": "3 pour 1 : l'acidité du vinaigre est arrondie par l'huile. À ajuster selon le vinaigre et le goût."
+    },
+    {
+      "question": "Où le sel se dissout-il le mieux ?",
+      "choix": [
+        "Dans l'huile",
+        "Dans le vinaigre",
+        "Dans la moutarde",
+        "Peu importe"
+      ],
+      "reponse": 1,
+      "explication": "Le sel se dissout dans l'eau et le vinaigre, pas dans l'huile : c'est pour ça qu'on sale le vinaigre en premier."
+    },
+    {
+      "question": "Quel rôle joue la moutarde dans une vinaigrette ?",
+      "choix": [
+        "Juste le goût",
+        "Elle émulsionne et stabilise",
+        "Elle remplace le vinaigre",
+        "Elle épaissit seulement"
+      ],
+      "reponse": 1,
+      "explication": "La moutarde est un émulsifiant : elle permet à l'huile et au vinaigre de rester liés au lieu de se séparer."
+    },
+    {
+      "question": "Quand faut-il assaisonner une salade verte ?",
+      "choix": [
+        "Une heure avant",
+        "Au dernier moment",
+        "Après le fromage",
+        "En cuisant"
+      ],
+      "reponse": 1,
+      "explication": "Le vinaigre flétrit les feuilles en quelques minutes : la salade s'assomme et perd son croquant. Toups au dernier moment."
+    },
+    {
+      "question": "Que faire d'une huile d'olive extra vierge ?",
+      "choix": [
+        "La faire fumer à la poêle",
+        "La réserver au cru",
+        "La chauffer à 220 °C",
+        "La garder des années ouverte"
+      ],
+      "reponse": 1,
+      "explication": "La vierge extra a un point de fumée bas : chaude, elle perd ses arômes et devient amère. Elle est faite pour le cru et la cuisson douce."
+    }
+  ]
+}

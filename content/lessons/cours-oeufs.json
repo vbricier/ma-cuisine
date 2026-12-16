@@ -1,0 +1,71 @@
+{
+  "id": "cours-oeufs",
+  "titre": "Les œufs : toutes les cuissons",
+  "emoji": "🥚",
+  "duree": "5 min",
+  "contenu": [
+    "L'œuf est le fidèle compagnon du cuisinier débutant : bon marché, nutritif, et un test de technique redoutable.",
+    "Œuf à la coque : 3 minutes à partir de l'ébullition (6 min pour un œuf mollet, 9-10 min pour un œuf dur). Le choc dans l'eau glacée ensuite évite le vert-gris autour du jaune.",
+    "Œufs brouillés : feu doux, patience, crème en finition. La texture de soie vient du fait qu'on cuit lentement et qu'on arrête à temps.",
+    "Omelette : poêle chaude, œufs justes pris, pliée hors du feu. Une omelette baveuse n'est pas ratée, c'est la version française classique.",
+    "Œuf poché : eau frémissante avec un filet de vinaigre, tourbillon, cuisson 3 min. Le vinaigre coagule les filaments du blanc instantanément.",
+    "Œuf frit parfait : huile bien chaude, cuisson 2 min, arroser le dessus du jaune : le blanc devient croustillant, le jaune coule."
+  ],
+  "quiz": [
+    {
+      "question": "Combien de temps pour un œuf à la coque ?",
+      "choix": [
+        "1 minute",
+        "3 minutes",
+        "6 minutes",
+        "10 minutes"
+      ],
+      "reponse": 1,
+      "explication": "3 minutes à partir de l'ébullition : le blanc est pris, le jaune coulant. 6 min = mollet, 9-10 min = dur."
+    },
+    {
+      "question": "Comment éviter le vert-gris autour du jaune d'un œuf dur ?",
+      "choix": [
+        "Cuire plus longtemps",
+        "Le choquer dans l'eau glacée",
+        "Ajouter du sel",
+        "Le cuire à feu doux"
+      ],
+      "reponse": 1,
+      "explication": "Le choc thermique arrête la cuisson et empêche la réaction du soufre du blanc avec le fer du jaune."
+    },
+    {
+      "question": "Le secret des œufs brouillés crémeux ?",
+      "choix": [
+        "Feu fort et vitesse",
+        "Feu doux et patience",
+        "Beurre clarifié",
+        "Blancs montés"
+      ],
+      "reponse": 1,
+      "explication": "La cuisson douce permet de contrôler la prise : 6-8 minutes à feu très doux, et une cuillère de crème pour stopper la cuisson."
+    },
+    {
+      "question": "Pourquoi ajouter du vinaigre pour pocher un œuf ?",
+      "choix": [
+        "Pour le goût",
+        "Pour coaguler le blanc plus vite",
+        "Pour colorer le jaune",
+        "Pour éviter les odeurs"
+      ],
+      "reponse": 1,
+      "explication": "L'acidité coagule instantanément les filaments du blanc, l'œuf garde une forme nette au lieu de s'égoutter en filaments."
+    },
+    {
+      "question": "Une omelette française classique est...",
+      "choix": [
+        "Bien cuite à cœur",
+        "Encore baveuse au centre",
+        "Colorée brun",
+        "Garnie de fromage obligatoirement"
+      ],
+      "reponse": 1,
+      "explication": "La tradition française sert l'omelette juste prise, encore brillante : c'est la signature du cuisinier, pas un défaut."
+    }
+  ]
+}

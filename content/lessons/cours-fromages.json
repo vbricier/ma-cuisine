@@ -1,0 +1,72 @@
+{
+  "id": "cours-fromages",
+  "titre": "Le fromage : familles et accords",
+  "emoji": "🧀",
+  "duree": "5 min",
+  "contenu": [
+    "La France produit plus de 1000 fromages : les classer par famille permet de comprendre comment les goûter et les marier.",
+    "Les fromages frais : ricotta, faisselle, chèvre frais. Ils se cuisinent (desserts, tartes) et se dégustent avec des herbes et du miel.",
+    "Les pâtes molles à croûte fleurie : camembert, brie. Croûte blanche duveteuse, cœur coulant à maturité. À sortir du frigo 1 h avant, jamais cuit sauf volontairement.",
+    "Les pâtes pressées : comté, cantal, beaufort. Leurs cristaux croquants sous la dent sont des cristaux de tyrosine, marque d'un long affinage. Parfaits pour la cuisson (fondus, gratins).",
+    "Les pâtes persillées : roquefort, bleus. Les veines bleues sont un penicillium, le même champignon que la pénicilline. L'accord avec le sucré (miel, fruits secs, Sauternes) est le plus grand classique.",
+    "Les chèvres : du frais au très affiné, leur goût évolue énormément. C'est la famille la plus facile à reconnaître en bouche, avec son acidité signature.",
+    "L'accord régional : un fromage aime le vin de sa région (comté-vin jaune, chèvre-sauvignon de Loire). En cas de doute, le même terroir, c'est presque toujours réussi."
+  ],
+  "quiz": [
+    {
+      "question": "Combien de fromages la France produit-elle ?",
+      "choix": [
+        "Environ 50",
+        "Environ 200",
+        "Plus de 1000",
+        "Exactement 365"
+      ],
+      "reponse": 2,
+      "explication": "Plus de 1000 ! De Gaulle disait : « Comment veut-on gouverner un pays qui a plus de fromages que de jours dans l'année ? »"
+    },
+    {
+      "question": "Les cristaux croquants d'un comté âgé sont...",
+      "choix": [
+        "Du sel ajouté",
+        "Des cristaux de tyrosine",
+        "Du sucre",
+        "Des morceaux de moisissure"
+      ],
+      "reponse": 1,
+      "explication": "Les cristaux de tyrosine se forment pendant le long affinage : c'est la signature d'un comté de 24 mois et plus."
+    },
+    {
+      "question": "Les veines bleues du roquefort sont...",
+      "choix": [
+        "Du penicillium",
+        "De la cendre",
+        "Du sel cristallisé",
+        "Des fibres de lait"
+      ],
+      "reponse": 0,
+      "explication": "Le penicillium roqueforti est un champignon cousin de la pénicilline, inoculé dans le lait puis développé en cave ventilée."
+    },
+    {
+      "question": "Le grand accord classique avec un bleu ?",
+      "choix": [
+        "Le sucré (miel, Sauternes)",
+        "Le citron",
+        "La bière blonde",
+        "Le vinaigre"
+      ],
+      "reponse": 0,
+      "explication": "Le sucre dompte le piquant du bleu : c'est un des plus grands accords de la gastronomie française."
+    },
+    {
+      "question": "Quand sortir un fromage avant de le déguster ?",
+      "choix": [
+        "Juste au moment",
+        "1 heure avant",
+        "La veille",
+        "Après le repas"
+      ],
+      "reponse": 1,
+      "explication": "Le froid masque les arômes : 1 heure à température ambiante redonne au fromage toute sa personnalité et sa texture."
+    }
+  ]
+}
