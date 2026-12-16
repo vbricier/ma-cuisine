@@ -384,7 +384,10 @@ function saisonActuelle() {
   return "hiver";
 }
 function deSaison(r, s) {
-  return r.saisons === "toutes" || (Array.isArray(r.saisons) && r.saisons.includes(s));
+  if (r.saisons === "toutes") return true;
+  if (!Array.isArray(r.saisons)) return false;
+  const norm = x => x === "toutes" ? "toutes" : String(x || "").replace("é", "e");
+  return r.saisons.some(x => norm(x) === s);
 }
 
 // Carnet personnel : recettes sauvegardées + notes de l'utilisateur
@@ -1232,7 +1235,7 @@ function App() {
   // Recette du jour : de saison + score selon le profil (univers, budget, exclusions)
   const scoreRecette = (r) => {
     let s = 0;
-    s += (r.themes || []).filter(t => (profil.themes || []).includes(t)).length * 3;
+    s += (r.themes || []).filter(t => (profil.themes || []).includes(t)).length * 5;
     if (r.cout <= (profil.budget || 1) + 1) s += 2;
     if (!(profil.exclusions || []).some(a => r.ingredients.some(i => i.toLowerCase().includes(a.toLowerCase())))) s += 1;
     if (r.difficulte <= (profil.niveau || 1) + 2) s += 1;
@@ -1243,7 +1246,7 @@ function App() {
       if (a.statut === 0) s += 4;
       if (a.etoiles >= 4) s += 2;
     }
-
+    return s;
   };
   const saisonnieres = RECETTES
     .filter(r => deSaison(r, saison))
